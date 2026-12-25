@@ -1,0 +1,82 @@
+﻿来源编号,范围,来源,研究进度,归档状态,原核验状态,证据与限制,公开链接
+S01,大陆63城,北京城市实验室 039,已读数据,补存同版文件,已读全表,"2017年街区形态，含容积率、建筑覆盖、平均楼层、用地功能、混合度。141,375行中637行无城市名。",https://www.beijingcitylab.org/data/data-039/index.html
+S02,大陆60城,手机导航已报道清单,其他线索,未确认取得业务数据,名单,2024年12月报道逐城列名，用于匹配。须另核许可、接口和当前服务区。,https://www.ithome.com/0/818/231.htm
+S03,大陆69城,阿里巴巴公益基金会,其他线索,未确认取得业务数据,项目说明,截至2025年3月31日的全国总数。未用总量外推具体城市。,https://www.alibabafoundation.com/projects/community-development/33
+S04,大陆13城,武汉市政府,其他线索,未确认取得业务数据,交叉核对,2023年5月列举包括北京、上海、深圳、杭州在内的13个上线城市。,https://www.wuhan.gov.cn/sy/whyw/202305/t20230517_2201818.shtml
+S05,大陆,高德开放平台,目录或接口,未确认取得业务数据,接口文档,普通步行接口可查，尚未核实公开的轮椅批量参数及研究数据留存权限。,https://developer.amap.com/api/webservice/guide/api/newroute
+S06,大陆,ASPECT · Scientific Data,其他线索,未确认取得业务数据,论文,2020年乡镇普查约束下推的100米分年龄人口，可作栅格敏感性分析。不能标识轮椅用户。,https://www.nature.com/articles/s41597-025-05401-1
+S07,大陆19城,全球变化科学研究数据出版系统,目录或接口,未确认取得业务数据,目录线索,2022年建成环境评估单元，可辅助核对范围。下载和分辨率待查。,https://www.geodoi.ac.cn/weben/geodoi.aspx?Id=3760
+S08,大陆297城,北京城市实验室 013,目录或接口,未确认取得业务数据,目录线索,2013年地块，历史对照。功能字段由地图与兴趣点推断。,https://beijingcitylab.org/data/data-013/index.html
+S09,杭州,无障碍场所 84132,已读数据,扩展包内有同版文件,已读全表,939行，公园类111行，门类172行。平台数据更新时间2025年8月20日。,https://data.hangzhou.gov.cn/dop/upload/2824145/download.action
+S10,杭州,贴心城管设施 82264,已读数据,扩展包内有同版文件,已读全表,"2,556行，公园类110行，门类179行。列组重复已校验。平台数据更新时间2026年6月12日。",https://data.hangzhou.gov.cn/dop/upload/2599519/download.action
+S11,杭州,过街电梯 84141,已读数据,扩展包内有同版文件,已读全表,34处天桥或地道，保留位置文本。电梯存在不保证可连续到达。,https://data.hangzhou.gov.cn/dop/upload/2823705/download.action
+S12,杭州,地铁出站电梯 84186,已读数据,补存同版文件,已读全表,"1,415行，按四列去重为291种记录，不能据此推算独立电梯数量。",https://data.hangzhou.gov.cn/dop/upload/3304920/download.action
+S13,杭州,富阳区公园 82438,已读数据,补存同版文件,已读全表,22条园名与地址资料，可用于核对。,https://data.hangzhou.gov.cn/dop/upload/2704809/download.action
+S14,杭州,拱墅区人行道 56398,已读数据,已核同版，仅保留统计,已读全表,属于事件处置记录。不要按道路几何使用。,https://data.hangzhou.gov.cn/dop/upload/2598084/download.action
+S15,杭州,无障碍出游路线,其他线索,未确认取得业务数据,政府发布,五条线路，优先筛选沿途公园用于核查。,https://www.hzzx.gov.cn/cshz/content/2023-09/13/content_8617413.htm
+S16,杭州,无障碍服务在线,其他线索,未确认取得业务数据,项目说明,服务所称点位总量不等于已开放表的记录数。,https://hznews.hangzhou.com.cn/chengshi/content/2023-08/02/content_8591891.htm
+S17,北京,市残联无障碍设施（场所）,目录或接口,未确认取得业务数据,目录已核,"目录显示237,990条，有地图经纬度、类别、地址、无障碍情况。标注无条件开放，本次文件链接返回登录页。",https://data.beijing.gov.cn/zyml/ajg/scl/d35e73860d5246b094b510d76c0fc922.htm
+S18,北京,北京市公园名录,目录或接口,未确认取得业务数据,目录已核,先建立公园母表，再关联场所数据。,https://data.beijing.gov.cn/zyml/ajg/syllhj/91ee7c118e5e4eb0b51b08e1da158615.htm
+S19,北京,西城区区属公园信息,目录或接口,未确认取得业务数据,目录已核,区级公园清单补证，核对各类无障碍情况表述。,https://data.beijing.gov.cn/zyml/qjsw/xcq/ea1a07933f5c49c1bac484e98a832746.htm
+S20,北京,人行道历史目录,其他线索,未确认取得业务数据,旧链接,"索引显示78,736条，原页本次404。不能与新表相加。",https://data.beijing.gov.cn/zyml/wnkfsj/e8e0d6c981ef476fbd648f39d7580f9f.htm
+S21,北京,盲道历史目录,其他线索,未确认取得业务数据,旧链接,"索引显示68,388条，原页本次404。盲道不等于轮椅可通行。",https://data.beijing.gov.cn/zyml/wnkfsj/60c1a1e34e7b4a2090fd62cf6e0d8a70.htm
+S22,北京,公园景区绿地广场历史目录,其他线索,未确认取得业务数据,旧链接,"索引显示2,420条，原页本次404。",https://data.beijing.gov.cn/zyml/wnkfsj/b29da708521a4139b02e7ee5c5b9c63f.htm
+S23,北京,步行无障碍设施评价,其他线索,未确认取得业务数据,论文,街景与现场观察可供借鉴，逐条样本共享状态待核。,https://www.sciencedirect.com/science/article/pii/S2214140526001878
+S24,深圳,市公园名录,目录或接口,未确认取得业务数据,目录已核,"目录显示1,377条，未逐条读入。",https://opendata.sz.gov.cn/data/dataSet/toDataDetails/29200_00103028
+S25,深圳,南山区公园内服务设施,目录或接口,未确认取得业务数据,目录已核,"目录显示2,337条园内设施，含何种入口信息待查。",https://opendata.sz.gov.cn/data/dataSet/toDataDetails/29200_04003853
+S26,深圳,城市道路信息,目录或接口,未确认取得业务数据,目录已核,道路面积等字段，可作背景资料。,https://opendata.sz.gov.cn/data/dataSet/toDataDetails/29200_00403085
+S27,深圳,公园可达性研究 · SCS,其他线索,未确认取得业务数据,论文,高德普通步行与无障碍线路配对。未取得其批量调用权限、原始路径或内部图。,https://doi.org/10.1016/j.scs.2026.107528
+S28,深圳,市政府无障碍地图介绍,其他线索,未确认取得业务数据,项目说明,核对出行设施，批量导出待核。,https://drc.sz.gov.cn/ywb/szfj/jt/content/post_10694888.html
+S29,深圳,无障碍城市专项规划,其他线索,未确认取得业务数据,规划图,可用于选取调查走廊和已有规划项目，需区分规划与建成。,https://pnr.sz.gov.cn/attachment/1/1410/1410249/11402267.pdf#page=47
+S30,深圳,腾讯地图无障碍地图2.0,其他线索,未确认取得业务数据,服务报道,2026年12月试点，适合独立复核少量园门。,https://xxsb.gz-cmc.com/pages/2026/12/03/9c08c0331a3b418abee3effbd16f71a7.html
+S31,上海,市绿化和市容管理局,已读数据,补存同版文件,已读附件,新入册城市公园21处、口袋公园36处、休闲森林公园30处。各表面积单位不同。,https://www.shanghai.gov.cn/gwk/search/content/dfec3bf8-19d3-4dcb-9975-5dbd0112639f
+S32,上海,GreenMove · Scientific Data,其他线索,未确认取得业务数据,论文,住宅地块和绿地访问关系。2014年手机活动数据，无轮椅身份。,https://www.nature.com/articles/s41597-025-05581-w
+S33,上海,GreenMove · Figshare,目录或接口,未确认取得业务数据,目录已核,核到原始仓储、下载地址和档案大小，未下载4.29 GB压缩包。,https://doi.org/10.6084/m9.figshare.28581515.v1
+S34,上海,复旦大学体验调查,其他线索,未确认取得业务数据,高校项目,场所体验与调查方法，可寻求样本佐证。,https://news.fudan.edu.cn/2026/0730/c239a150005/page.htm
+S35,上海,长寿公园,其他线索,未确认取得业务数据,个案,无障碍改造线索，用于筛选核查地点。,https://www.meet-in-shanghai.net/en/news/changshou-park-remodeled-for-wheelchair-access-879729/
+S36,南京江宁,东山片区无障碍地图,其他线索,未确认取得业务数据,政府发布,地方项目，先查范围内可导出设施或路线。,https://www.nanjing.gov.cn/gqdt/202301/t20230106_3795865.html
+S37,广州,交通运输部门,其他线索,未确认取得业务数据,政府发布,过街设施建设与改造记录线索，需核建成年份和原始点位。,https://jtj.gz.gov.cn/gkmlpt/content/7/7320/post_7320929.html
+S38,广州,五羊邨天桥,其他线索,未确认取得业务数据,政府发布,具体电梯位置线索，适合现场核查。,https://jtj.gz.gov.cn/xwdt/gzdt/content/post_10116224.html
+S39,苏州及江苏,苏州大学智行无碍,其他线索,未确认取得业务数据,高校项目,应用项目，实际数据覆盖和导出方式待查。,https://scst.suda.edu.cn/bb/74/c28102a506740/page.htm
+S40,无锡,无障碍地图采集,其他线索,未确认取得业务数据,报道,只能确认采集线索，未取得成果。,https://www.caict.ac.cn/kxyj/qwfb/qwsj/202012/P020201214395680982147.pdf#page=8
+S41,重庆交通大学团队,社区尺度激光点云 · CEUS,其他线索,未确认取得业务数据,论文,三处实验场地。机构地点不可当作全市研究区。,https://www.sciencedirect.com/science/article/pii/S0198971526001407?dgcid=rss_sd_all
+S42,香港,地政总署三维步行网络,已试算或配对,前期包保留分析输入,上轮实测,"465,892条记录。可开展方向、跨层、连通和绕行研究。",https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-pedestrian-network
+S43,台北,公园无障碍出入口,已试算或配对,前期包保留分析输入,上轮实测,745条出入口，有坐标、净宽、坡度。须与人行道和过街位置配准。,https://data.taipei/dataset/detail?id=5a7258c2-5ded-4149-8664-ae10903fe372
+S44,西雅图,既有研究基准,已试算或配对,前期包保留分析输入,上轮实测,沿用路线、社区与公园候选明细。单独标明推断门。,https://services.arcgis.com/ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/Sidewalks_CDL/FeatureServer
+S45,波士顿,坡道与步行网络,已试算或配对,前期包保留分析输入,上轮实测,规则变化对多园结果影响大，用作敏感性样区。,https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/BPRD_Stair_Free_Park_Entrances/FeatureServer/0
+S46,圣克鲁斯-德特内里费,岛级轮椅通行调查,已试算或配对,前期包保留分析输入,上轮实测,2017年局部样区可用，待核园门。,https://datos.tenerife.es/es/datos/conjuntos-de-datos/mapa-de-accesibilidad-de-la-isla-de-tenerife
+S47,新加坡,土地管理局 OneMap BFA,目录或接口,未确认取得业务数据,接口文档,覆盖所列19个区域。路线经轮椅使用者测试，核批量许可后可配对。,https://www.onemap.gov.sg/apidocs/bfa
+S48,新加坡,OneMap 访问凭证,目录或接口,未确认取得业务数据,接口文档,需要注册和凭证，未发起批量测试。,https://www.onemap.gov.sg/apidocs/authentication
+S49,日本多城市,国土交通省 ほこナビDP,目录或接口,未确认取得业务数据,官方目录,按调查范围与规格逐一比对，不能把资源数当成城市数。,https://www.hokonavi.go.jp/opendata/
+S50,首尔,区级步行网络,目录或接口,未确认取得业务数据,官方目录,普通步行图底图候选，需与限制属性配对。,https://data.seoul.go.kr/dataList/OA-21208/S/1/datasetView.do
+S51,首尔,人行道图片 · Zenodo,目录或接口,未确认取得业务数据,仓储线索,514张影像。需核坐标、判读范围及覆盖。,https://zenodo.org/records/22699523
+S52,清迈,包容性出行 · Mendeley,已读数据,已核同版，仅保留统计,已读数据,"步行10,199和轮椅10,455个时间采样点。不能按独立出行或人数计。",https://data.mendeley.com/datasets/yfkgwtrmh4/1
+S53,巴约讷,市政府 CNIG 路段,已试算或配对,扩展包内有同版文件,已接网,"1,947条路段的两端均在节点表。已关联净宽、过街详情和障碍记录。",https://www.data.gouv.fr/datasets/troncon-de-cheminement-selon-le-standard-cnig-accessibilite-bayonne
+S54,巴约讷,市政府 CNIG 节点,已试算或配对,扩展包内有同版文件,已接网,"1,746个节点，1,714条有高差字段数值。",https://www.data.gouv.fr/datasets/noeud-de-cheminement-selon-le-standard-cnig-accessibilite-bayonne
+S55,巴约讷,公园和花园,已读数据,扩展包内有同版文件,已读全表,10个点中4个距最近节点不超过30米。点位仍需核实园门。,https://www.data.gouv.fr/datasets/parcs-et-jardins-publics-bayonne-1
+S56,法国,Insee 人口格网,目录或接口,未确认取得业务数据,官方目录,200米格网，需检查隐私处理、统计年份和调查边界。,https://www.insee.fr/fr/statistiques/8735162
+S57,洛里昂城市群,交通数据门户 NeTEx,已试算或配对,扩展包内有同版文件,已接网,"2026年4月14日归档。49,638条连接，22,223条轮椅状态非未知。",https://transport.data.gouv.fr/datasets/fichier-netex-de-la-collecte-des-donnees-au-standard-cnig-accessibilite-de-lorient-agglomeration?locale=en
+S58,埃皮纳勒,步行道调查,已读数据,补存同版文件,已读图层,"3,031条含轮椅属性。可达384、不可达754、可调整或需陪同1,893。",https://services1.arcgis.com/V9xtXbeaozrYojAm/arcgis/rest/services/Access_Cheminements/FeatureServer/2
+S59,美国佛罗里达州萨姆特县,坡口与过街,已试算或配对,补存同版文件,已配对,"277条过街线，1,445个坡口点，坡度缺失代码需清理。",https://services8.arcgis.com/FTrtUCmxaVKdPC5e/arcgis/rest/services/SidewalkData2/FeatureServer/0
+S60,美国雅典–克拉克县,坡口与过街,已试算或配对,补存同版文件,已配对,"5,765条混有车道出入口。原类Crosswalk有1,215条。",https://services2.arcgis.com/xSEULKvB31odt3XQ/arcgis/rest/services/Sidewalks_and_Crossings/FeatureServer/2
+S61,美国夏延地区,坡口与过街,已试算或配对,补存同版文件,已配对,683个坡口和359条过街线。需补足坡度与设施状态。,https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/Sidewalks/FeatureServer/2
+S62,美国 NWMCC 项目区,设施测量,已读数据,补存同版文件,已读图层,"5,437条人行道和302个过街面，另有坡口、障碍物。不能按线端点配对。",https://services7.arcgis.com/1BCkIsgMdnLQ51n3/arcgis/rest/services/NWMCC_Sidewalk_Data_TSPI_Copy_/FeatureServer/1
+S63,美国图拉丁,人行道及缘石坡道,已读数据,补存同版文件,已读图层,"1,932个坡口、1,547条人行道。",https://services7.arcgis.com/cw66lBk1O7OM8APn/arcgis/rest/services/SidewalkPedestrianCurbRamp2/FeatureServer/0
+S64,美国埃文斯,坡口工程参数,已读数据,补存同版文件,已读图层,"1,530个坡口，优先核宽度与纵坡。",https://services.arcgis.com/Kw0m8JWrOz8nwkzg/arcgis/rest/services/Sidewalks_View/FeatureServer/1
+S65,美国巴黎市 TX,历史清查,已读数据,补存同版文件,已读图层,服务名指向2015年。适于历史核验。,https://services2.arcgis.com/YXGc5lG6eRCB6XBL/arcgis/rest/services/SidewalksCurbRamps2015/FeatureServer/0
+S66,美国维罗纳 PA,坡口与人行道,已读数据,补存同版文件,已读图层,199个坡口和251条步道。,https://services7.arcgis.com/pHmFHJP91hi1vraE/arcgis/rest/services/Verona_ADA_Sidewalks_and_Ramps_Public_View/FeatureServer/0
+S67,美国费耶特维尔 NC,ADA清查,已读数据,补存同版文件,已读图层,"2,152个坡道点和2,596条人行道。",https://services.arcgis.com/j3zNT485kmwrBtMJ/arcgis/rest/services/ADA_compliance_sidewalks/FeatureServer/2
+S68,美国锡夫里弗福尔斯,坡口与人行道,已读数据,补存同版文件,已读图层,773个坡口和392条人行道。,https://services6.arcgis.com/PZH7SMMue6M4l4UQ/arcgis/rest/services/Sidewalks/FeatureServer/0
+S69,美国温德尔,坡口与人行道,已读数据,补存同版文件,已读图层,636个坡口和535条人行道，需核年代。,https://services2.arcgis.com/l2qAiqsrWY503hgV/arcgis/rest/services/Sidewalks_Driveways_2023_view/FeatureServer/2
+S70,爱尔兰韦克斯福德,无障碍游乐场,已读数据,补存同版文件,已读图层,31条游乐场设施，用于目的地交叉核实。,https://services-eu1.arcgis.com/SEIHigRppeVyVssQ/arcgis/rest/services/Accessibility_Data/FeatureServer/0
+S71,澳大利亚坎宁,步行网络,已读数据,补存同版文件,已读数据,"7,593条路段含过街类型。需另核轮椅限制属性。",https://catalogue.data.wa.gov.au/dataset/footpath_routable
+S72,布宜诺斯艾利斯,市政府 Vados,已读数据,补存同版文件,已读全表,"82,714条坡口记录，其中82,241条源自航测。需另核高差、坡度及方向。",https://data.buenosaires.gob.ar/dataset/vados
+S73,圣保罗,两园周边人行道 · SciELO Data,目录或接口,未确认取得业务数据,文件目录已核,核到2023年1月现场评估及7个文件标识，含有效宽度、分段表、字典和质控。未读全表。,https://doi.org/10.48331/SCIELODATA.BIN23X
+S74,苏黎世中心区,轮椅可达性研究,其他线索,未确认取得业务数据,论文,可参考基础设施与用户资料结合的方法，未认定路网公开。,https://www.sciencedirect.com/science/article/pii/S2667091726000762
+S75,多国,华盛顿大学 Project Sidewalk,目录或接口,未确认取得业务数据,仓储线索,12城4国街景人工标签。核查已审街段与影像年份。,https://doi.org/10.7910/DVN/N5RU4C
+S76,多国,Project Sidewalk 接口,目录或接口,未确认取得业务数据,接口文档,用于标注点和覆盖范围验证。未标注街段不能假定无障碍。,https://sidewalk-pittsburgh.cs.washington.edu/api
+S77,多国,华盛顿大学 TDEI,其他线索,未确认取得业务数据,机构平台,OpenSidewalks 要逐包核对实测属性、缺失和许可。,https://tdei.cs.washington.edu/opensidewalks/
+S78,多国,Global Robots · Harvard Dataverse,目录或接口,未确认取得业务数据,目录已核,"仓储描述列出42城共1,761份地方源数据。只追溯原始图层，北京属于全球数据推算组。INDEX未下载。",https://doi.org/10.7910/DVN/ZHQZ1R
+S79,多国,世界银行,其他线索,未确认取得业务数据,机构项目,用于拓展项目与合作方，不能计为独立调查。,https://blogs.worldbank.org/en/sustainablecities/accessible-sidewalks-inclusive-cities
+S80,多国,联合国人居署,其他线索,未确认取得业务数据,评估工具,公共空间盘点、选样和调查框架。,https://unhabitat.org/knowledge/publications/city-wide-public-space-assessment-toolkit-a-guide-to-community-led-digital-inventory-and-assessment
+S81,圣保罗,联合国人居署,其他线索,未确认取得业务数据,机构报告,市政公园评估，优先与人行道调查核对时空范围。,https://www.onu-habitat.org/index.php/avaliacao-de-espacos-publicos-da-cidade-parques-municipais-de-sao-paulo

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="336" viewBox="0 0 1000 336" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif"><title>多城公园无障碍数据核验</title><rect width="1000" height="336" fill="#f3f8f7" rx="15"/>
+<text x="36" y="44" fill="#112F41" font-size="23" font-weight="700">81 项精选来源  /  已对其中 33 项读取数据或试算</text>
+<rect x="36.000" y="64" width="126.025" height="24" fill="#006d66"/>
+<circle cx="42" cy="118" r="6" fill="#006d66"/>
+<text x="56" y="124" fill="#112F41" font-size="18" font-weight="400">已试算或配对  11</text>
+<rect x="162.025" y="64" width="252.049" height="24" fill="#6cb5a3"/>
+<circle cx="277" cy="118" r="6" fill="#6cb5a3"/>
+<text x="291" y="124" fill="#112F41" font-size="18" font-weight="400">已读数据  22</text>
+<rect x="414.074" y="64" width="229.136" height="24" fill="#4b7b9a"/>
+<circle cx="512" cy="118" r="6" fill="#4b7b9a"/>
+<text x="526" y="124" fill="#112F41" font-size="18" font-weight="400">目录或接口  20</text>
+<rect x="643.210" y="64" width="320.790" height="24" fill="#a8bbc4"/>
+<circle cx="747" cy="118" r="6" fill="#a8bbc4"/>
+<text x="761" y="124" fill="#112F41" font-size="18" font-weight="400">其他线索  28</text>
+<text x="36" y="183" fill="#112F41" font-size="23" font-weight="700">188 条下载记录  /  保留 159 份同版文件</text>
+<rect x="36.000" y="203" width="69.106" height="24" fill="#316787"/>
+<circle cx="42" cy="257" r="6" fill="#316787"/>
+<text x="56" y="263" fill="#112F41" font-size="18" font-weight="400">原包留存  14</text>
+<rect x="105.106" y="203" width="715.745" height="24" fill="#128477"/>
+<circle cx="277" cy="257" r="6" fill="#128477"/>
+<text x="291" y="263" fill="#112F41" font-size="18" font-weight="400">本次补存  145</text>
+<rect x="820.851" y="203" width="14.809" height="24" fill="#df932e"/>
+<circle cx="512" cy="257" r="6" fill="#df932e"/>
+<text x="526" y="263" fill="#112F41" font-size="18" font-weight="400">仅核验  3</text>
+<rect x="835.660" y="203" width="128.340" height="24" fill="#a8bbc4"/>
+<circle cx="747" cy="257" r="6" fill="#a8bbc4"/>
+<text x="761" y="263" fill="#112F41" font-size="18" font-weight="400">内容不同或请求失败  26</text>
+<text x="36" y="309" fill="#486271" font-size="16" font-weight="400">下载记录含数据分页、目录和接口响应。来源数与文件数不能直接相加。</text>
+</svg>

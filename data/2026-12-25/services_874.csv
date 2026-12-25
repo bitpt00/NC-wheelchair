@@ -1,0 +1,875 @@
+﻿项目ID,服务名称,服务网址
+8c24d496f8c24a3693fe040af0e49bcc,Wege_Sicht,https://services9.arcgis.com/sp2yw6VtEhDXBphX/arcgis/rest/services/Wege_Sicht/FeatureServer
+9670736fbcae473b84d82e0181ef8d00,Strassenraumobjekte,https://services2.arcgis.com/lKwB42uXpb8Mwu4v/arcgis/rest/services/Strassenraumobjekte/FeatureServer
+c9505ae3868846d99a5dad4bb15286bc,Barrieren_10_2_ArbeitsgebieteHerdeckeGruppe3,https://services2.arcgis.com/lKwB42uXpb8Mwu4v/arcgis/rest/services/Barrieren_10_2_ArbeitsgebieteHerdeckeGruppe3/FeatureServer
+8c8ffc0f02a242fe84dcc0e2119321d0,Einrichtungen für Fußgänger und Menschen mit Behinderungen _form,https://services1.arcgis.com/XzB6UXTF2mIXSyp3/arcgis/rest/services/survey123_4ad83482477d418d830b573d34766e94_form/FeatureServer
+989f2528f56d4348a9f8aa0fc7a55a6a,Kingsway East OpenSidewalk Attributes,https://services.arcgis.com/GL0fWlNkwysZaKeV/arcgis/rest/services/Kingsway_East_OpenSidewalk_Attributes/FeatureServer
+3f94196af9b64b2ca140646926d8262d,OpenSidewalks_edges,https://services8.arcgis.com/zYl11YnKhZxe1aGP/arcgis/rest/services/OpenSidewalks_edges/FeatureServer
+dcb65a386e1642c3bbfa3ff7ee4ba951,OpenSidewalks_nodes,https://services8.arcgis.com/zYl11YnKhZxe1aGP/arcgis/rest/services/OpenSidewalks_nodes/FeatureServer
+c9810ffb57f84eddab8702d9a9cb7a55,crossings_Chanut,https://services.arcgis.com/E9JUTAK34G2rUL6H/arcgis/rest/services/crossings_Chanut/FeatureServer
+51d6990aeb6340b89120818245ee0b04,horshamandadurroads,https://services-eu1.arcgis.com/gMBkleFU1B2zIag0/arcgis/rest/services/horshamandadurroads/FeatureServer
+e92f51d5dbd544fa985e2abde68ae5ad,ahroads,https://services-eu1.arcgis.com/gMBkleFU1B2zIag0/arcgis/rest/services/ahroads/FeatureServer
+78a4097901084891a6e283b3ac59d0af,ADA Sidewalk Cross Slopes,https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/ADA_Sidewalk_Cross_Slopes/FeatureServer
+ceaa06d278674d298680f561ba8c490c,KYTC - ADA Curb System,https://services2.arcgis.com/CcI36Pduqd0OR4W9/arcgis/rest/services/Curb_System/FeatureServer
+b148006584484ead8729b3043ae02326,KYTC - Sidewalk Sections,https://services2.arcgis.com/CcI36Pduqd0OR4W9/arcgis/rest/services/Sidewalk_Sections/FeatureServer
+b355362749ac47448b062e4b5f8c6c42,ADA_sidewalks_view,https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/ADA_sidewalks_view/FeatureServer
+f52dc1970753441cad66a464384886f3,ADA Accessibility Fieldwork and Campus Infrastructure,https://services2.arcgis.com/2gKap7KMz7fy1U4a/arcgis/rest/services/UMD_ADA_Fieldwork_WFL1/FeatureServer
+489c0029b5bc4771abcb295aea4b82fc,Sidewalks,https://services6.arcgis.com/PZH7SMMue6M4l4UQ/arcgis/rest/services/Sidewalks/FeatureServer
+58234b0a58bd4b8facb8f19e2eaf7262,Pedestrian Walkway and Bus Stop Inventories & Inspections - 2018 to present,https://services.arcgis.com/qWbGMYB49y8mLbRt/arcgis/rest/services/Sidewalk_and_Bus_Stop_Inventories_and_Inspections_Public_View/FeatureServer
+19cc9311e7c04a0891c325ec758fb7cc,Sidewalks (View Only),https://services.arcgis.com/Kw0m8JWrOz8nwkzg/arcgis/rest/services/Sidewalks_View/FeatureServer
+c9a041bec2774fefb2467f083a980fbe,SidewalksCurbRamps2015,https://services2.arcgis.com/YXGc5lG6eRCB6XBL/arcgis/rest/services/SidewalksCurbRamps2015/FeatureServer
+669721936122483e9e40be265f5cb23e,UDOT ADA Pedestrian Access Ramp Records ARCHIVED,https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/UDOT_ADA_Ramps_Built_by_Utah_LTAP/FeatureServer
+875bb8da874642aead691d6b84b8b998,Sidewalk_Inventory,https://services9.arcgis.com/hUiJ0kKwHN6Cf0DY/arcgis/rest/services/Sidewalk_Inventory/FeatureServer
+c88b9df559674f889fe915897ecbdfd5,DeepWalk Pilot Project,https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/DeepWalk_Pilot_Project/FeatureServer
+c97362c8e47944fda31ddd7955ca88d2,ADA_ROW_Sidewalks_Symbolized_View_Layer,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/ADA_ROW_Sidewalks_Symbolized_View_Layer/FeatureServer
+d7b78138fd4c4bd69db6ee554ca7ed41,Hillsborough_Sidewalk_ADA_Compliance_view,https://services9.arcgis.com/anCftkT1yrgnHpb2/arcgis/rest/services/Hillsborough_Sidewalk_ADA_Compliance_view/FeatureServer
+1a7740c898624a5d8690bdd38b35c19e,McCall_VL_ADA_Sidewalk_Points,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/McCall_VL_ADA_Sidewalk_Points/FeatureServer
+f5546fb01f2e4886b2dc012b99eb00a4,Pedestrian Location Inventory with Curb Ramp & Signal Button Inspections,https://services.arcgis.com/qWbGMYB49y8mLbRt/arcgis/rest/services/Curb_Ramp_and_Ped_Signal_Collection_2024_Onward_/FeatureServer
+1a014a6c013b41acafc97aeae68de956,LC ADA Sidewalk Inspections - Ramps,https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/LC_ADA_Sidewalk_Inspections/FeatureServer
+8a7e59a4067a4063b3666aa1474983a9,Sidewalks & Pedestrian Curb Ramps,https://services7.arcgis.com/cw66lBk1O7OM8APn/arcgis/rest/services/SidewalkPedestrianCurbRamp2/FeatureServer
+42ff9d5fc4314e4eab8e678109d9cf2a,ADA_Ramps2025_v2,https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/ADA_Ramps2025_v2/FeatureServer
+6430b8864bda48b9afd0ad78e08bac52,Sidewalks,https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/Sidewalks/FeatureServer
+e16c4f62c73649c7be5b2007fcc7cd38,ADA Sidewalk Inspections,https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/ADA_Sidewalk_Inspections/FeatureServer
+9e052b3a62674b61b6dbdbefc8df0cd0,ADA Curb Ramps_,https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/ADA_Curb_Ramps_/FeatureServer
+4edfe8c64847470790fc93f86e71a8be,Existing Sidewalks,https://services9.arcgis.com/HL9ATGSAqWWDHkvl/arcgis/rest/services/SideWalksExisting/FeatureServer
+ac43615140ac4a219ee9e7490bedae93,Pedestrian Curb Ramp and Signal Button Inspections - 2018 to 2023,https://services.arcgis.com/qWbGMYB49y8mLbRt/arcgis/rest/services/Curb_Ramps_and_Signals_2023_and_Earlier/FeatureServer
+0694d422e61a4b128c4e57f6e34fa967,ADA Sidewalk Assessments,https://services3.arcgis.com/NIOS5f3vobGvnGtD/arcgis/rest/services/ADA_Sidewalk_Assessments/FeatureServer
+76162fc560774db491282462d05da120,Accessible Sidewalks,https://services7.arcgis.com/p0Gk2nDbPs7KEqSZ/arcgis/rest/services/ADASidewalks_1/FeatureServer
+1313f5bd3d864e5296604921c9a5191f,Crosswalks,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Crosswalks_2_view/FeatureServer
+62640b53b58b4f69b397fd8aca3b5cdb,MnDot ADA Database_ViewLayer,https://services.arcgis.com/aDVuwZJfhoSYo0Ie/arcgis/rest/services/MnDot_ADA_Database_ViewLayer/FeatureServer
+c338598c27d44f0fab61cf9baf34244b,Sidewalks_Point,https://services9.arcgis.com/EliR7QuE0alHF73S/arcgis/rest/services/Sidewalks_Point/FeatureServer
+859934dd69224f9fa8bc8d1d599f91e6,ADA_ROW_Defects_Symbolized_View Layer,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/ADA_ROW_Defects_Symbolized_View_Layer/FeatureServer
+0906e669bef8478aaa07a4ec67e3d8e3,Hazards,https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/Hazards/FeatureServer
+d475bd9b29e44a2d9efa006b2b054c73,ADA_ROW_Curb_Ramps_finalized,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/ADA_ROW_Curb_Ramps_finalized/FeatureServer
+9d508f3c9c9846eaa417522d471e7aae,Chelan_ADA_Sidewalk_Points,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Chelan_ADA_Sidewalk_Points/FeatureServer
+d88e15bc9a1f4d88b2778d6c40c0a59c,Plymouth ADA Trails and Sidewalks,https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Plymouth_ADA_Trails_and_Sidewalks/FeatureServer
+bc8ac8606a574d7b80479b9640b6a44b,Lane County ADA Ramp locations & Inspections,https://services1.arcgis.com/FNSBkbt9MsC1V9Cx/arcgis/rest/services/ADARamps_Locations/FeatureServer
+aeb809ac76b24c72af8e2ce62c6abf0b,SidewalkInventory_DEMO,https://services1.arcgis.com/FxX0ybnXnF4EyInS/arcgis/rest/services/SidewalkInventory_DEMO/FeatureServer
+f8b610d41fc4494d8510687bf079ee33,Street and Transportation Viewer,https://services.arcgis.com/8O9UlSTnqjKptoda/arcgis/rest/services/Street_and_Transportation_Viewer/FeatureServer
+24f2a0e021cf4b1a912d0bcd7dbce1ef,Sidewalks_Point_ReadOnly,https://services9.arcgis.com/EliR7QuE0alHF73S/arcgis/rest/services/Sidewalks_Point_ReadOnly/FeatureServer
+a4705ef75c6c4ddaa9d5c36e48815c61,MU_Sidewalks,https://services9.arcgis.com/vKUT5uaS4GmIDSaU/arcgis/rest/services/MU_Sidewalks/FeatureServer
+0eb422c17ac6457c93f4c790e3df71f6,Sidewalks 2018,https://services.arcgis.com/r4A0V7UzH9fcLVvv/arcgis/rest/services/Sidewalks/FeatureServer
+5c75d176603749dfa10a3c2abb0c90cd,Transition_Plan_ADA_Ramps_Update_viewer (for sharing),https://services.arcgis.com/ZZ0KZXZVmgB1v555/arcgis/rest/services/Transition_Plan_ADA_Ramps_Update_VIEW/FeatureServer
+4dd3bef1d8e14d54bc224f45660590b4,NCDOT Division 4 ADA Curb Ramp Inventory Published View,https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_Division_4_ADA_Curb_Ramp_Inventory_Published_View/FeatureServer
+5df741cac2204044be85e60e65060593,Plymouth ADA Curb Ramps,https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Plymouth_ADA_Curb_Ramps/FeatureServer
+887209b32cfe44f399d82ba6b5a81c3b,HLA Prosser ADA Transition Plan Inventory_WFL1,https://services6.arcgis.com/jqbXalWCf49sK7ff/arcgis/rest/services/HLA_Prosser_ADA_Transition_Plan_Inventory_WFL1/FeatureServer
+8b27d578d71a43a0add7e557976da834,NCDOT Division 2 ADA Curb Ramp Inventory Published View,https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_Division_2_ADA_Curb_Ramp_Inventory_Published_View/FeatureServer
+18178025ad33496b8d0272ec0e2973c0,McCall_Sidewalk_Points_Priority_Rating_VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/McCall_Sidewalk_Points_Priority_Rating_VL/FeatureServer
+5ac2562e465f4d538780bb88c45626af,Hp200_Service,https://services2.arcgis.com/LNyGjxxQBXWW0vo0/arcgis/rest/services/Hp200_Service/FeatureServer
+be4ddf131b3c479dbb8ece4047b035ec,Rockwood_Cross_Slope_at_Interval_1,https://services8.arcgis.com/FyfDioaRpWMzMHLt/arcgis/rest/services/Rockwood_Cross_Slope_at_Interval_1/FeatureServer
+0a4cddf0648f48f687ddf39182f43550,Elwood ADA Ramps,https://services.arcgis.com/WO41K9zxsNclVVfS/arcgis/rest/services/Elwood_ADA_Ramps/FeatureServer
+5e945fe2356941cbb010d3f3d848fbdc,St Paul Sidewalks,https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/St_Paul_Sidewalks/FeatureServer
+d1505b95d31a48aaabf3ea8b087c53b7,ADA_Ramp_SCORE_View,https://services6.arcgis.com/TFkOPx3Uro4KZkmF/arcgis/rest/services/ADA_Ramp_SCORE_View/FeatureServer
+e407f962357f464c993c6bcfebd2f455,Task 2 Desktop Review_WFL1 view,https://services5.arcgis.com/LRFINELUxT2pl2Br/arcgis/rest/services/Task_2_Desktop_Review_WFL1_view/FeatureServer
+b5d04f60d3144ac487d18749613e633d,Hillsborough_Sidewalk_Data_View,https://services9.arcgis.com/anCftkT1yrgnHpb2/arcgis/rest/services/Hillsborough_Sidewalk_Data_View/FeatureServer
+90aab922355a4219bca80d66dcd95146,Sidewalk Linear,https://services.arcgis.com/aCxIMhLp85dmgutS/arcgis/rest/services/Sidewalk_Linear/FeatureServer
+462746f5ad374378b73ae2f9acc5e206,Sidewalk ADA Compliance_WFL1,https://services.arcgis.com/9Jk4Zl9KofTtvg3x/arcgis/rest/services/Sidewalk_ADA_Compliance_WFL1/FeatureServer
+ed9c998b4f304209ae268a68992d7beb,ADA,https://services6.arcgis.com/pfYVZeetxp5mgzO5/arcgis/rest/services/ADA/FeatureServer
+dc50951fe6f04b62816dd9ba4d9775f4,ADA_Compliance,https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/ADA_Compliance/FeatureServer
+ed62705c066e4c439a099a2a5caa8849,Curb Ramps,https://services9.arcgis.com/HL9ATGSAqWWDHkvl/arcgis/rest/services/curbramps2/FeatureServer
+1f464ae5e8d8428eb853657ea54b1783,SidewalksCurbRamps_View,https://services7.arcgis.com/ak8ujN98FhUpXBaN/arcgis/rest/services/SidewalksCurbRamps_View/FeatureServer
+a9fd5de3aaea41f491724f7b2da029e0,Public Right of Way Facilities view,https://services2.arcgis.com/7YcJOHUBjYCdeo36/arcgis/rest/services/Public_Right_of_Way_Facilities_view/FeatureServer
+4b77ef9cd3244cabb3def7251f6b88ee,Minneapolis ADA Ped Ramps View Layer,https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/Minneapolis_ADA_Ped_Ramps_-_View_Layer_/FeatureServer
+4929ad39dd6c425f84dcad678c34f9c7,Complete Streets Indicators_WFL1,https://services.arcgis.com/oNvpY90qsPDizwkN/arcgis/rest/services/Complete_Streets_Indicators_WFL1/FeatureServer
+3d901c541c38417a99d773d2141df3fd,Sidewalk Assessment,https://services3.arcgis.com/DYeLoYY7gc5eeTMj/arcgis/rest/services/Sidewalk_Assessment/FeatureServer
+d3549a48846e42fcbf8ef74a13a858fa,AOL_PublicMap,https://services6.arcgis.com/LVO3CrAQkiOXGQaK/arcgis/rest/services/AOL_PublicMap/FeatureServer
+18cf32c5f62b4717a41ecff227e4a15a,Payette_Sidewalk_PointsVL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Payette_Sidewalk_PointsVL/FeatureServer
+22597cd7f53c433da26bebc3a3e39276,ADA VDOT SRA (stakeholder),https://services.arcgis.com/4fG3YBzBoefRGq66/arcgis/rest/services/ADA_VDOT_SRA_(stakeholder)/FeatureServer
+efcb26423cd04b898938cda32cc5b442,ADA_MTStateCapitol_Inventory,https://services.arcgis.com/qnjIrwR8z5Izc0ij/arcgis/rest/services/ADA_MTStateCapitol_Inventory/FeatureServer
+df7fd5dd3623458f890a898bde146c8f,TrinidadReview_AGOL_Public,https://services2.arcgis.com/ZkOsbg84o8DsPPaP/arcgis/rest/services/TrinidadReview_AGOL_Public/FeatureServer
+5dd51ee8804a4060bc78b796b2dfc018,ADARamps_PassFail_Status_PUBLIC_MultiForm,https://services1.arcgis.com/FNSBkbt9MsC1V9Cx/arcgis/rest/services/ADARamps_PassFail_Status_PUBLIC_MultiForm/FeatureServer
+9f087b6df8954b118daf94ca579b7bda,Elgin_CyclomediaData_WFL1,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Elgin_CyclomediaData_WFL1/FeatureServer
+c7092fa547004b54a8cc43c1a47b7c9d,OG_ADA Curb Ramps and Sidewalks V2_MIL1,https://services.arcgis.com/gr7sYYW0YAciUIIG/arcgis/rest/services/OG_ADA_Curb_Ramps_and_Sidewalks_V2_MIL1/FeatureServer
+d161d9ac197648278bf4651e237d2c4a,DerbyDeliverableMap_WFL1,https://services8.arcgis.com/ZybleXItoWGv9yUU/arcgis/rest/services/DerbyDeliverableMap_WFL1/FeatureServer
+702e04758b9943baae1afeca6a744f8e,Elgin Data_WFL1,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Elgin_Data_WFL1/FeatureServer
+bab71530cf9f4e0081179dce40e4c0ce,SideWalksCatawba,https://services2.arcgis.com/PHE9qNOpoV9nz2FG/arcgis/rest/services/SideWalksCatawba/FeatureServer
+9f5f4aff177144b9bc5e51fa988e0691,ADARampUpdate,https://services.arcgis.com/ZZ0KZXZVmgB1v555/arcgis/rest/services/ADARampUpdate/FeatureServer
+708457ee7a7f4cd1bddf236b5cb51d2a,Jordan_ADA_ViewPublic,https://services3.arcgis.com/9BbOAlb5SG1aGv41/arcgis/rest/services/Jordan_ADA_ViewPublic/FeatureServer
+4de0b44ebf6d4ad99eef3d719b3379e6,Curb Ramp DW Projects,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Curb_Ramp_DW_Projects/FeatureServer
+d528a565f6cf45b98c4feacacc673cfa,Highest_Priority_Curb_Ramps,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Highest_Priority_Curb_Ramps/FeatureServer
+6e7f3863735a449a8341a56d1a066e02,Sandpoint_WFL1,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Sandpoint_WFL1/FeatureServer
+38e9f2b0a4b144f4ba39a95cdcc9f1a6,Sandpoint Data,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Sandpoint_Data/FeatureServer
+49d90b66c7ad45d48c5040f02c7626c6,Bridge Prioritization,https://services3.arcgis.com/hhEKAygGeXKbVP04/arcgis/rest/services/Bridge_Prioritization/FeatureServer
+245a658891e3413f9507cf875d9f4cc9,Pedestrian_Dashboard,https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/Pedestrian_Dashboard/FeatureServer
+a86c85648ee84a7abc26709cde9e226a,Hillsborough_Ramp_Data_View,https://services9.arcgis.com/anCftkT1yrgnHpb2/arcgis/rest/services/Hillsborough_Ramp_Data_View/FeatureServer
+eada97055e1f4b2883e94f4452b202f6,LincolnwoodCR VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/LincolnwoodCR_VL/FeatureServer
+ca7058f01ebd4f36b36bba7460fb1847,City of Baytown ADA Self Evaluation,https://services8.arcgis.com/2iaYWEMdQLPv0ZUw/arcgis/rest/services/Baytown_ADA_Self_Evaluation/FeatureServer
+1862f4eb488949ce9418274daf61e3ba,San Angelo ADA - DW XSlope and Clear Width Summary,https://services2.arcgis.com/S5d6CWOTC6u65yob/arcgis/rest/services/DW_XSlope_and_Clear_Width_Summary/FeatureServer
+5ad9782074104463914680a136e6a52c,Minneapolis_Ped_Ramps_TMR_Contractor,https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/Minneapolis_Ped_Ramps_TMR_Contractor/FeatureServer
+6e6229178d034f508eee59a5b79e44bf,Germantown MARC Station Existing Features,https://services1.arcgis.com/nWsjONL9B4B0DLnV/arcgis/rest/services/Germantown_MARC_Station_Existing_Features/FeatureServer
+d36aa25b6d6e45c8899f305b5bd9a191,Hillside Curb Ramp Rating (all) VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Hillside_Curb_Ramp_Rating_(all)/FeatureServer
+63505310f3e34f419fa2d5d79d4ef45f,Highest_Priority_Curb_Ramps_VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Highest_Priority_Curb_Ramps_VL/FeatureServer
+27c1144920de48e684b1996e5d236868,St Paul Curb Ramps Points,https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/St_Paul_Curb_Ramps_Points/FeatureServer
+039adfef218b4ecfa1cc21c18686daf6,Curb_Ramps_Priorities_VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Curb_Ramps_Priorities_VL/FeatureServer
+eddfb6f010574ebd9bb13861d710833c,Curb Ramps Mecca Blvd,https://services.arcgis.com/aCxIMhLp85dmgutS/arcgis/rest/services/Curb_Ramps_Mecca_Blvd/FeatureServer
+1146e7c13a114ffd858d41b9d919d854,2026 ADA Ramp Survey,https://services1.arcgis.com/yRJwhpord26CsXKm/arcgis/rest/services/2026_ADA_Ramp_Survey/FeatureServer
+ba4e499860a745c2aed4e8c58a0926a4,Curb Ramps,https://services.arcgis.com/aCxIMhLp85dmgutS/arcgis/rest/services/Curb_Ramps/FeatureServer
+00f362bd61714cb480892ac4611fe33e,backup ADA,https://services2.arcgis.com/OIAIimblRxPs0xxc/arcgis/rest/services/backup_ADA/FeatureServer
+55d4b01550614333a85fa2f12bee3318,R_031728_000 MnDOT Pedestrian Walkway Inspection Points,https://services.arcgis.com/aDVuwZJfhoSYo0Ie/arcgis/rest/services/R_031728_000_MnDOT_Pedestrian_Walkway_Inspection_Points/FeatureServer
+f12aa90df7464109b55defd0e8619623,Parallel Ramp_View,https://services6.arcgis.com/TFkOPx3Uro4KZkmF/arcgis/rest/services/Parallel_Ramp_View/FeatureServer
+d3de71f0de3b4997a6c86213fa805ae4,Diagonal Ramp Parallel_View,https://services6.arcgis.com/TFkOPx3Uro4KZkmF/arcgis/rest/services/Diagonal_Ramp_Parallel_View/FeatureServer
+c11681d8b3cb4f8ba87a37b9d3df0f11,Trails,https://services-ap1.arcgis.com/w6r4LlwgJu8O0neQ/arcgis/rest/services/Trails/FeatureServer
+aaf939d6b73b4fa39c048c362a06c185,Footpath_Routable,https://services7.arcgis.com/LVb4XgP0A6XUnzep/arcgis/rest/services/vw_T0_Pathways_Lines_Rtb_OD/FeatureServer
+927f728d5b614fbb97970d9c47fe9821,Transportation_ISO,https://services-ap1.arcgis.com/YQyt7djuXN7rQyg4/arcgis/rest/services/Transportation_ISO/FeatureServer
+7b21f4c8c9864448bc808f514e7739c7,Paths,https://services.arcgis.com/7vyJMxlH6ODgjFtB/arcgis/rest/services/Paths/FeatureServer
+80ed6d705bb445ac8e9e3db77b431b7a,Tracks (OSS),https://services1.arcgis.com/CPYspmTk3abe6d7i/arcgis/rest/services/tracks_editted/FeatureServer
+77f2b44d750545f49209fae5a7981549,Active Transport Mapping,https://services7.arcgis.com/SqbRuGmmUbhRpdi1/arcgis/rest/services/Active_Transport_Mapping/FeatureServer
+1a954238fe6e40bcbd4f4f772497c369,Transpo_UTN_Master_Plan_ConfigView,https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/UTN_Trails_Merged_07_29_2025_2286b/FeatureServer/0
+f896ebeb451a445596d8812b8d4178fc,Footpath Types,https://services6.arcgis.com/UphqjK3yJGEvvlyt/arcgis/rest/services/Footpath_Types/FeatureServer
+f8d97e9c0e25474e8383fb30f6df79f3,Footpath_AMP_2024_Condition,https://services6.arcgis.com/UphqjK3yJGEvvlyt/arcgis/rest/services/Footpath_AMP_2024_Condition/FeatureServer
+de41cf66ad1b4c679e64b56401a90140,Footpaths and Pedestrian Streets,https://services.arcgis.com/7vyJMxlH6ODgjFtB/arcgis/rest/services/Footpaths_and_Pedestrian_Streets/FeatureServer
+2739a451a90c4a3283be4ccd6a6a12a9,APPA Features and Facilities,https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/ANST_Facilities/FeatureServer
+d6527951a1fb45e5a58e3e71bbb559d7,Financial Asset Layer,https://services6.arcgis.com/UphqjK3yJGEvvlyt/arcgis/rest/services/Financial_Asset_Layer/FeatureServer
+1f6224f886a84c6283490fd0604e0574,"BSC – Footpaths, OpenStreetMap walking network",https://services3.arcgis.com/lOWgvXGCzs0MJj0p/arcgis/rest/services/chodniky/FeatureServer
+e1db91b323ef4f7d95626bb7bf6f2ee2,KURA Road Assets Inventory_WFL1,https://services6.arcgis.com/qXt4GYHCbsggZJB2/arcgis/rest/services/KURA_Road_Assets_Inventory_WFL1/FeatureServer
+c5e79167495b48dd98203b85f7cb16c3,METRANS_Collector,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/METRANS_Collector/FeatureServer
+2942b2ba4e8f4ffa8d0eb15efce74631,FloodingProjectMarc20232906,https://services6.arcgis.com/UphqjK3yJGEvvlyt/arcgis/rest/services/FloodingProjectMarc20232906/FeatureServer
+c57ad4ec5b5d4970a410522f72b1594d,Structures,https://services2.arcgis.com/cHGEnmsJ165IBJRM/arcgis/rest/services/STRT_Structures_RIMS/FeatureServer
+174830b9dd08495d8a3d2d37cb64fab1,D1 Trail Map,https://services1.arcgis.com/8CpMUd3fdw6aXef7/arcgis/rest/services/D1_Trail_Map/FeatureServer
+2d5f15fefd7f43bea8625a3447683f09,Updated Mendocino Trails Map_WFL1,https://services1.arcgis.com/8CpMUd3fdw6aXef7/arcgis/rest/services/Updated_Mendocino_Trails_Map_WFL1/FeatureServer
+aa85a01461dd4dde9486ac2186690a0d,Updated TAG Comment Map for Mendocino_WFL1,https://services1.arcgis.com/8CpMUd3fdw6aXef7/arcgis/rest/services/Updated_TAG_Comment_Map_for_Mendocino_WFL1/FeatureServer
+5714333b2cd741ea80525b13e259a927,ATC UpdateFeatures,https://services9.arcgis.com/Nb3RpWJ36xRlYQj2/arcgis/rest/services/UpdateFeatures/FeatureServer
+8a233aa8d6064e3aa08a876265d231e0,PLOSData,https://services7.arcgis.com/Ycfl2JpmVtmmdeQE/arcgis/rest/services/PLOSData/FeatureServer
+e45f41ebc26e4ff496457554983b64c3,Updated TAG Comment Map_WFL1,https://services1.arcgis.com/8CpMUd3fdw6aXef7/arcgis/rest/services/Updated_TAG_Comment_Map_WFL1/FeatureServer
+0c0e8ec3aea44d4982ebf771acf0d3ef,Alexis Comment Map_WFL1,https://services1.arcgis.com/8CpMUd3fdw6aXef7/arcgis/rest/services/Alexis_Comment_Map_WFL1/FeatureServer
+a05a1ed39df84d7197668e8a51d456b9,ShorelineSurvey2022_V3,https://services2.arcgis.com/wCOMu5IS7YdSyPNx/arcgis/rest/services/service_2a665510b0de40ed8923371a3cbd9f79/FeatureServer
+4b6ea8edb211445fad3246ab0e1c2bc7,CMP Assets_Lines,https://services1.arcgis.com/CPYspmTk3abe6d7i/arcgis/rest/services/CMP_Assets_Lines/FeatureServer
+586d9211de034601a33677efcbec4bfa,Level Of Traffic Stress (Rickenbacker only),https://services1.arcgis.com/EjjnBtwS9ivTGI8x/arcgis/rest/services/Level_Of_Traffic_Stress/FeatureServer
+1894d3d85d804a13a4b337270eb3afe9,Core Data Non WMS,https://services-eu1.arcgis.com/0zuv5ZFEncBv7NQQ/arcgis/rest/services/Core_Data_Non_WMS/FeatureServer
+20b8633a7d0f4384ae22f16b395f36fa,Brush Cutting Map 2025_2030,https://services6.arcgis.com/UphqjK3yJGEvvlyt/arcgis/rest/services/Brush_Cutting_Map_2025_2030_WFL1/FeatureServer
+3e7c7634bfa545cc84e7ca97890a4fac,Structure_FieldMaps_Layers,https://services2.arcgis.com/cHGEnmsJ165IBJRM/arcgis/rest/services/Structure_FieldMaps_Layers/FeatureServer
+c4a79a1fb2694743b16692be9a4fb437,Project_Tracking,https://services7.arcgis.com/fYo0MzZK0xbH6NAv/arcgis/rest/services/Project_Tracking/FeatureServer
+9acb2d031c0847d982f4dd2448c26474,Ang Mo Kio in 3D_WFL1,https://services5.arcgis.com/XqaKEQIgV03geG0E/arcgis/rest/services/Ang_Mo_Kio_in_3D_WFL1/FeatureServer
+daa9d52a9a064ee1814e731a53567743,service_1e76bb6eb3fa40c696b070511daada54,https://services.arcgis.com/hBEMHCkbQdfV906F/arcgis/rest/services/service_1e76bb6eb3fa40c696b070511daada54/FeatureServer
+5fa19bbf15e445d1be02397e8099f0c9,Lane Cove PAMP - Site Audit_form,https://services6.arcgis.com/NmIs7CMv1PRlGJRY/arcgis/rest/services/service_68275ac3446e4f9ea08306ce571f4674_form/FeatureServer
+8cf86ffeda074b069de0488bf22b737d,Lane Cove PAMP - Additional Audit_form,https://services6.arcgis.com/NmIs7CMv1PRlGJRY/arcgis/rest/services/service_0fa4152fafae4f2d955ed3e6960b17a6_form/FeatureServer
+a7ce8f868b2b456a85c446dd79f19f36,WRI Road Safety Mapping,https://services5.arcgis.com/YfKU4zOjO3YYNdSW/arcgis/rest/services/service_1e76bb6eb3fa40c696b070511daada54/FeatureServer
+7a2bce9ae5bb42d2b7e7d8b2f64113e8,WMS Day and Night TEST_form,https://services-ap1.arcgis.com/EjSjUmgiWkyUdChN/arcgis/rest/services/survey123_6a47e9df44fc4c2fa4141d778d151c26_form/FeatureServer
+8f8c883a2b324a03bce35b418ac54af8,SUPERSEDED Footpaths_Predictor_V2,https://services6.arcgis.com/UphqjK3yJGEvvlyt/arcgis/rest/services/Footpaths_Predictor_V2/FeatureServer
+a3150f4400524b5fbf05e1a38077b869,Walk My Street DAY AND NIGHT_form,https://services-ap1.arcgis.com/EjSjUmgiWkyUdChN/arcgis/rest/services/survey123_537b5a0cee054fd2a862c2759f614277_form/FeatureServer
+407ae56d430743f7b288442545282822,Sporting Grounds Survey - Green Equity Project_form,https://services5.arcgis.com/Lmcs3aS4AodOs221/arcgis/rest/services/survey123_4afb74c3a3f24ac9a5933bc3dd7f99a5_form/FeatureServer
+a4092bc6290b4daa8b9f1c9a3e7ebb1a,Sporting Grounds Survey - Green Equity Project,https://services5.arcgis.com/Lmcs3aS4AodOs221/arcgis/rest/services/survey123_4afb74c3a3f24ac9a5933bc3dd7f99a5/FeatureServer
+0a96a946ebac4cdc97b43fecab9b2e72,Sporting Grounds - Greenspace Quality Assessment Framework,https://services5.arcgis.com/Lmcs3aS4AodOs221/arcgis/rest/services/survey123_9d23b9bf4eda4327899fac690703159f/FeatureServer
+e00b71cb47e64e5189a7b1bdf5907ce5,Loganlea Meadowbrook General Online Survey_form,https://services-ap1.arcgis.com/EjSjUmgiWkyUdChN/arcgis/rest/services/survey123_58b78ebf780f48d4a4ee637e8c240618_form/FeatureServer
+982a9f9e51af47bda0df84331837963e,Pedway and ADA Improvement Locations,https://services2.arcgis.com/zfDSLldsAGQfwUz9/arcgis/rest/services/ADA_Upgrade/FeatureServer
+b69cef9d8a07423eb89757f0e479e509,"Analyzing Pedestrian Accidents to Inform Sidewalk Expansion in Durham, NC (2025)",https://services1.arcgis.com/aT1T0pU1ZdpuDk1t/arcgis/rest/services/Informing_Durham_County_Sidewalk_Expansion_Using_Pedestrian_Accident_Locations_WFL1/FeatureServer
+c3f9394fa3b345bf9e3bdb32840d549a,Pedestrian Network Area,https://services1.arcgis.com/JOTjMnANji9YTrZ2/arcgis/rest/services/Pedestrian_Network_Polygon/FeatureServer
+10854b6040a74950abeab5502c69fe77,Sidewalks (Mapped Areas),https://services5.arcgis.com/7nsPwEMP38bSkCjy/arcgis/rest/services/Sidewalks_Mapped_Areas/FeatureServer
+eee663dc61b24f819ac565d830d993b5,TU Curb Cuts,https://services.arcgis.com/6fiE7QkLWSPMd0N5/arcgis/rest/services/TU Curb Cuts/FeatureServer
+03bbceee277946529c25cb0edd3cb784,TU Tactile Paving from Curb Cuts,https://services.arcgis.com/6fiE7QkLWSPMd0N5/arcgis/rest/services/TU_Tactile_Paving_from_Curb_Cuts/FeatureServer
+0633e462e2e24901b7de0b955543eb08,Sidewalk Inventory_WFL1,https://services1.arcgis.com/6NNMHuq8MYlPbI46/arcgis/rest/services/Sidewalk_Inventory_WFL1/FeatureServer
+e9eeab67f3e948c998b18361ec8435d3,Urban Trail Network (Public),https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/Urban_Trails_Network_Public_view/FeatureServer
+190f9e6e86a849ecbfd75138722f1b14,Wildwood Parks and Trails,https://services8.arcgis.com/rDXXA5lcGuU7OXIY/arcgis/rest/services/Parks_and_Tails_WW/FeatureServer
+e25153ab4448463fbf26e31b044bc33b,Portage_County_Bike_and_Pedestrian_Plan_2025_Overall_Web_Map,https://services6.arcgis.com/Zis1U6AMAVmy1F0N/arcgis/rest/services/Portage_County_Bike_and_Pedestrian_Plan_2025_Overall_Web_Map/FeatureServer
+648733d22af848ac8e0472ce5cf7ea49,Recreation,https://services3.arcgis.com/iyxn6vYlFg33dv0b/arcgis/rest/services/Recreation/FeatureServer
+9d9ba5370ede449899ceb824763a7ebc,ubcv_transport_SteepRoutes_view,https://services2.arcgis.com/NlsizNmbMFiinWw4/arcgis/rest/services/ubcv_transport_SteepRoutes_view/FeatureServer
+32458249f1f646678628c9d33a610b98,Bike Map 2_WFL1,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/Bike_Map_2_WFL1/FeatureServer
+5f20c480f43642f191b275b8a68ca06b,High Injury Network,https://services1.arcgis.com/YZCmUqbcsUpOKfj7/arcgis/rest/services/High_Injury_Network/FeatureServer
+09377210680a4d9a8a5359a35e3a7c3d,SEWRPC Bike Lanes,https://services5.arcgis.com/ZrPVNtByTK88ebut/arcgis/rest/services/Bike_Lanes_WI/FeatureServer
+3cfc9b4a1da247cfa4fa3fc35342eca8,Seattle Transportation Plan Bicycle Element,https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Seattle_Transportation_Plan_Bicycle_Element/FeatureServer
+1bedae5f14d14c16af47f7c52758693c,Urban Navigator_ Shortcut Discovery_WFL2,https://services7.arcgis.com/AJbWLzAgoYuSYK87/arcgis/rest/services/Urban_Navigator__Shortcut_Discovery_WFL2/FeatureServer
+7e15b6e762454dc89ee976ac750d970c,Transportation Public,https://services1.arcgis.com/HypAr72I39xWsrNH/arcgis/rest/services/Transportation_Public/FeatureServer
+8ef63c8d27374285b2fc9498b5fcd13e,StoryMap Transportation Network,https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/StoryMap_Transportation_Network/FeatureServer
+c28d290ee49a49bba9976d713bb4f44c,PedestrianAccess_KMarchioni,https://services.arcgis.com/8vL8ZFWfQxhb4uIP/arcgis/rest/services/pedestrianaccess_kmarchioni/FeatureServer
+65d849dd443e4a95ba6b2b3820da8520,VRU Map Final_WFL1,https://services1.arcgis.com/ceiitspzDAHrdGO1/arcgis/rest/services/VRU_Map_Final_WFL1/FeatureServer
+9519a0e78365440bb42d4e0a04bb5c14,The Living Neighborhood_WFL1,https://services1.arcgis.com/Cb0IBWD8pc1U8LHX/arcgis/rest/services/The_Living_Neighborhood_WFL1/FeatureServer
+3b6bb3b440384117afd3bcb4f59bd90f,Stockton Blvd BRT Multimodal Conditions,https://services3.arcgis.com/q5Jezm9AgzqyE7Q6/arcgis/rest/services/Stockton_Blvd_BRT_Existing_Conditions/FeatureServer
+c0e4706901c34d91b6843e2f39f54d0b,plg620_immediate_surrounding_WFL1,https://services7.arcgis.com/mbC97TSabuNgCnce/arcgis/rest/services/plg620_immediate_surrounding_WFL1/FeatureServer
+68820f3f2c5b4a18ad199f9d1935c0a0,ggr376 raw stuff_WFL1,https://services1.arcgis.com/9NvE8jKNWWlDGsUJ/arcgis/rest/services/ggr376_raw_stuff_WFL1/FeatureServer
+56f24c29babd46a68a5d3b9b2fe46cc5,TAG update_WFL1,https://services1.arcgis.com/8CpMUd3fdw6aXef7/arcgis/rest/services/TAG_update_WFL1/FeatureServer
+8dac70e841ac43a3b792c1fbeaaf57f0,Malaga_Lines,https://services1.arcgis.com/xnOV358bj0tLwxji/arcgis/rest/services/Malaga_Lines/FeatureServer
+cbbc0f9434bf424b820849b3d6f8cc5a,Kahnawake_Tourism_features,https://services1.arcgis.com/VAI453sU9tG9rSmh/arcgis/rest/services/Kahnawake_Tourism_features/FeatureServer
+136b8f87668048858b092ff0e1045b46,Metro Bus Stops 2023 - 2025,https://services.arcgis.com/neT9SoYxizqTHZPH/arcgis/rest/services/Metro_Bus_Stops_2023_to_2025/FeatureServer
+fefbe3a217ca40c78a93d4c5738d561f,SS4A_Tasks_WFL1,https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/SS4A_Tasks_WFL1/FeatureServer
+a12cec0f98e748b8aac6242803813905,Bike Map Version 2_WFL1,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/Bike_Map_Version_2_WFL1/FeatureServer
+617705d7437446f6897e489fd43e1d67,City of Portsmouth Safe Streets and Roads for All (SS4A) Survey,https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/service_c0063c80081b44788ada23349c29edbd/FeatureServer
+ca1b7767aaf442c593dd046b8ed68b40,12142023,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/12142023/FeatureServer
+912be006e64d40ea9104759e4cee64d7,HH_WebMap_SF_WFL1,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/HH_WebMap_SF_WFL1/FeatureServer
+4527cba2d12c49a49479ec5544f73fe9,TMACC_Bus_Collection,https://services1.arcgis.com/xnOV358bj0tLwxji/arcgis/rest/services/TMACC_Bus_Collection/FeatureServer
+4942a642f2b34b44910dc9db28a7840e,NEWWEBLAYER,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/NEWWEBLAYER/FeatureServer
+d8d5d6bd00e3479f9741baaaa26112f8,foodbanks,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/foodbanks/FeatureServer
+e70818725aa54db3aaf1ecf718741a3b,Food layers,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/Food_layers/FeatureServer
+341009fe226b4cdba0c58da4bd655165,11_16,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/11_16/FeatureServer
+46957a660ae34f6ebcb242ad8115e48a,HHSteve_WFL1,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/HHSteve_WFL1/FeatureServer
+474998338a6d4832838cdd77f3361492,PROW_ADA,https://services7.arcgis.com/PF9MJiaP5KT319Md/arcgis/rest/services/PROW_ADA/FeatureServer
+ab46d03893e643019019433164c29fff,Pedestrian Safety Master Plan Public Outreach,https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/survey123_9643e698fedd4de9883c3454ce5e9960/FeatureServer
+d6e995223fb54d368d4042a5b5624494,Traffic and Transportation DEV,https://services3.arcgis.com/qrcTTRTwUoS8N47o/arcgis/rest/services/Traffic_and_Transportation_DEV/FeatureServer
+d9609ace5ea84eac9dcb8c3365b05a10,LATTC_Walk_Audit_Exercise,https://services1.arcgis.com/SR3qQoinKPDDgNe3/arcgis/rest/services/LATTC_Walk_Audit_Exercise/FeatureServer
+c0add1a62f3b42d0bf3851bc498883c4,Westborough Active Transportation Plan Public Survey_form,https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/service_3fd1f2eaf1d2458982b70d092681795e_form/FeatureServer
+1643857110064639b2f6acf83bcf964e,Proposed_vs_All_WFL1,https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Proposed_vs_All_WFL1/FeatureServer
+35b2e31aef394a6daf0511495cc1f38d,socioeconomic,https://services6.arcgis.com/G4h3lHHZwMlF69mb/arcgis/rest/services/socioeconomic/FeatureServer
+dda4d63fdb3a4894a53d87a2aaedade3,Sidewalks HJ,https://services1.arcgis.com/pFF8ASgj829sqx2h/arcgis/rest/services/survey123_9024c07fb5914d90975abeb08b1ca43a/FeatureServer
+cdfefa76530d4464962d60bb798343c1,sacramento_data_collection,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/sacramento_data_collection/FeatureServer
+f12f22615e834093ad3201dba9bfd05f,Campus Pathway Access Audits _Updated__WFL1,https://services6.arcgis.com/xj2fNQwUFCYCWY8a/arcgis/rest/services/Campus_Pathway_Access_Audits__Updated__WFL1/FeatureServer
+49ab1fe757b944a4bdab6c3286d1bd6a,NWI_SLD_WFL1,https://services1.arcgis.com/z5tlnpYHokW9isdE/arcgis/rest/services/NWI_SLD_WFL1/FeatureServer
+d9ec6f46cc99445981e77f7dc4b1b76a,Restoration Suitability Map_WFL1,https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Restoration_Suitability_Map_WFL1/FeatureServer
+bdd5a74c4bd2420191e2b3773378874b,CDTA Field Assessment (FINAL),https://services3.arcgis.com/9qXdejD95RJW2c9F/arcgis/rest/services/CDTA_Field_Assessment_Stops_20220921/FeatureServer
+eda6cb4adb4d441dab7e15379b97dbb0,LATTC_data_collection,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/LATTC_data_collection/FeatureServer
+9896327c1bfe43dc882d681659aaf709,pima_data_collection,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/pima_data_collection/FeatureServer
+5a8990f8607444ca9582d69a38ce0c2e,MassDOT VRU Bus Stops and State Signals 0327,https://services1.arcgis.com/ceiitspzDAHrdGO1/arcgis/rest/services/MassDOT_VRU_Bus_Stops_and_State_Signals_0327/FeatureServer
+91502cbf0c8d4399b1a84506bae4a9b2,sacramento_data_collection_activity,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/sacramento_data_collection_activity/FeatureServer
+5539c283c1bb4eabaff9f10cfcd57e74,data_collection_features_FINAL,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/data_collection_features_FINAL/FeatureServer
+34f6fd41265743a18afd25bc58be622a,sb_example_field_data,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/sb_data_collection/FeatureServer
+90b38864f26a43a5b6835ce769497fb4,Walk Audit Presentation Map 1_WFL1,https://services2.arcgis.com/ZktcQDbWRlii7YHf/arcgis/rest/services/Walk_Audit_Presentation_Map_1_WFL1/FeatureServer
+56ac66c1471a4aa29af8cd032da68e2d,data_collection_layers,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/data_collection_layers/FeatureServer
+f82e1ff53400418a83a7ebbadfb5c087,Eau Claire Transit Working Map,https://services6.arcgis.com/VRN2bGr6Ezohdszr/arcgis/rest/services/Eau_Claire_Transit_Working_Map/FeatureServer
+bebf630781d6485eb9c7b6e9a4e99acb,Buffer_Metro_Bus_Stops,https://services3.arcgis.com/vQ3OYhyPnynK3Zqb/arcgis/rest/services/Buffer_Metro_Bus_Stops/FeatureServer
+2a432e742ce74cd39f0a4e2b8b0a4c42,LATTC_Fall18_data_collection,https://services1.arcgis.com/SR3qQoinKPDDgNe3/arcgis/rest/services/LATTC_Fall18_data_collection/FeatureServer
+234a65992ae549f387c40a68366f9bd3,sb_walk_audit_activity,https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/sb_walk_audit_activity/FeatureServer
+1027f13acafa429b949ab3a34e54bbaa,SMRT_Layers_view,https://services2.arcgis.com/2gKap7KMz7fy1U4a/arcgis/rest/services/SMRT_Layers_view/FeatureServer
+90cb198228b741d0b7f794728f3588c4,Westborough Active Transportation Plan Public Survey_results,https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/survey123_e82080f96d924379b1c6deed125e7dd8_results/FeatureServer
+3c89a26da2544931b9394fc4d6eacf25,OSMCyclewaysInPA_07082020,https://services5.arcgis.com/ZrPVNtByTK88ebut/arcgis/rest/services/OSMCyclewaysInPA_07082020/FeatureServer
+1659a44fbfb240e59b4461cc4d738331,DC Bus Stops,https://services.arcgis.com/neT9SoYxizqTHZPH/arcgis/rest/services/DC Bus Stops/FeatureServer
+9824f1e96b4d467c958145cd93553c5a,BK1258_Strava_data,https://services.arcgis.com/zmBQLV64TsFvEpV0/arcgis/rest/services/BK1258_Strava_data/FeatureServer
+9fd5c6e4bc2346b5bce93509f72058f7,CDTA_BSFA_APPEND_TEST_20221129,https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/CDTA_BSFA_APPEND_TEST_20221129/FeatureServer
+2ad74c16eaf14621a9e1310b262c2c42,S.Burlington Active Transportation Plan Survey,https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/service_b13c712b452f435eb3820ad21ce46256/FeatureServer
+2c68f3f1b5d54cb4b9a6c39b5e86766a,Crosswalk Survey Sample,https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/service_345ba67943c74c4080122ff6f1147e7a/FeatureServer
+9bb17e17b4ce432fa045979dee187828,CDTA BSFA MAP_WFL1,https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/CDTA_BSFA_MAP_WFL1/FeatureServer
+0dff6f0d486a4dbcaf7caf4c169150a9,SMRT_Layers,https://services2.arcgis.com/2gKap7KMz7fy1U4a/arcgis/rest/services/SMRT_Layers/FeatureServer
+7e610f41d35b48e698d49cc5e3113739,BusStops View Layer,https://services.arcgis.com/DN2fPfpggEPlLhP6/arcgis/rest/services/BusStops_View_Layer/FeatureServer
+9230a723b3b04bcb94bbcda485a7d4cc,IVNAWalkAudit,https://services8.arcgis.com/ObgVHnNnB4o62cRK/arcgis/rest/services/IVNAWalkAudit/FeatureServer
+22348ec225f04f1299a0375bce195297,Bike_Walk_Audit,https://services8.arcgis.com/89wxQGCfDfarXwU4/arcgis/rest/services/Bike_Walk_Audit/FeatureServer
+274de3236e094cababe6f8bc349a8474,Blue_Green Go Lines Quarter Mile Circle Buffer view,https://services9.arcgis.com/CmaacumazcxjbVeG/arcgis/rest/services/Blue_Green_Go_Lines_Quarter_Mile_Circle_Buffer_view/FeatureServer
+1f908565ea464515a9046965ea73e5bc,Data_collection_activity,https://services1.arcgis.com/SR3qQoinKPDDgNe3/arcgis/rest/services/Data_collection_activity/FeatureServer
+980590f12405495f96208e0a76a2f00d,Transit_Stops_Turlock,https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/Transit_Stops_Turlock/FeatureServer
+9d5fe9189511464ba0db505dbea5c989,Travel_5_CH_walk,https://services4.arcgis.com/9gRRfrxylkZ3AIPp/arcgis/rest/services/Travel_5_CH_walk/FeatureServer
+6ce65c8c7e3340aa90037b4596cefdbf,Brookland Bus Stops,https://services3.arcgis.com/vQ3OYhyPnynK3Zqb/arcgis/rest/services/Brookland Bus Stops/FeatureServer
+6c5054be239d4d60a15f5a300c6921a7,bus stops within buffer,https://services3.arcgis.com/vQ3OYhyPnynK3Zqb/arcgis/rest/services/bus stops within buffer/FeatureServer
+90c467080461434ca5150ff9aed8b364,GA Smart Communities Challenge Survey Clayton,https://services5.arcgis.com/m528W8U8YDYeMPrQ/arcgis/rest/services/service_a08d799acdff4f7d96782a4ec6299d0c/FeatureServer
+1766976013d14935ab90b32d0d5f9b70,roads ghent,https://services3.arcgis.com/jzslazl8UKsLRsUc/arcgis/rest/services/roads_ghent/FeatureServer
+348d1ba562cf4ca98580cf9092731141,Gold Line Quarter Mile Circle Buffer view,https://services9.arcgis.com/CmaacumazcxjbVeG/arcgis/rest/services/Gold_Line_Quarter_Mile_Circle_Buffer_view/FeatureServer
+1b761caf49824f25a8e36eb9679b38e5,EC Transit Bus Stop Assessment,https://services6.arcgis.com/VRN2bGr6Ezohdszr/arcgis/rest/services/service_08103b0dc93c48f69c0b6e4065d35689/FeatureServer
+f8351a2a3ebb4026a06c23e4d9e9226b,REVISED Bus Stop Survey,https://services6.arcgis.com/VRN2bGr6Ezohdszr/arcgis/rest/services/service_b29e521f2a1748bd93e63a970a5713ca/FeatureServer
+a77a8189c9cf4538a0aba697a48f8e61,Bus Stop Inventory Survey,https://services3.arcgis.com/XCK58m8KzCpcTHDu/arcgis/rest/services/service_4c8ef14d18594396a058e53d07fdef2c/FeatureServer
+28ba60c6598a43998ed15952a5e65c2a,Bike_Walk_Audit_public,https://services8.arcgis.com/89wxQGCfDfarXwU4/arcgis/rest/services/Bike_Walk_Audit_public/FeatureServer
+77454e71042c422ab8432aa44c9aa2f8,Pram Ramp,https://services.arcgis.com/3vStCH7NDoBOZ5zn/arcgis/rest/services/Pram_Ramp/FeatureServer
+af2e441262b84cb69f4617488c2e5b49,Pram Ramp view,https://services-ap1.arcgis.com/lnVW0dLI3fvST2hd/arcgis/rest/services/Pram_Ramp_view/FeatureServer
+a924160f4c7a449496062cf6a2feeaa3,FP_Pram_Ramp_Master_VIEW_BYDA,https://services9.arcgis.com/ZxMT59cWX7ZDKGNk/arcgis/rest/services/FP_Pram_Ramp_Master_VIEW_BYDA/FeatureServer
+d3043bb709514b37ae307b70c98c238d,Verizon Page 9,https://services7.arcgis.com/Dv6cgDvVtm8dWeK2/arcgis/rest/services/Verizon_Page_9/FeatureServer
+e0fb1b94045041fe85676ccd877f84c2,AccessRampsTEST,https://services3.arcgis.com/hMpg7vsYb74pEKjX/arcgis/rest/services/AccessRampsTEST/FeatureServer
+76e5bcaeb5484a17b95faf8825bebfc3,Public Transportation Combined Access to Destination Metric,https://services.arcgis.com/IYrj3otxNjPsrTRD/arcgis/rest/services/Combined_Public_Transportation_Access_to_Destination_Metric/FeatureServer
+1c5298c3b7a040e78ccd215eec846688,PPACG Parcels (2025),https://services1.arcgis.com/0plDVQODvYjBRQXP/arcgis/rest/services/PPACG_Parcels/FeatureServer
+4a5cb15ca6714660909d4f62f2a67a0f,SubmissionRamps2025,https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/SubmissionRamps2025/FeatureServer
+35064aa99132440fae4644206a65a75f,30 Corridor Field Review Data Public View,https://services1.arcgis.com/O1JpcwDW8sjYuddV/arcgis/rest/services/30_Corridor_Field_Review_Data_View/FeatureServer
+831f7684b0654e30b2065c527a0e611a,Connected,https://services.arcgis.com/4qIOeADCgonipFEW/arcgis/rest/services/Connected/FeatureServer
+02d14959e9b241f8bf54530ea71a5c7a,Riverton_ADA_FieldCollection,https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Riverton_ADA_FieldCollection/FeatureServer
+6a369cbcfcc842beb0e82514c8e62d5b,SRTS Data Collection,https://services2.arcgis.com/S5d6CWOTC6u65yob/arcgis/rest/services/SRTS_Data_Collection/FeatureServer
+55de0666572042c4b9b26532ec57b728,Bus Stop Inventory 2023_WFL1,https://services3.arcgis.com/XCK58m8KzCpcTHDu/arcgis/rest/services/Bus_Stop_Inventory_2023_WFL1/FeatureServer
+d69f3beed3d6481099130644f131d0af,District 1 Stop Inventory_WFL1,https://services3.arcgis.com/21H3muniXm83m5hZ/arcgis/rest/services/District_1_Stop_Inventory_WFL1/FeatureServer
+3151a92dfcdb49bc9a2c8e2bcdc6eded,ADA_ramp_points11,https://services8.arcgis.com/b6j5eu5aEFn0jmXy/arcgis/rest/services/ADA_ramp_points11/FeatureServer
+c374e5ba53ca42639060318c380ee7f8,Street Connectivity Map_WFL1,https://services1.arcgis.com/ROSiDsWkQXhsUAs0/arcgis/rest/services/Street_Connectivity_Map_WFL1/FeatureServer
+a8528fa54b7e4ddcaf96e2905707ac28,Albany_ROW_Data_Collection,https://services6.arcgis.com/FyuuHO4sqcgu4Cm1/arcgis/rest/services/service_3f690f59cf174c8b975dd23085285320/FeatureServer
+91eff740ecaf41d0add67f3390ab53dd,Santa Cruz Metro Bus Stop Inventory Survey,https://services8.arcgis.com/A76GjgcBUTTcwFGS/arcgis/rest/services/service_88a1ac9e51c9489fb04febb4478d82b8/FeatureServer
+d429a3772db94187b59c0ae692c891c3,survey_winter_apc_merge,https://services3.arcgis.com/21H3muniXm83m5hZ/arcgis/rest/services/survey_winter_apc_merge/FeatureServer
+5679d82cd3934fd68528727d947227b0,CTDOT ADA Stakeholder Outreach Survey_form,https://services8.arcgis.com/ZybleXItoWGv9yUU/arcgis/rest/services/survey123_8d60c71fc4f14c1ca9860b8f7f258c1d_form/FeatureServer
+19a8d320c9fd49278914048c1b208276,inventory_and_route_layer_merge_2,https://services3.arcgis.com/XCK58m8KzCpcTHDu/arcgis/rest/services/inventory_and_route_layer_merge_2/FeatureServer
+6ba7b4cbc74b4e86ba480005a0a4359c,stop inventory final,https://services3.arcgis.com/XCK58m8KzCpcTHDu/arcgis/rest/services/stop_inventory_final/FeatureServer
+7bc11c91f68b456eb09db367af27b6c8,inventory_and_route_layer_merge,https://services3.arcgis.com/XCK58m8KzCpcTHDu/arcgis/rest/services/inventory_and_route_layer_merge/FeatureServer
+5341f3eabde44ad6a0103ab3855b1863,inventory_and_route_layer_merge_3,https://services3.arcgis.com/XCK58m8KzCpcTHDu/arcgis/rest/services/inventory_and_route_layer_merge_3/FeatureServer
+37f3962f26184905a5e568d7d06aaf7e,Access_Cheminements,https://services1.arcgis.com/V9xtXbeaozrYojAm/arcgis/rest/services/Access_Cheminements/FeatureServer
+6844af0e52b8465eaa1429e44386a63d,VersaillesAccessibiliteCheminements,https://services2.arcgis.com/YECJCCLQCtaylXWh/arcgis/rest/services/VersaillesAccessibiliteCheminements/FeatureServer
+f5ebd238293c47e691c0b15d312ef5aa,VEL_Stationnements_PMR,https://services2.arcgis.com/YECJCCLQCtaylXWh/arcgis/rest/services/VEL_Stationnements_PMR/FeatureServer
+00451bf8dbc44aa1ba1cff24fa5e71e9,Règle 3-30-300 - Sherbrooke (résultats par aire de diffusion),https://services1.arcgis.com/4tUa5jV5OimGjA0s/arcgis/rest/services/Regle_3_30_300_Sherbrooke/FeatureServer
+4eb5bfda970a4c73bb7d40799647a7fb,arrets,https://services1.arcgis.com/5doQ0WUde81lLCzS/arcgis/rest/services/arrets/FeatureServer
+82493a29b37443d6a5ee43bf8466751a,Coll_Beaubois_donnees,https://services7.arcgis.com/v8y9HwJpQF6HBlkp/arcgis/rest/services/Coll_Beaubois_donnees/FeatureServer
+21ae8428e45142ad94cc648e5c2c2b83,ASL_donnees,https://services7.arcgis.com/v8y9HwJpQF6HBlkp/arcgis/rest/services/ASL_donnees/FeatureServer
+b725246852eb4a5cbcaf5c18a21db92c,MDM_2_0_MRC,https://services.arcgis.com/3MrgBYsx9oKZpmLl/arcgis/rest/services/MDM_2_0_MRC/FeatureServer
+49e12c3b561e4c48863d96baceaafeae,Technoparc_20240805,https://services7.arcgis.com/v8y9HwJpQF6HBlkp/arcgis/rest/services/Technoparc_20240805/FeatureServer
+abde73671cfa450cb05a14c054715e98,MDM_2_0_XXX,https://services.arcgis.com/3MrgBYsx9oKZpmLl/arcgis/rest/services/MDM_2_0_XXX/FeatureServer
+f96c2d0a681e44dc8819d28a3f09bdb3,La mobilité et l'accessibilité des zones commerciales périphériques : le cas d'Actisud Metz_form,https://services6.arcgis.com/t1x2fCpzwVTiotcK/arcgis/rest/services/survey123_a76cd005e82e4e138709d1cfaa9f7908_form/FeatureServer
+cb143137658944b1aec924654bf1cdd9,MDM_2_0_Permis_excavation,https://services6.arcgis.com/HI7TYQEbtJTDuWGy/arcgis/rest/services/MDM_2_0_Permis_excavation/FeatureServer
+6c9a5b7bce2f4baba7de0df639e5f1a9,MDM_2_0_Saint_Anselme_19062,https://services3.arcgis.com/TslWnTpEkEn87mEu/arcgis/rest/services/MDM_2_0_Saint_Anselme_19062/FeatureServer
+07fed3df74af49d7b092971c0ca97511,MDM_2_0_Saint_Damien_de_Buckland_19030,https://services3.arcgis.com/TslWnTpEkEn87mEu/arcgis/rest/services/MDM_2_0_Saint_Damien_de_Buckland_19030/FeatureServer
+a5b56786c63b438888a8bc3bcce86a6e,Mairies_quartiers_citoyenneté,https://services-eu1.arcgis.com/M8RXG4bMSgDGuSKq/arcgis/rest/services/Mairies_quartiers_citoyenneté/FeatureServer
+e7a9068eb95d4dca82b71a602d72088b,projet_arret_bus_mobilite,https://services.arcgis.com/wLDmHsvxROjaiPKt/arcgis/rest/services/projet_arret_bus_mobilite/FeatureServer
+40827874b5f74512a4d27a6a3f5026b6,Accessibilite_arret_bus_cp,https://services.arcgis.com/wLDmHsvxROjaiPKt/arcgis/rest/services/Accessibilite_arret_bus_cp/FeatureServer
+1c36b0a5def34269842020fe5e4a1467,bus_stop_cp,https://services.arcgis.com/wLDmHsvxROjaiPKt/arcgis/rest/services/bus_stop_cp/FeatureServer
+f3ecf9bf4bd54fa59a838d93353636ac,Arrêts de bus,https://services7.arcgis.com/mgnAX4dJqLFt15Ii/arcgis/rest/services/Arrêts_de_bus/FeatureServer
+93da1d6d4aad4e75a200514685387960,Enriched - bus_stop_cp,https://services.arcgis.com/wLDmHsvxROjaiPKt/arcgis/rest/services/Enriched - bus_stop_cp/FeatureServer
+725a0f72cf704cfbac69904c4cbbe8e0,PMSenior_Thonex_form,https://services5.arcgis.com/fMqaHho312U7k4IO/arcgis/rest/services/survey123_73740e97a8fe455986fe9c0ca5f162bd_form/FeatureServer
+24237487e38a4831a82ff6bc26a8f7e6,PLan d'Accessibilité Voirie,https://services1.arcgis.com/5nIW6mZeb2YNJ7np/arcgis/rest/services/VOI_PAVE/FeatureServer
+0824cfaaba4e4dc8a63ca1715b27a3dd,Exemple ressource Accessibilité_WFL1,https://services-eu1.arcgis.com/s0G6HbLaUrl7heIJ/arcgis/rest/services/Exemple_ressource_Accessibilité_WFL1/FeatureServer
+5b0a8edfc9e9464fbb4932a8efcfcd61,Plan_vectoriel,https://services1.arcgis.com/yFAX7hJID4ONeUHP/arcgis/rest/services/Plan_vectoriel/FeatureServer
+679f0724bd5447ed9aca8937898cc114,Plan_vectoriel_2,https://services1.arcgis.com/yFAX7hJID4ONeUHP/arcgis/rest/services/Plan_vectoriel_2/FeatureServer
+3a3b626e9a3a4e21b453b9937d5b0f23,MDM_2_0_Saint-Anselme_19062,https://services3.arcgis.com/TslWnTpEkEn87mEu/arcgis/rest/services/MDM_2_0_XXX_2026/FeatureServer
+44455b3881f24b63ba87c88bdf200b3a,Canadian Pedestrian Network Database,https://services.arcgis.com/wjcPoefzjpzCgffS/arcgis/rest/services/PedestrianNetwork_2025_gdb/FeatureServer
+f99db915897c42c59aeb58f2abbda833,Pedestrian Network Score - Walking Profile 3 vs Walking Profile 1,https://services.arcgis.com/IYrj3otxNjPsrTRD/arcgis/rest/services/Pedestrian_Network_Score___Walking_Profile_3_vs_Walking_Profile_1/FeatureServer
+52e084988a9c4bf3bd2ca138e281639f,Curb Ramps,https://services1.arcgis.com/9meaaHE3uiba0zr8/arcgis/rest/services/Curb_Ramps/FeatureServer
+a39196d3f3fe43f1bfd59c3c7896eafc,PedestrianNetwork,https://services1.arcgis.com/9meaaHE3uiba0zr8/arcgis/rest/services/PedestrianNetwork/FeatureServer
+484c97ee8f954c2da895c6556dea0aad,Pedestrian Network Point,https://services1.arcgis.com/JOTjMnANji9YTrZ2/arcgis/rest/services/Pedestrian_Network_Point/FeatureServer
+7c225b63a5c3443bbd9b628a4c116beb,Pedestrian Network,https://services3.arcgis.com/DLryYCwhA8W7Jq7Q/arcgis/rest/services/Pedestrian_Network/FeatureServer
+ea0ed398d49944d591f3f4789d14fbe6,DVRPC_Sidewalks,https://services9.arcgis.com/Tq3SUrXSc9IZNb9m/arcgis/rest/services/DVRPC_Sidewalks/FeatureServer
+0f4c4f51f51c42719a2be99a1718bd3b,Crosswalks,https://services1.arcgis.com/9meaaHE3uiba0zr8/arcgis/rest/services/Crosswalks/FeatureServer
+bc7b923afc854089a42cc37103dcd47d,Sidewalks,https://services7.arcgis.com/x1TVzo60QPB2mI6X/arcgis/rest/services/Sidewalks/FeatureServer
+5cbfc0d3263e4c24a032dcaf84ba93fa,Multimodal Pedestrian Network,https://services1.arcgis.com/bQ68YUVG6MKPIQ8f/arcgis/rest/services/Multimodal_Pedestrian_Network_view/FeatureServer
+5829c532088246a4b34f11e08a845ab3,Curb Ramps,https://services8.arcgis.com/PERLw7eGuyUum0Si/arcgis/rest/services/Curb_Ramps/FeatureServer
+683f19a86e444322880fef6dc4ad0ca4,Pedestrian Network Plan_WFL1,https://services1.arcgis.com/WNjnNBUGE2GvnLVk/arcgis/rest/services/Pedestrian_Network_Plan_WFL1/FeatureServer
+121aa08c48cd4353a1a753793444ed97,MultiModal Pedestrian Network,https://services1.arcgis.com/bQ68YUVG6MKPIQ8f/arcgis/rest/services/MultiPedNetwork/FeatureServer
+820beeb324ce4d8eb6c8dc1754d1b608,Sidewalks,https://services3.arcgis.com/iYP51zxNr6TITn6r/arcgis/rest/services/ac7e98/FeatureServer
+15e33b5ef03e43b38cef422015ee47c3,Private_Updates_March2020_to_Aug2020,https://services8.arcgis.com/PERLw7eGuyUum0Si/arcgis/rest/services/Private_Updates_March2020_to_Aug2020/FeatureServer
+06ddee7a8e65491f98eb1126575cd28c,MM_Experiment10_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/MM_Experiment10_WFL1/FeatureServer
+c33d4dea5d334a6da7b7e4f6916d2c1f,The Upper Makefield Township Towpath Connection Plan Map,https://services6.arcgis.com/0dD2GH2CkDaBAE2D/arcgis/rest/services/The_Upper_Makefield_Township_Towpath_Connection_Plan_Map/FeatureServer
+89bcdfa6b3f642159c0edbcb221c8fb1,Western_StoryMapBase_WFL1,https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Western_StoryMapBase_WFL1/FeatureServer
+c436d311839047dda2a2175838219731,Upper Makefield Map Trail Connections_WFL1,https://services6.arcgis.com/0dD2GH2CkDaBAE2D/arcgis/rest/services/Upper_Makefield_Map_Trail_Connections_WFL1/FeatureServer
+5acd0702df6149c3a8e399f09a254bd2,Shatin_MorphoMatrix_V4_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/Shatin_MorphoMatrix_V4_WFL1/FeatureServer
+d3f4445d745048f7a8656a3b61ce10e5,MM_Experiment8_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/MM_Experiment8_WFL1/FeatureServer
+257342b8799148a9a25b83f4828ebf84,MM_Experiment7_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/MM_Experiment7_WFL1/FeatureServer
+141c7a4b80d14ecb87dc870f3b5fe294,Upper Makefield Map_WFL1,https://services6.arcgis.com/0dD2GH2CkDaBAE2D/arcgis/rest/services/Upper_Makefield_Map_WFL1/FeatureServer
+74ba4b9d547f4847af8dcd5c0a69f630,Shatin_MorphoMatrix_V1_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/Shatin_MorphoMatrix_V1_WFL1/FeatureServer
+22ca696f3e76489cb6affde34d54ef22,Upper Makefield Towpath Connection Map_WFL1,https://services6.arcgis.com/0dD2GH2CkDaBAE2D/arcgis/rest/services/Upper_Makefield_Towpath_Connection_Map_WFL1/FeatureServer
+86181b82b0ae4530a5ac9883bde6752c,Upper Makefield Map_rotated_6_18_WFL1,https://services6.arcgis.com/0dD2GH2CkDaBAE2D/arcgis/rest/services/Upper_Makefield_Map_rotated_6_18_WFL1/FeatureServer
+66fd1df979fc418bbc5ad040a00a71e5,Shatin_MorphoMatrix_V3_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/Shatin_MorphoMatrix_V3_WFL1/FeatureServer
+c56c06d0960d44228c284f9414fafae3,Upper Makefield Map_rotated_WFL1,https://services6.arcgis.com/0dD2GH2CkDaBAE2D/arcgis/rest/services/Upper_Makefield_Map_rotated_WFL1/FeatureServer
+d98eee34eb1540f88d55133ea25997f4,The Upper Makefield Township Towpath Connection Plan,https://services6.arcgis.com/0dD2GH2CkDaBAE2D/arcgis/rest/services/The_Upper_Makefield_Township_Towpath_Connection_Plan/FeatureServer
+3c5e89d962e3459196fddf46817535b3,Shatin_MorphoMatrix_V2_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/Shatin_MorphoMatrix_V2_WFL1/FeatureServer
+bbb87b06af1b4cbd9b62437b058ca6c7,MM_Experiment9_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/MM_Experiment9_WFL1/FeatureServer
+74fc99445e17401c8865d2ba45207a13,shatin_SVI_WFL1,https://services5.arcgis.com/xH8UmTNerx1qYfXM/arcgis/rest/services/shatin_SVI_WFL1/FeatureServer
+76b015ffda9b4762b3266661a906dc6c,Camden County Parks Web Layer,https://services3.arcgis.com/JGF6qCAQFbROcocK/arcgis/rest/services/Camden_County_Parks_Web_Layer/FeatureServer
+46d8add7164c4ce79da9222caf68bd0d,CamdenCountyPark_Features_Point11_12_24,https://services3.arcgis.com/JGF6qCAQFbROcocK/arcgis/rest/services/CamdenCountyPark_Features_Point11_12_24/FeatureServer
+8f62ec56049246f381735c919ad208c0,Glassboro_Food_Sociodemographics_Updated_WFL1,https://services8.arcgis.com/CBiB2HwHGXUi8D4Y/arcgis/rest/services/Glassboro_Food_Sociodemographics_Updated_WFL1/FeatureServer
+40e3d2c2fdbe4c6c8d6277eebc7ebe6b,Glassboro Food Resources 2,https://services8.arcgis.com/CBiB2HwHGXUi8D4Y/arcgis/rest/services/Glassboro_Food_Resources_2/FeatureServer
+e5fd76356c774f80baeecbfbf9acf1e1,TSP 2040 Data,https://services2.arcgis.com/jCPZmQjF0kIPAohC/arcgis/rest/services/TSP_2040_Data/FeatureServer
+d82e26cb945f447eb9efdb8550244c65,TCRPC 2026 Combined Call for Projects_results,https://services.arcgis.com/pPTAs43AFhhk0pXQ/arcgis/rest/services/survey123_5c394ae968ff42569013ec4a3eb4c67f_results/FeatureServer
+5131edde481e44d0a6ecc571f100ca56,TCRPC 2026 Combined Call for Projects_form,https://services.arcgis.com/pPTAs43AFhhk0pXQ/arcgis/rest/services/survey123_5c394ae968ff42569013ec4a3eb4c67f_form/FeatureServer
+8f223d469c004eb6bd11c6f4441097ab,Curb Ramps,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Curb_Ramps_view/FeatureServer
+28b3f55be93645888724bf61cd5e6ae8,Curb Ramps (Active),https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Curb_Ramps_(Active)/FeatureServer
+cf8dd00e1ffa41afb3c6b71a9a978330,Curb Ramps,https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Curb_Ramps_CDL/FeatureServer
+a7583f0bab534b6aab002abda2eca618,ADA Curb Ramp Requests (202510),https://services.arcgis.com/hdlG36cOubTzNDBb/arcgis/rest/services/ADA_Curb_Ramp_Requests_202510/FeatureServer
+ee480b7f08694fe1931e4f27a0a13c12,NCDOT Division 7 ADA Curb Ramp Inventory Published View,https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/Division_7_Public_View/FeatureServer
+69511fa73a584e2bb37acfa85b177fa5,ADA Asset Data,https://services2.arcgis.com/nf3p7v7Zy4fTOh6M/arcgis/rest/services/ADA_Asset_Data/FeatureServer
+c515dbcc819c46c0adcf4b648ff1201f,Sidewalks view (read-only),https://services.arcgis.com/o6oETlrWetREI1A2/arcgis/rest/services/Sidewalks_view_82162e777049494eb4ef203bb79d689f/FeatureServer
+92bd9ea0b6374ab195527dc1805b345e,ADA Transition Plan - Public,https://services1.arcgis.com/sYGZnQPdJ0azuLyn/arcgis/rest/services/ADATransitionPlan__PublicAppView/FeatureServer
+458fbd5fcc4b40cdb65eadb963203dcd,Curb Ramp Inventory (Tacoma),https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/CurbRampInventory_PublicView/FeatureServer
+c0adb790d3da4304ac3a7c325ddb8cfa,Sidewalks_view,https://services6.arcgis.com/Pu6Fai10JE2L2xUd/arcgis/rest/services/Sidewalks_view_341d8f75d56c4d048c394c916e93d453/FeatureServer
+7299729f70624e32824eb269759ba463,Sidewalks,https://services6.arcgis.com/Pu6Fai10JE2L2xUd/arcgis/rest/services/Sidewalks_341d8f75d56c4d048c394c916e93d453/FeatureServer
+6be3e4b77e064dd4ac657274897d89ab,Sidewalks_view,https://services3.arcgis.com/9w1icUUI61POPssw/arcgis/rest/services/Sidewalks_view_76ad9cb4364d4eb69e6b7933ee7c8a16/FeatureServer
+3424715ced7d49448db788cea28dfdc9,Sidewalks,https://services3.arcgis.com/RfAh242jlP6Nb5vP/arcgis/rest/services/Sidewalks_28d79f9fcec14be68283bf073eaa851b/FeatureServer
+7b863eb9050048d3a3be33d4b7357fd7,Sidewalks,https://services5.arcgis.com/FkDUU6xkZJTbBa9X/arcgis/rest/services/Sidewalks_1f54669d790a4e998e44b12e96721d51/FeatureServer
+3c50ed4535214f5b8ca036d6270042fa,Sidewalks 4 view,https://services.arcgis.com/o6oETlrWetREI1A2/arcgis/rest/services/Sidewalks_4_view/FeatureServer
+17e4b23fd23f4cba90e3c77a7354a053,Sidewalks,https://services1.arcgis.com/SYHqSXDZS8JuIyMg/arcgis/rest/services/Sidewalks_e429f0db1f884888b0d613aeede864eb/FeatureServer
+f237403e17cb49c8acb2f2010c87c8c2,Sidewalks_view,https://services3.arcgis.com/Z5r4T559CRcId0Bd/arcgis/rest/services/Sidewalks_view_96ca10f9a35d4f299eb8c60ca572b09b/FeatureServer
+4425e2e5fbd64ccfbe3ced7a72de8b10,Sidewalks_view,https://services2.arcgis.com/O9tnbvDaQkJJ8hGN/arcgis/rest/services/Sidewalks_view_439739bce8ae4c0e8de309da39d8b41c/FeatureServer
+544eb2a982b840038d0bca0fcc2b7e16,Sidewalks,https://services3.arcgis.com/Z5r4T559CRcId0Bd/arcgis/rest/services/Sidewalks_96ca10f9a35d4f299eb8c60ca572b09b/FeatureServer
+74c12689b2bb4092aea8d865f568a764,Curb_ramp2Geoform,https://services.arcgis.com/QPnoxtBFXm6yYtyc/arcgis/rest/services/Curb_ramp2Geoform/FeatureServer
+9799832248e8423ca542dd149d292967,Sidewalks_view,https://services1.arcgis.com/VVL8PalX6smIOCWI/arcgis/rest/services/Sidewalks_view_ac0cf6b459b24b6986932ac2928e32b4/FeatureServer
+4988d9b88179430490b0d94df24fe781,KYTC - Pedestrian Crossings,https://services2.arcgis.com/CcI36Pduqd0OR4W9/arcgis/rest/services/Pedestrian_Crossings/FeatureServer
+92e01a4b55994d46bb3f12a1460ca104,Curb_rampGeoform,https://services.arcgis.com/QPnoxtBFXm6yYtyc/arcgis/rest/services/Curb_rampGeoform/FeatureServer
+9dc44915c876473a987cd9e560cf72fb,PROWAG CURB RAMP ASSESSMENT_VL,https://services2.arcgis.com/U37S3OTVbnXXjTBq/arcgis/rest/services/PROWAG_CURB_RAMP_ASSESSMENT_VL/FeatureServer
+24706f0dffc64734888720f42f39c312,Sidewalks_Driveways_2023 view,https://services2.arcgis.com/l2qAiqsrWY503hgV/arcgis/rest/services/Sidewalks_Driveways_2023_view/FeatureServer
+fe5a52e704ed403d8a8198ebdbe8bef9,Hillside curb ramps VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Hillside_curb_ramps/FeatureServer
+2e96fc1138fa402d8fa8da07bb054b99,Roselle Curb Ramps VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Roselle_Curb_Ramps_VL/FeatureServer
+06cf94ad12b34a0f8e8a415a6b595867,IMS 2025 Public,https://services9.arcgis.com/47GwVXZ9a8thrviM/arcgis/rest/services/IMS_2025_Public/FeatureServer
+158aea37cf0f4870946702e328ce6be2,Sidewalks and Crossings,https://services2.arcgis.com/xSEULKvB31odt3XQ/arcgis/rest/services/Sidewalks_and_Crossings/FeatureServer
+a4963c3328c44d37b0475fa65d29a200,Alabama DOT Transportation Demoset Layers (2026),https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/ALDOT_Demoset_2026_LAYERS/FeatureServer
+eb2c16ea86c54cdfb7e00324042af823,HillsideCR,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/HillsideCR/FeatureServer
+d95c0771e1fd462cb93c12689945b656,City of Gunnison PROW ADA Assessment Data VIEW,https://services9.arcgis.com/Xe2ZFaXOK1tSw7Ka/arcgis/rest/services/City_of_Gunnison_PROW_ADA_Assessment_Data_view/FeatureServer
+596877aacd5f4cfaa72308fa8c872c90,"Sample GATIS Nodes (Austin, TX) Feature Layer",https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/austin_sample_nodes_1/FeatureServer
+c2a1516f473d4c5284113e5d9d5e8588,Noncon_Curb_Ramps,https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/Noncon_Curb_Ramps/FeatureServer
+1c563a62a83244ba9edbeaa6eafee6a2,"Sample GATIS Nodes (Austin, TX) Feature Layer",https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/austin_sample_nodes/FeatureServer
+ef4ca92f64db4b318bb5dfd0bedf57da,Brattleboro VT Sidewalks Crosswalks_WFL view,https://services2.arcgis.com/3xVssd0FD416APnB/arcgis/rest/services/Brattleboro_VT_Sidewalks_Crosswalks_WFL_view/FeatureServer
+2f70e8d534784538b390bc9420dbe910,City of Kalonas Sidewalk Network,https://services5.arcgis.com/nSowTsNW24R99Axy/arcgis/rest/services/City_of_Kalonas_Sidewalk_Network/FeatureServer
+4ec3383ec0ec47649ded942a50803fca,CurbRamps,https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/CurbRamps/FeatureServer
+0788199eb8ee46318df443c6edf750e8,SidewalkAssessment,https://services2.arcgis.com/IxVN2oUE9EYLSnPE/arcgis/rest/services/SidewalkAssessment/FeatureServer
+88d35ffe7ef247cab80d9ecd7f77f56c,NWMCC Sidewalk Data (Dashboard Copy),https://services7.arcgis.com/1BCkIsgMdnLQ51n3/arcgis/rest/services/NWMCC_Sidewalk_Data_TSPI_Copy_/FeatureServer
+dc095be958f64f949f6e6473cad66114,ADA Signals,https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/ADA_Signals/FeatureServer
+3e2728b432cf491f80785d048414c177,Curb_Ramp_Condition_Assessment,https://services5.arcgis.com/RnpJxEjCkCrMvNB1/arcgis/rest/services/Curb_Ramp_Condition_Assessment/FeatureServer
+f1ba275f41bf46a9be877ca79346959a,City of Kalonas Sidewalk Network Public,https://services5.arcgis.com/nSowTsNW24R99Axy/arcgis/rest/services/City_of_Kalonas_Sidewalk_Network_Public/FeatureServer
+c32e9daef5754b6fa851fd661fef0e18,MPO Curb Ramps VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/MPO_Curb_Ramps_VL/FeatureServer
+101e04a2af4e47c6bb5634d6a7c1c88d,McCall_VL_ADA_ROW_Curb_Ramps,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/McCall_VL_ADA_ROW_Curb_Ramps/FeatureServer
+5f8d76551a5e4615a70b4d7f04d12124,Ramp Improvements_View,https://services2.arcgis.com/zLeajbicrDRLQcny/arcgis/rest/services/Ramp_Improvements_View/FeatureServer
+8097a5e1f8f54e7a8dcd6ef56177f6ab,City_of_Rochester_Accessibility_Study,https://services7.arcgis.com/ILoaO0aCanYoFptQ/arcgis/rest/services/City_of_Rochester_Accessibility_Study/FeatureServer
+98ad798c7aaf41919d10333cdadfc5a2,curb_ramps_local,https://services2.arcgis.com/nY5zvXHAje4LAUxE/arcgis/rest/services/curb_ramps_local/FeatureServer
+9f268ac0f0c54174bdbb6a8a965155aa,SidewalkData2,https://services8.arcgis.com/FTrtUCmxaVKdPC5e/arcgis/rest/services/SidewalkData2/FeatureServer
+d8fb71135410493ca26e27a070deaff8,Sidewalk_defects_view,https://services.arcgis.com/IjP9BJi77tsOI6vD/arcgis/rest/services/Sidewalk_defects_view/FeatureServer
+e727bd77df47414aaee87bd82ba12730,Ramps,https://services5.arcgis.com/nnPdUHKQP39nTRCn/arcgis/rest/services/Ramps/FeatureServer
+0658a2a99ea548fb9eba2614ba439663,adaRamps,https://services5.arcgis.com/RnpJxEjCkCrMvNB1/arcgis/rest/services/adaRamps/FeatureServer
+7f16073e0122460ba4ff86ba6cc1fef5,Task08 Curb Ramps and Sidewalks Evaluation Web Map Spring_Alameda,https://services3.arcgis.com/O2D69KF7KJAcdYlc/arcgis/rest/services/Task08_Curb_Ramps_and_Sidewalks_Evaluation_Web_Map_Spring_Alameda/FeatureServer
+1824d050ffeb495da8de1bb47e6c3fa9,Project_CurbRamps,https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/Project_CurbRamps/FeatureServer
+8eb86308d512438ba7114388d6c49962,REVAMP Phase III_WFL1,https://services5.arcgis.com/HHvUPZ2XuLOAJxjR/arcgis/rest/services/REVAMP_Phase_III_WFL1/FeatureServer
+effb48c2572d4db4991a928bf3596a60,Sidewalk Field Inspection_View for Reports,https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Sidewalk_Field_Inspection_View_for_Reports/FeatureServer
+725d8855bbf247c6994c3274137fefc9,PROWAG_CURB_RAMP_ASSESSMENT_NearPVTStreets,https://services2.arcgis.com/U37S3OTVbnXXjTBq/arcgis/rest/services/PROWAG_CURB_RAMP_ASSESSMENT_NearPVTStreets/FeatureServer
+7c34ba1887da4bcba3ea109c3523d2a2,Curb_Ramps,https://services1.arcgis.com/kSSEfQQl69HmZZw6/arcgis/rest/services/Curb_Ramps/FeatureServer
+fc69cf8c437a4c208b44932ca47f08a5,Sidewalk_Ramp_InactiveWO_20261217,https://services2.arcgis.com/zLeajbicrDRLQcny/arcgis/rest/services/Sidewalk_Ramp_InactiveWO_20261217/FeatureServer
+bbf5178ae42b46beb81e44208d63184f,ADA Curb Ramp Inventory Public View,https://services.arcgis.com/WO41K9zxsNclVVfS/arcgis/rest/services/ADA_Curb_Ramp_Inventory_Public_View/FeatureServer
+a3c529cb4bd84722be1ef9273724a442,Upland Sidewalks and Ramps_WFL1,https://services8.arcgis.com/jZ8bgaXhbAKUhFsJ/arcgis/rest/services/Upland_Sidewalks_and_Ramps_WFL1/FeatureServer
+ec6505cfeb06452aaa9ccd013e0eb328,Kerb Ramps,https://services-ap1.arcgis.com/hx2J5p82likyGt5G/arcgis/rest/services/Kerb_Ramps/FeatureServer
+79d2f9aaefd34ed1b0206e61d0848199,Kerb Ramp Programs,https://services2.arcgis.com/Ax17MufLaTdpFneh/arcgis/rest/services/Kerb_Ramp_Programs/FeatureServer
+2a16caf1e7e846d7a7fb066efa0502a5,QC Kerb Ramps_View,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/QC_Kerb_Ramps_View/FeatureServer
+44825d1d5d26477a89e75cd3d3facb8e,Bus Stops,https://services-ap1.arcgis.com/hx2J5p82likyGt5G/arcgis/rest/services/Bus_Stops/FeatureServer
+3c1088ec2f674b57b736883ffa5b9251,Kerb Ramp Programs CBC,https://services2.arcgis.com/Ax17MufLaTdpFneh/arcgis/rest/services/Kerb_Ramp_Programs_CBC/FeatureServer
+1e5ac168640843468f3e40c62a633f5b,Video Analysis,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/Video_Analysis/FeatureServer
+3c99a3fd05084c8cb1b93724e2aaaf43,Minor_Improvements,https://services.arcgis.com/Fv0Tvc98QEDvQyjL/arcgis/rest/services/Pinch_Points/FeatureServer
+5c516e2d0aa3486fb017f795c8e7517d,Central Coast (All Areas) _ Point layer,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/Central_Coast_Dashcam_(All_Areas)___Point_layer1/FeatureServer
+d15a9283adc54d0b9a63318972171dce,atherton_tablelands,https://services-ap1.arcgis.com/NsbF79tCTsoR5nPZ/arcgis/rest/services/atherton_tablelands/FeatureServer
+353eef0ef61742898c5326208d6e0775,010_Template_points_20210414,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/010_Template_points_20210414/FeatureServer
+03d2b60f3d5b44bdbc44ce4181157a90,012 Brisbane (Layer View),https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/012_Brisbane/FeatureServer
+9b0d0d2061714f108a9f97d66f58688b,014 Toowoomba Points,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/Toowoomba_points_2021720/FeatureServer
+28f8e65764c84875809ee253b3390d9d,PPRC Road Infrastructure_WFL1,https://services9.arcgis.com/j1fIk5Nx5xlCClgo/arcgis/rest/services/PPRC_Road_Infrastructure_WFL1/FeatureServer
+ded47dbc543b4428886cc14f6cbdb8d2,013_Template_points_20210414,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/013_Template_points_20210414/FeatureServer
+a6ba54fff7fb4e0a9c6376934fe4477d,011 Townsville (Layer View),https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/011_Townsville_(Layer_View)/FeatureServer
+795c5f89fe7040eebcd342fc4c2331d3,Features,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/Features/FeatureServer
+44ede270b9c1466c81eac30d0e284509,016_Melbourne_Accessible_Entrance,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/016_Melbourne_Points_20211126/FeatureServer
+e924a3ef156d4b93b8edb627eb854094,Ipswich_Council_Precinct_Accessibility_Assessments,https://services-ap1.arcgis.com/NsbF79tCTsoR5nPZ/arcgis/rest/services/Ipswich_Council_Precinct_Accessibility_Assessments/FeatureServer
+f459e54154b04b02b74357b42e2e86fc,016 Melbourne Points,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/016_Melbourne_Template_Points_20211105/FeatureServer
+0d1beeb0226944038e3d01b4dae4f686,029_UoQ_Points_View_20240206,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/030_UoQ_Points_View_20240206/FeatureServer
+78e22d73503f47feb53fc09bb885b9a4,029_UoQ_Lines_View_20240206,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/030_UoQ_Lines_View_20240206/FeatureServer
+a2cec2088db7467baa608cabb138c630,025_Stonnington_Lines_View_20230608,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/025_Stonnington_Lines_View_20230608/FeatureServer
+c9ef03f877454fc5b223b35ddeaff7d4,026_Kalgoorlie_Points_View_20230621,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/026_Kalgoorlie_Points_View_20230621/FeatureServer
+40a3c688b1954f3097b2ea43ba12299c,026_Kalgoorlie_Lines_View_20230621,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/026_Kalgoorlie_Lines_View_20230621/FeatureServer
+a7f5920fdbef4a10b07c6e7285b5f162,011_Townsville_Lines_View_20220628,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_Lines_View_20220628/FeatureServer
+b2b39aaf3b544846b148e10fed522aa4,025_Stonnington_Points_View_20230608,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/025_Stonnington_Points_View_20230608/FeatureServer
+7393a555c1fa432b93813367a44b03e4,011_Townsville_Points_View_20220803,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/011_Townsville_Points_View_20220803/FeatureServer
+395e0cb99f6545d9a5b9851a55e047ec,Audit_Collector,https://services3.arcgis.com/OLGZeKgIkMJnYubg/arcgis/rest/services/Audit_Collector/FeatureServer
+85b6b03a551643f18619c3c797ca70e1,020_Broadbeach_Lines__View_20220628,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/020_Broadbeach_Lines__View_20220628/FeatureServer
+cf66b54c15fb4d309e26d590b2d0ef21,019_Townsville_EarlyTownsvilleWalk_Point_20220315,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_EarlyTownsvilleWalk_Point_20220315/FeatureServer
+a08c1317eee940e8a8b3f23e67495f19,019_Townsville_CivicPrideWalk_Point_20220315,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_CivicPrideWalk_Point_20220315/FeatureServer
+dac61c993839450d9392dc6c3b9827d5,019_Townsville_StreetArtWalk_Point_20220315,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_StreetArtWalk_Point_20220315/FeatureServer
+f49816620821492697dc2765ef0081de,016_Melbourne_Crossings,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/016_Melbourne_Crossings/FeatureServer
+1ce0a6ff4b3445c7ac0e738badc6d224,016 Melbourne Lines,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/016_Melbourne_Lines_20211108/FeatureServer
+9d1aad804abe40c78c7cefd9010e25d9,020_Broadbeach_Points_View_20220628,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/020_Broadbeach_Points_View_20220628/FeatureServer
+53be573a4c814ad3bc5c9d6f1bbf4807,019_Townsville_PubsOnPalmer_Point_20220315,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_PubsOnPalmer_Point_20220315/FeatureServer
+11b6114de8ce47b1afaf6499e250cef8,Discarded,https://services6.arcgis.com/NmIs7CMv1PRlGJRY/arcgis/rest/services/service_0ed7a4abd8164b64aa00d0cf0ad39527/FeatureServer
+b631c388922d4f14ba8296451a72ab2a,Form 1_form,https://services6.arcgis.com/773swFbKnmOvqBdL/arcgis/rest/services/service_ed7bc48c5bdc4860936f238afb16d715_form/FeatureServer
+6cf24b72dcfa4a2c8239ca6241b81ce4,Neighbourhood Streets - Streetscapes - Survey - Green Equity Project,https://services5.arcgis.com/Lmcs3aS4AodOs221/arcgis/rest/services/survey123_54ee0845d93f4d58aa1d5c1f20ea93f5/FeatureServer
+3bd5bacff29047ba9b5d120f1ef011ae,Road Safety Audit_form,https://services6.arcgis.com/Pmq8RcP8wSmHmHMZ/arcgis/rest/services/survey123_5441f9c59f68473aac6fe5beea9e3e40_form/FeatureServer
+e0dbf66701f246d6bf8fb63ae9c37183,Main Streets - Streetscapes - Survey - Green Equity Project_form,https://services5.arcgis.com/Lmcs3aS4AodOs221/arcgis/rest/services/survey123_3a36d0c2058b433cbb998aefbf0928fc_form/FeatureServer
+6e33b708829d4e3ebdb6ea85f46c0168,Neighbourhood Streets - Streetscapes - Survey - Green Equity Project_form,https://services5.arcgis.com/Lmcs3aS4AodOs221/arcgis/rest/services/survey123_54ee0845d93f4d58aa1d5c1f20ea93f5_form/FeatureServer
+87b2042d6c7f4cb188beb56df28d7c35,Streetscapes - Neighbourhood Streets - Greenspace Quality Assessment Framework - Copy,https://services5.arcgis.com/Lmcs3aS4AodOs221/arcgis/rest/services/survey123_bbf4fc6d7c7746d3ba90c2b44f978af1/FeatureServer
+06a264ec12be414388ab1d06ccfa52e6,Streetscapes - Main Streets - Greenspace Quality Assessment Framework,https://services5.arcgis.com/Lmcs3aS4AodOs221/arcgis/rest/services/survey123_f3116d1700f84da790ca9f4beedd709d/FeatureServer
+b44d31f821214a2ebb01003f51dcb4d9,Toowoomba_Points,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/014_Toowoomba_Points/FeatureServer
+a66e2114113243e9a3d92569aebee2d3,Brisbane Accessible Footpaths Map ek test,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/Brisbane_Accessible_Footpaths_Map/FeatureServer
+0ab6086422c34d5b8c69d959aad109e4,019_Townsville_StreetArtWalk_Line_20220315,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_StreetArtWalk_Line_20220315/FeatureServer
+bd017978dab94e3cadbd61185bb1af2b,011_SurfaceCondition_Townsville_20220318,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/011_SurfaceCondition_Townsville_20220318/FeatureServer
+9c8fbf03ffad409ba2c88c254bc8ce2f,019_Townsville_SouthTownsvilleWalk_Line_20220315,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_SouthTownsvilleWalk_Line_20220315/FeatureServer
+5419d36f95c3480e81f446c67651c802,019_Townsville_EarlyTownsvilleWalk_Line_20220315,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_EarlyTownsvilleWalk_Line_20220315/FeatureServer
+80dae5e0774e4573882f7a16bfdae16e,011_SurfaceType_Townsville_20220318,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/011_SurfaceType_Townsville_20220318/FeatureServer
+94445d24c8b040deba31903280d2ea22,019_Townsville_CivicPrideWalk_Line_20220315,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/019_Townsville_CivicWalk_Line_20220315/FeatureServer
+bea6c3cbcee14f0da5f2522d69aa6cc1,011_Effort_Townsville_20220318,https://services9.arcgis.com/Ov1diE0uxjL6wSzH/arcgis/rest/services/011_Effort_Townsville_20220318/FeatureServer
+77393a8101804828af9aefbf934f1f18,ACTGOV Pram Crossing Assets,https://services1.arcgis.com/E5n4f1VY84i0xSjy/arcgis/rest/services/ACTGOV_Pram_Crossing_Assets/FeatureServer
+d86092239af44fb7a13a4c2ccce00c6d,Camadas para Modelagem Volumétrica do Projeto da Av. Presidente Vargas,https://services1.arcgis.com/OlP4dGNtIcnD3RYf/arcgis/rest/services/Camadas_para_Modelagem_Volumétrica_do_Projeto_da_Av__Presidente_Vargas/FeatureServer
+f7699c598e084aa093c7152cecb01b83,BD_Mobilidade_Campus_Darcy_Ribeiro,https://services8.arcgis.com/Vk1wDtaQOaP4e5Ks/arcgis/rest/services/BD_Mobilidade_Campus_Darcy_Ribeiro/FeatureServer
+8945fdc861f1485b94c32c986970d9e4,MOBI_PONTO_DE_PARADA_V02,https://services7.arcgis.com/HExXQvcODUwmBsJ0/arcgis/rest/services/MOBI_PONTO_DE_PARADA_V02/FeatureServer
+44fc5a219ad24e1485e9f3bdf143b2b7,MOBI_PONTO_DE_PARADA_V02_AVALIACAO_GERAL,https://services7.arcgis.com/HExXQvcODUwmBsJ0/arcgis/rest/services/MOBI_PONTO_DE_PARADA_V02_AVALIACAO_GERAL/FeatureServer
+22ac0d0594cb438b8a776743a19c9d50,MOBI_PONTO_DE_PARADA_V02_ACESSIBILIDADE,https://services7.arcgis.com/HExXQvcODUwmBsJ0/arcgis/rest/services/MOBI_PONTO_DE_PARADA_V02_ACESSIBILIDADE/FeatureServer
+cc3e96ec97b5417fbd97a4e364e1fda0,Infraestrutura Urbanistica Fernando de Noronha,https://services7.arcgis.com/2hg1sXlIgVFco4nc/arcgis/rest/services/Infraestrutura_Urbanistica_Fernando_de_Noronha/FeatureServer
+5e729170915344ae9db8d68871bca0b3,Formulário 1_form,https://services9.arcgis.com/GjtUROtAJygPRnXn/arcgis/rest/services/service_1d95bd1463d2439c9e5c5a9f2434f065_form/FeatureServer
+df4b48cedeff48258dacfceb56c97636,Rampas peatonales,https://services7.arcgis.com/MctdWKU5v7nr3tDy/arcgis/rest/services/Rampas_peatonales/FeatureServer
+3a825a9c681b4b42903374559b889ac8,Map Sensi2024_WFL1,https://services1.arcgis.com/FZVaYraI7sEGQ6rF/arcgis/rest/services/Map_Sensi2024_WFL1/FeatureServer
+7c350474dcc745b69f4e109f56c21c12,Indicadores,https://services7.arcgis.com/sTXUVl5geFHMOst1/arcgis/rest/services/Indicadores/FeatureServer
+81d2b3b3919642c2991fc78e7b9e14d0,Encuesta Plan de Acción Movilidad (Final)_form,https://services3.arcgis.com/namjJwLk3hWXAdSK/arcgis/rest/services/service_7064c1212d1644c781da7b3835518381_form/FeatureServer
+d8ce2f3af8a7466e8ebb46648ed9e054,Ficha Inspección Señalización Vial_results,https://services9.arcgis.com/WR0heBS35BiLFAuA/arcgis/rest/services/survey123_44685f99b629469b8589f63c5388cb24_results/FeatureServer
+61857913ee304bb294ad03362d3ecd86,Ficha Inspección Señalización Vial_form,https://services9.arcgis.com/WR0heBS35BiLFAuA/arcgis/rest/services/service_193ca52fbd7541c482e3330d347a0136_form/FeatureServer
+31f9d57e52ee4043832e5f3d91c46255,Ficha Cat R11 2024_results,https://services3.arcgis.com/cTnMkBRk4HWkUCRo/arcgis/rest/services/survey123_7a5def0294c84e679953f0d31ef42550_results/FeatureServer
+2190ba253c1b4d3a9cfaea3ad70e7e78,Crosswalks,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/CrosswalksG223/FeatureServer
+4b4ea7eb5a714d3ab922edd5a2614415,Other Walkways,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/Other_Walkwaysg223/FeatureServer
+db02bab896f446e2a8c7e531a8ac9a4e,Sidewalks,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/SidewalksG223/FeatureServer
+0a367a21d2f146c4b8cc66533bbf414f,Curb Cuts,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/Curb_Cuts_Geo223/FeatureServer
+76b2b929e6504118bfcba6d3118431a3,Lighting,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/Lighting_Geo223/FeatureServer
+d6ef961b93a64944b437bde5a1f114f9,Outdoor Seating,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/Outdoor_SeatingG223/FeatureServer
+aee1207d0f9a47a5b926052a0447875f,Issues,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/Issues_geo223/FeatureServer
+b5e3350c266a4032ab441dfd8f43a6ca,LC_Reed_Accessability,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/LC_Reed_Accessability/FeatureServer
+49a171d6cf7947bbaacc87d60d4006d9,Sidewalk Requests,https://services5.arcgis.com/VAb1qw880ksyBtIL/arcgis/rest/services/Sidewalk_Requests/FeatureServer
+cd6f6a5d7c0d4808a9e0b62a545d732e,Sidewalk_Accessibility_2023,https://services3.arcgis.com/dCoOyvPDl4j6iT0i/arcgis/rest/services/Sidewalk_Accessibility_2023/FeatureServer
+3e15e7aa83c04619a3b32387e8393adf,Sidewalk Accessibility in Paris_WFL1,https://services2.arcgis.com/NlsizNmbMFiinWw4/arcgis/rest/services/Sidewalk_Accessibility_in_Paris_WFL1/FeatureServer
+1a13400208a840d2b49cbb38897accd2,GAS Sidewalks Accessibility Survey_Results,https://services1.arcgis.com/Ezk9fcjSUkeadg6u/arcgis/rest/services/GAS_Sidewalks_Accessibility_Survey_Results/FeatureServer
+2bb5526e0fb642899eb02a4c1b11b000,Sidewalk Accessibility,https://services1.arcgis.com/HmwnYiJTBZ4UkySc/arcgis/rest/services/Sidewalk_Accessibility_/FeatureServer
+4cd4f6698c434d278d920180b439e581,Sidewalk Accessibility_WFL1,https://services1.arcgis.com/O7h3OCRVxKceyg19/arcgis/rest/services/Sidewalk_Accessibility_WFL1/FeatureServer
+b86630ff802d4cb09ed9861c66d0988d,WMU: Feature Layer Sidewalk Accessibility,https://services8.arcgis.com/zYl11YnKhZxe1aGP/arcgis/rest/services/UWMScanner_Feature_Service_06_31/FeatureServer
+8373292e3563485b8737660bdb848359,COG_SidewalkSegmentScores_2023,https://services1.arcgis.com/FP2GwMAr4SrmXGhq/arcgis/rest/services/SidewalkSegmentScores_shortenedAttrTable_v4/FeatureServer
+92795a8de2b44ccbbaa49aeb1070e499,"Leaf Removal Program 2018 - Sandy Springs, Georgia",https://services5.arcgis.com/buITjRsK0rZsAXbQ/arcgis/rest/services/Leaf_Removal_Program_2018/FeatureServer
+3a229fe479a349fd92b6fe0555db9521,Sidewalk Connectivity,https://services8.arcgis.com/2Oj4p0oK7rnTYNHA/arcgis/rest/services/Sidewalk_Connectivity/FeatureServer
+bfbb294ebc7e452986d80cae41509bfe,Sidewalk Master Plan Recommendations FY23 view,https://services5.arcgis.com/buITjRsK0rZsAXbQ/arcgis/rest/services/Sidewalk_Master_Plan_Recommendations_FY23_view_view/FeatureServer
+7b79c14b24a140f9a78e002e8d8e7288,Physical_Plan_Pts_PRIMARY,https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Physical_Plan_Pts_PRIMARY_transfer/FeatureServer
+7e34a1e4556242cb90da17da4fcba8d4,Sidewalk Master Plan Recommendations FY23,https://services5.arcgis.com/buITjRsK0rZsAXbQ/arcgis/rest/services/Sidewalk_Master_Plan_Recommendations_FY23/FeatureServer
+093c915409ce4221831097195f2e265d,Barrie Sidewalk Accessibility Survey_results,https://services5.arcgis.com/A0T0emHkfzuNSAG5/arcgis/rest/services/survey123_c79425d5f9424d49a67c494689cb2776_results/FeatureServer
+c4892b6cb2294027b9953a82467283e5,Sidewalk Width and Separation,https://services1.arcgis.com/O1JpcwDW8sjYuddV/arcgis/rest/services/Sidewalk_Width_Sep_TDA/FeatureServer
+fed465d33db54fd28f069f14c9684baf,SIDEWALK ACCESSIBILITY AND SAFETY SURVEY,https://services5.arcgis.com/A0T0emHkfzuNSAG5/arcgis/rest/services/survey123_032e967d226d46a286a655aa5651b975/FeatureServer
+579ee3d0e2c9422ab2a9004de162d2c3,Sidewalk Accessibility,https://services2.arcgis.com/PYn6bWCjT6bhw1z3/arcgis/rest/services/Sidewalk_Accessibility/FeatureServer
+342e7fea70dc4c5c976bbece43bf75c0,sidewalk_access_MG_form,https://services1.arcgis.com/5Gtv38l8677OspKm/arcgis/rest/services/survey123_4cd2385cf736443a8e9ad90d815bcdcd_form/FeatureServer
+cb523b3fcaff46c78ec5e335a3fb6334,New Proposed Park for Camden_WFL1,https://services8.arcgis.com/CBiB2HwHGXUi8D4Y/arcgis/rest/services/New_Proposed_Park_for_Camden_WFL1/FeatureServer
+f479796bf87843d89919eea98b5d2e3b,Jade_Portland_Maps_Sidewalks_WFL1,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/Jade_Portland_Maps_Sidewalks_WFL1/FeatureServer
+b3bea819ade642599d51aae9ff3d5d57,SIDEWALK ACCESSIBILITY AND SAFETY SURVEY_form,https://services5.arcgis.com/A0T0emHkfzuNSAG5/arcgis/rest/services/survey123_032e967d226d46a286a655aa5651b975_form/FeatureServer
+a50180cc024d49d5859436086459a5e7,Downtown Sarasota Sidewalk Hazards (view only),https://services.arcgis.com/LBbVDC0hKPAnLRpO/arcgis/rest/services/Downtown_Sarasota_Sidewalk_Hazards_(view_only)/FeatureServer
+f482d30e04104b45917392e4a29a3d40,Sidewalks and Bus Stops in Asheville,https://services7.arcgis.com/yiuFazTjHE8F5gzQ/arcgis/rest/services/Sidewalks_and_Bus_Stops_in_Asheville/FeatureServer
+fed7d751967e4a8e99d55c63cef79e96,Enhancing Sidewalk Accessibility Around University Campuses: A GIS-Based Survey and Spatial Analysis Approach_form,https://services8.arcgis.com/lpNb8l20t96XNqxe/arcgis/rest/services/survey123_54b2e2c831e446ec9b1be7b5d396a856_form/FeatureServer
+3c4f76010ad34cf99a301956bf6f2ac2,Pittsburgh Social Web Layers,https://services.arcgis.com/BYDjud66SsX2pmAB/arcgis/rest/services/Pittsburgh_Social_Web_Layers/FeatureServer
+84710fd049964855bfc1b470b2ca040a,BikeSidewalk,https://services.arcgis.com/zYCuCd2rgFKGLIq3/arcgis/rest/services/BikeSidewalk/FeatureServer
+32ffd613c531403797f6919b1fc26a5d,Walkability access on Fernandina Beach_results,https://services.arcgis.com/LBbVDC0hKPAnLRpO/arcgis/rest/services/survey123_0478df4f23d9448ca154118c8dba1cff_results/FeatureServer
+485f5533185f4774aa84245a7a1b3aa8,Walkability access on Fernandina Beach_form,https://services.arcgis.com/LBbVDC0hKPAnLRpO/arcgis/rest/services/survey123_0478df4f23d9448ca154118c8dba1cff_form/FeatureServer
+34d06e9e33b14c1bba6be7088735517c,Brookline Street Trees and Sidewalk Accessibility Challenges Survey_form,https://services1.arcgis.com/Oknk0tvfHOElpgGU/arcgis/rest/services/survey123_47b3a8dba7f84f0a85b4892ff4f970c2_form/FeatureServer
+168bbcc023c74f2e9ad8ac1a1683781f,Barrie Sidewalk Accessibility Survey_form,https://services5.arcgis.com/A0T0emHkfzuNSAG5/arcgis/rest/services/survey123_c79425d5f9424d49a67c494689cb2776_form/FeatureServer
+fe4bcacc033642a597a3ebfe79512956,Safe Routes to School_WFL1,https://services3.arcgis.com/7aHngkifhO0LmgIt/arcgis/rest/services/Safe_Routes_to_School_WFL1/FeatureServer
+dc80b09472a24d94b598658a63169282,Guelph Off_Leash Dog Park Accessibility_WFL1,https://services.arcgis.com/EXyRv0dqed53BmG2/arcgis/rest/services/Guelph_Off_Leash_Dog_Park_Accessibility_WFL1/FeatureServer
+4912e961dadb48178f8de41ba88c0f0b,Sandy Springs Proposed Bike Network 2026,https://services5.arcgis.com/MzDTvcMx2K6Svy8O/arcgis/rest/services/Sandy_Springs_Proposed_Bike_Network_2026/FeatureServer
+5dd1e282c09a4bbe856d9d948e06baa7,NCI,https://services2.arcgis.com/XkZ90iCdbTJ9oNXl/arcgis/rest/services/NCI/FeatureServer
+a03bc3565ad247f78a07fdc5fb7d6027,motorway,https://services7.arcgis.com/d4fpW0XCpPxqKQTx/arcgis/rest/services/motorway/FeatureServer
+1aec28fdeaac4b8abd92266daa819b1d,CassCo_LRTP_0T4126649_Trails,https://services2.arcgis.com/ZkOsbg84o8DsPPaP/arcgis/rest/services/CassCo_LRTP_0T4126649_Trails/FeatureServer
+0d224713e17e4dedb08e841f0f00aeeb,Malden_TAP_Recommendations_03132023,https://services5.arcgis.com/EkMvEZhTEvWPkuUC/arcgis/rest/services/Malden_TAP_Recommendations_03132023/FeatureServer
+81ba6a16eb6b4ac4a33f50b891287149,CassCo_LRTP_0T4126649_Trails_2,https://services2.arcgis.com/ZkOsbg84o8DsPPaP/arcgis/rest/services/CassCo_LRTP_0T4126649_Trails_2/FeatureServer
+60338a1b1b1347708d48377c22ed92a4,Sts_in05walkshed_WAjoin1108,https://services5.arcgis.com/MzDTvcMx2K6Svy8O/arcgis/rest/services/Sts_in05walkshed_WAjoin1108/FeatureServer
+def93e3baecc45cb8eff83c5c332e89f,MNDNR_HikingTrails,https://services1.arcgis.com/XcwN27e6wZ49zF8i/arcgis/rest/services/MNDNR_HikingTrails/FeatureServer
+c151eb1ec78b4021b96647787f07339a,Bani Sueif Final Data_WFL1,https://services6.arcgis.com/V6yrySRJzy4xVWRZ/arcgis/rest/services/Bani_Sueif_Final_Data_WFL1/FeatureServer
+f4336e955d1d4b0da100193de646c0ad,BSSA_Recreation_Datasets_MS,https://services.arcgis.com/BMYXNRlO25bzjZOb/arcgis/rest/services/BSSA_Recreation_Datasets_MS/FeatureServer
+7f22de4718d94a84bccea0b7ac0b7f41,GoCOMO Bus Stop Evaluation Matrix,https://services3.arcgis.com/VOmdmHdlm9oTPX9a/arcgis/rest/services/GoCOMO_Bus_Stop_Evaluation_Matrix/FeatureServer
+0d344b19d74e49be98c4d4fe4d28a964,Beach Access Scoring Map_WFL2,https://services6.arcgis.com/KLa10rDcOHoT7bwk/arcgis/rest/services/Beach_Access_Scoring_Map_WFL2/FeatureServer
+95287a7c0aba49f58066ea56872b010a,NAIPTAMountainLineStops_201908,https://services1.arcgis.com/Rlvx5g8pKeK13apH/arcgis/rest/services/NAIPTAMountainLineStops_201908/FeatureServer
+e5d057eb1c20495699586930b23317f8,sidewalks,https://services.arcgis.com/E9JUTAK34G2rUL6H/arcgis/rest/services/sidewalks/FeatureServer
+b76d94b750c24e5c9e4214fb0d6316c0,Santa Barbara Corner Stores 5 Minute Walking Areas 3,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 5 Minute Walking Areas 3/FeatureServer
+86620582e3a64394889da373bbee4e1a,10 Minute Walking Area Versatility Score at least 5,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/10 Minute Walking Area Versatility Score at least 5/FeatureServer
+cef307871b4c4da798d946c977c7c455,Santa Barbara Corner Stores 10 Minute Walking Areas 3,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 10 Minute Walking Areas 3/FeatureServer
+933685de3ce848288c15f814aacad87e,5 Minute Walking Area Versatility Score atleast 5,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/5 Minute Walking Area Versatility Score atleast 5/FeatureServer
+3924838340e34757ae2463679c170707,USAPhase1Aug23_gdb (2),https://services2.arcgis.com/C53YSLB7lP9aMqgn/arcgis/rest/services/USAPhase1Aug23_gdb_(2)/FeatureServer
+6142a4cc82ef48de988dc253597a26c8,Bikeways_New,https://services2.arcgis.com/d0NFID1O0ng4wccB/arcgis/rest/services/Bikeways_New/FeatureServer
+c4a0fd140eb74ec28aff569d99c5bc0a,Primary,https://services8.arcgis.com/dXKNoCSoFLBzx24o/arcgis/rest/services/Primary/FeatureServer
+8ad4ef803a3f4a92ac53158f6f393d1f,Secondary,https://services8.arcgis.com/dXKNoCSoFLBzx24o/arcgis/rest/services/Secondary/FeatureServer
+9119aebb14d14a81bffa3837830dace5,restrictedbywaysclipped,https://services-eu1.arcgis.com/gMBkleFU1B2zIag0/arcgis/rest/services/restrictedbywaysclipped/FeatureServer
+41b1936d167845a9b7b0aa35212cff63,Footway,https://services8.arcgis.com/dXKNoCSoFLBzx24o/arcgis/rest/services/Footway/FeatureServer
+40a2736870eb45f28da841b5722f777b,Santa Barbara Corner Stores 15 Minute Walking Areas 3,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 15 Minute Walking Areas 3/FeatureServer
+ebd2e71cb2ff4893b5e4115dac6d16ba,Untitled survey_results,https://services1.arcgis.com/IqEe3YDHhqT8n4KU/arcgis/rest/services/survey123_88dd59fdc29b444a875ed43035ea5f47_results/FeatureServer
+8a223524d57e4f6886e10fbd414bd0ba,Santa Barbara Corner Stores 15 Minute Walking Areas,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 15 Minute Walking Areas/FeatureServer
+2ca3d3e723c0458bae0ce50efc3fc0b5,Santa Barbara Corner Stores 10 Minute Walking Areas,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 10 Minute Walking Areas/FeatureServer
+4cff0bbd782d4816809e8ad7a561408f,Santa Barbara Corner Stores 5 Minute Walking Areas,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 5 Minute Walking Areas/FeatureServer
+5121f0428cdb42b195a082e4f0f06651,Santa Barbara Corner Stores 15 Minute Walking Areas 2,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 15 Minute Walking Areas 2/FeatureServer
+1eed9f43654641999678217758085fe1,Santa Barbara Corner Stores 5 Minute Walking Areas 2,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 5 Minute Walking Areas 2/FeatureServer
+5bc92b04b6b34b0da61742a097768c5c,Santa Barbara Corner Stores 10 Minute Walking Areas 2,https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Santa Barbara Corner Stores 10 Minute Walking Areas 2/FeatureServer
+712e8dfdcd13445aaa91e69d28f3af16,Tertiary,https://services8.arcgis.com/dXKNoCSoFLBzx24o/arcgis/rest/services/Tertiary/FeatureServer
+3f69af4c43c548f88787bc50361060a7,restricted byways Sussex,https://services-eu1.arcgis.com/gMBkleFU1B2zIag0/arcgis/rest/services/restricted_byways_Sussex/FeatureServer
+69ff90d557904bcd8f85fe3fbfc35da6,D.R. Access,https://services5.arcgis.com/eGeaFpo371HBfMRz/arcgis/rest/services/survey123_079fda73e0bd4d5cb045723489b41886/FeatureServer
+1b3b711b569047689c024f5ec2a764bb,CCPSP - Chinese 2,https://services6.arcgis.com/GsVsRrkjMBA8FAhh/arcgis/rest/services/survey123_02db3728e04648e4860b29ce489e93e4/FeatureServer
+a4c20223c51f46e282bbd475bebdc389,CCPSP - Chinese 2_form,https://services6.arcgis.com/GsVsRrkjMBA8FAhh/arcgis/rest/services/survey123_02db3728e04648e4860b29ce489e93e4_form/FeatureServer
+2664edadce064f9c84f914d27386343d,Park Entrances in Wake County,https://services1.arcgis.com/a7CWfuGP5ZnLYE7I/arcgis/rest/services/Wake_Park_Entrances/FeatureServer
+756486970e6d4991bed9b333601a0061,Park Entrances,https://gis.semcog.org/server/rest/services/Hosted/Park_Entrances/FeatureServer
+8e2b8b1ee4184466b9dd247238cac635,TravelFromParkEntrances_(30_60_90_Minutes)_20230210,https://services5.arcgis.com/4LKAHwqnBooVDUlX/arcgis/rest/services/TravelFromParkEntrances_(30_60_90_Minutes)_20230210/FeatureServer
+649f74138d5f4425b67bc297e00062c8,NY State Park Entrances (public view),https://services.arcgis.com/1xFZPtKn1wKC6POA/arcgis/rest/services/New_York_State_Park_Entrances/FeatureServer
+4d082a3c566a49c0b30dc56822fb3edf,Park_Entrances_FS,https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/Park_Entrances_FS/FeatureServer
+55f3c6895b3f4413bcc8c20819558864,Park Entrances without Mobile 4G LTE,https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/Park_Access_Park_Entrances_without_Mobile_4G_LTE/FeatureServer
+dd28eaab9e204c539e17a15e0104a829,Park_Entrances_PF,https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/Park_Entrances_PF/FeatureServer
+000f796614c04c4291be37d6272d9f71,Park Pass Park Entry Points,https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/Park_Pass_Park_Entry_Points/FeatureServer
+6fd3316dbe2047499936118b8916c0c2,Enriched_Enriched_Travel_from_Park_Entrances_(30_60_90_Minutes)_20190829,https://services5.arcgis.com/4LKAHwqnBooVDUlX/arcgis/rest/services/Enriched_Enriched_Travel_from_Park_Entrances_(30_60_90_Minutes)_20190829/FeatureServer
+af098ae75d114f2d91b2928c4443c41f,Park Entrance,https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/Park_Entrance/FeatureServer
+cce1d80304ee4207aa59f653707cd6d8,Park_Entrances_20240218,https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/Park_Entrances_20240218/FeatureServer
+0518a19553a94dd08ace4e85e9632dec,Park Entrance Point,https://services1.arcgis.com/Hug9pbs2TYetbCha/arcgis/rest/services/Park_Entrance_Point/FeatureServer
+8b1ad1310c1f4bcbb6fb5ca8dcfacb04,Parks Entrances,https://services2.arcgis.com/0Q7l03Ls62VG0fy4/arcgis/rest/services/Parks_Entrances1/FeatureServer
+c48c0c407a864eb49f76b7826bc923f7,Park Entrances January,https://services5.arcgis.com/bPacKTm9cauMXVfn/arcgis/rest/services/Park_Entrances_January/FeatureServer
+2ccdc15313c24210b85a415032499c83,Park Entrances and Trailheads,https://services.arcgis.com/Ie0K5n4UyLAfvdiX/arcgis/rest/services/Park_Entrances_and_Trailheads/FeatureServer
+213ea96e05ef41509512780d5b8a3114,Park_Historian Pass,https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/Park_Historian_Pass/FeatureServer
+c84e634d0d074d70b3cdb2da4e065dda,Parking Lot Entrances and Exits,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/Parking_Lot_Entrances_and_Exits/FeatureServer
+077faa6b05de498e814662bf8c32427c,08. Park Entry Points,https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/ParkEntryPts/FeatureServer
+ca40fcbbe8bc4d1b9df8d919b1f8d25e,PBS_Park_Entrances_Statewide,https://services1.arcgis.com/nRHtyn3uE1kyzoYc/arcgis/rest/services/PBS_Park_Entrances_Statewide/FeatureServer
+8ef91c620b6c4ba2818410cc230ff96c,Grand Teton National Park - Entrance Station,https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRTE_FACILITY_EntranceStation_1/FeatureServer
+08695687f7504e9e9aafcb97b99b5dd3,ParkEntrances_Hosted,https://services1.arcgis.com/A7KFW0gHh8qBaXk3/arcgis/rest/services/ParkEntrances_Hosted/FeatureServer
+09801ed859ca4728bf8a572426fa08f8,Park Entrances,https://services5.arcgis.com/4LKAHwqnBooVDUlX/arcgis/rest/services/ParkEntrances/FeatureServer
+ade992d9a85e4da69cdcb5594094021c,Park Entrances,https://services5.arcgis.com/4LKAHwqnBooVDUlX/arcgis/rest/services/Park_Entrances/FeatureServer
+76f98f72cabd49aa8d8f12b6fa65483f,Public Buildings and Parks,https://services3.arcgis.com/r1Gf4AJYRBIM0N25/arcgis/rest/services/Public_Buildings_and_Parks/FeatureServer
+86305f64725e4f52882551511770d8bc,Park Entrances Public,https://services5.arcgis.com/rSEU73LH8rcqHJ12/arcgis/rest/services/ParkEntrances_Public_2024/FeatureServer
+909f1dc0cb624a85846f29bcf9c640ac,ParkingEntranceExit,https://services1.arcgis.com/xQo6zoNjmy3NNfkT/arcgis/rest/services/ParkingEntranceExit/FeatureServer
+8e248e730a3f4bf5a2d6f5d8e1ede62d,PFL Percent of residential population within 500m of a park entrance,https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IWDP_Pct/FeatureServer
+cf1f07d1989341b4b64f0e5ffe450892,PFL Percent of residential population not within 500m of a park entrance,https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/BWDP_Pct/FeatureServer
+f11252550664429393896665e3353e8c,PFL Residential population not within 500m of a park entrance,https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/BWDP_Pop/FeatureServer
+7715600894b14b46aa152d44212f6acd,PFL Residential population within 500m of a park entrance,https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IWDP_Pop/FeatureServer
+0b6e9a7eab894795adcafdd84def5321,AccessPoints,https://services1.arcgis.com/4QPaqCJqF1UIaPbN/arcgis/rest/services/AccessPoints/FeatureServer
+1666dfbdadca425eb42fa575489a2b7d,Parking Entrances,https://services9.arcgis.com/mXNwDpiENQiMIzRv/arcgis/rest/services/Parking_Entrances/FeatureServer
+9cdebb8d8e524fa58eec449ee034675e,Park_Entrance_83,https://services2.arcgis.com/rwnOSbfKSwyTBcwN/arcgis/rest/services/Park_Entrance_83/FeatureServer
+938998ac324142aa8bf504821cc925ea,Yosemite National Park - Entrance Stations - Open Data,https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/YOSE_POI_EntranceStations/FeatureServer
+4d0d8641dbab4bd5b6ec8b0e51d392fb,Briones Park Entrances,https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/Briones_Park_Entrances/FeatureServer
+0bc5c9c09f844227a826960128ac8dee,Meridian Current Campus Map,https://services1.arcgis.com/z5tlnpYHokW9isdE/arcgis/rest/services/MeridianCurrentCampusMap/FeatureServer
+f698cea419e04c0fbcddc250c3421baa,Park_Entrance,https://services9.arcgis.com/xdpiCgT89eSIEpbi/arcgis/rest/services/Park_Entrance/FeatureServer
+210577f923a24e2c922664240eec9afa,PFL Estimated walking distance to a park entrance (m),https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/PFL_Park_Prox/FeatureServer
+fc8a80bd0a5947fd9e52946650777dcd,Cathedral Park Entrance CG,https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/Cathedral_Park_Entrance_CG/FeatureServer
+6846ee0604784148b77ed23b1e03c5e1,park entrances,https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/entrances/FeatureServer
+7542debcc482463092434eaad24c7876,Park Entrances,https://services.arcgis.com/I1fWrvSwg2q755QZ/arcgis/rest/services/Park_Entrances/FeatureServer
+5c1a9cbf69704a608437d73c275b3ae3,Park Entrance Stations_Sample Layer for New Field Types,https://servicesdev.arcgis.com/aBQFvvuuqqpsjWov/arcgis/rest/services/NPS_Entrance_Stations/FeatureServer
+61ae552d0f6c40d7a4495cf3df16f51c,Parking_Entrance_Savion_Polygon,https://services9.arcgis.com/7FvSRapuIR7qoen3/arcgis/rest/services/Parking_Entrance_Savion_Polygon/FeatureServer
+a783ccab9fd641c3b9767818b271f652,Parking Entrances,https://services2.arcgis.com/WkBUojyNPhsWOk1W/arcgis/rest/services/Parking_Entrances/FeatureServer
+7f43d4df3ae44926bb704eb4940a69f6,Parking Entrances,https://services5.arcgis.com/8vOkvQmtDISo9YQI/arcgis/rest/services/Parking_Entrances/FeatureServer
+b6a141ae4cd441ae8fae130631d5f342,Parking_Entrance_Savion,https://services9.arcgis.com/7FvSRapuIR7qoen3/arcgis/rest/services/Parking_Entrance_Savion/FeatureServer
+261875bac3ae4052a7d96a65687263eb,Park Entrances,https://services8.arcgis.com/TrLhDuWxkcSkFAjt/arcgis/rest/services/Park_Entrances/FeatureServer
+b7f5c4557c814671a2d47f58799e033a,BPRD Stair Free Park Entrances,https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/BPRD_Stair_Free_Park_Entrances/FeatureServer
+817d4519247c43e997e0d0c905c99344,Public Park Parking Entrance,https://services5.arcgis.com/buITjRsK0rZsAXbQ/arcgis/rest/services/Public_Park_Parking_Entrance/FeatureServer
+8cb4381ead934bfe9699509a1f01a29f,Park_Entrances_PF_10_7_2024,https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/Park_Entrances_PF_10_7_2024/FeatureServer
+07fd4fa903ec4f49ae929065be45a9b9,Park_Entrances,https://services1.arcgis.com/4QPaqCJqF1UIaPbN/arcgis/rest/services/Park_Entrances/FeatureServer
+17895bbcf4754e9c955178388a33ab9d,Park Entrance,https://services1.arcgis.com/GE4Idg9FL97XBa3P/arcgis/rest/services/DljSZ/FeatureServer
+f82ec207d5fd48ca878d3b90313b196e,DEEP Trails Set,https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/DEEP_Trails_Set/FeatureServer
+87b4048568f84cb0a75181e1ce619f87,Park_Entrances_Pedestrian,https://services2.arcgis.com/xSEULKvB31odt3XQ/arcgis/rest/services/Park_Entrances_Pedestrian/FeatureServer
+3795cd719b834488b3d2a208e2a9cef8,EBRPD Park Entrances,https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/EBRPD_Park_Entrances/FeatureServer
+8b48c02360234372a7ddc3996d57d34a,Park_Entrances_Vehicle,https://services2.arcgis.com/xSEULKvB31odt3XQ/arcgis/rest/services/Park_Entrances_Vehicle/FeatureServer
+902f8877dd38403f9a2031732fa241c7,Park Entrance,https://services6.arcgis.com/Jzgb8NLcsJ2j9u2Z/arcgis/rest/services/Park_Entrance/FeatureServer
+2d8490953d9646099ef12132c0fc1df4,Production - Find a Park - Main Entrance and Interactive Pop Up (Panther Points),https://services1.arcgis.com/nRHtyn3uE1kyzoYc/arcgis/rest/services/Find_A_Park_Beta/FeatureServer
+923ef4ec5ccb4bd18792d8a5db39f2da,GRSM_WEDDING_SITES,https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRSM_WEDDING_SITES/FeatureServer
+3796b03ab13e4d3fbb947dc429b61220,Trailhead Locations at Back Bay National Wildlife Refuge,https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/Trail_Heads/FeatureServer
+d8b995df831644508a4cb17f132bc0a0,State Park Gates,https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/State_Park_Gates/FeatureServer
+44caced8d8084f86adc99248e70a9e04,oakland_area_park_entrances view,https://services8.arcgis.com/2jHwLCNSlhsh8B3M/arcgis/rest/services/oakland_area_park_entrances_view/FeatureServer
+1b53f8f78055490ead2d109e3aab3b6d,Park_Entrances_Elysian_only,https://services5.arcgis.com/7nsPwEMP38bSkCjy/arcgis/rest/services/Park_Entrances_Elysian_only/FeatureServer
+56827e7cff6144fd9a22101aa4fe3219,Egmont National Park Entrances_WFL1,https://services7.arcgis.com/yiuFazTjHE8F5gzQ/arcgis/rest/services/Egmont_National_Park_Entrances_WFL1/FeatureServer
+b66745ee49af43fc84869ca9b9cc65d1,nmwarner Project 2_WFL1,https://services1.arcgis.com/aT1T0pU1ZdpuDk1t/arcgis/rest/services/nmwarner_Project_2_WFL1/FeatureServer
+200a44f2bd6e4f82a153624619f89dd0,Tugo_Park_Entrances_20250430,https://services3.arcgis.com/9coHY2fvuFjG9HQX/arcgis/rest/services/Tugo_Park_Entrances_20250430/FeatureServer
+a9d68c6d2a3f4da3bd84351a9fb50fc1,Coastal Commission Special Treatment Areas,https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/arcgis/rest/services/Coastal_Commission_Special_Treatment_Areas/FeatureServer
+ad00528d56544d108e5a1bc5da5ce497,Park_Entrance_Point_shp_010132024,https://services.arcgis.com/hOnx0eXgrjDCJCZV/arcgis/rest/services/Park_Entrance_Point_shp_010132024/FeatureServer
+430dd412167e4b36bee8f90fd0cfb44d,Park Entrance sign,https://services5.arcgis.com/WmvENluPc18K37lz/arcgis/rest/services/Entrance_sign/FeatureServer
+18134c547cc849ca93c0999ece5a9d99,Springbrook–Credit Valley Park Assessments and Amenities,https://services.arcgis.com/3wgo1qnFL7YLB8lT/arcgis/rest/services/Springbrook–Credit_Valley_Park_Assessments_and_Amenities/FeatureServer
+79ae5af9ed0c406c88f38967831e264e,GSO Near Me - Park Entrances - Feature Layer,https://services1.arcgis.com/A7KFW0gHh8qBaXk3/arcgis/rest/services/ParkEntrances_Hosted/FeatureServer/0
+e213b98da9d04ca2b55acfef4dc23ffb,Central_Park_Entrance,https://services2.arcgis.com/IsDCghZ73NgoYoz5/arcgis/rest/services/Central_Park_Enterances/FeatureServer
+88089666f2a34076ba2197e96f044e14,v3 Tumwater Equity Index,https://services3.arcgis.com/J1Locv0GPOt6yBRR/arcgis/rest/services/v3_Tumwater_Equity_Index/FeatureServer
+458a577048574a37b2aed6db817c5681,V5_Tumwater_Equity_Index_gdb,https://services3.arcgis.com/J1Locv0GPOt6yBRR/arcgis/rest/services/V5_Tumwater_Equity_Index_gdb/FeatureServer
+4d38df1d8a5f4009829dccae75059d49,SreedharanSreelesh_Gibbons Park Map_WFL1,https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/Gibbons_Park_Map_WFL1/FeatureServer
+770f7dbe51ff42a4b8c73bce941f66d4,Stadium Parking Entrance,https://services8.arcgis.com/H8zcmiVIQ7Ap2hNU/arcgis/rest/services/Stadium_Parking_Entrance/FeatureServer
+dc6f69f812f4463e826a436f5a50faf7,Private Parking Entrances (opening)_Tarragona,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/Private_Parking_Entrances_(opening)_Tarragona/FeatureServer
+325b3bcdc4de47e38293bbdd34d52e42,Private Parking Entrances (lowered curb)_Tarragona,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/Private_Parking_Entrances_(lowered_curb)_Tarragona/FeatureServer
+be8dc4c0ceb94cf89fa971ce145f1c18,Park Entrance Walk Times,https://services1.arcgis.com/4QPaqCJqF1UIaPbN/arcgis/rest/services/Park Entrance Walk Times/FeatureServer
+7c1bfc880e5449b88d31103f8ebeb3a5,Park_Walksheds,https://services2.arcgis.com/ChYV69FhfjwkvRmy/arcgis/rest/services/Park_Walksheds/FeatureServer
+393099e3be084131a25d9380685835fb,Park_Entrances_Griffith_only,https://services5.arcgis.com/7nsPwEMP38bSkCjy/arcgis/rest/services/Park_Entrances_Griffith_only/FeatureServer
+052ec8db25e5475da5058060d7ff99e6,Park Entrance or Egress (Crossfield Alberta),https://services2.arcgis.com/XSv3KNGfmrd1txPN/arcgis/rest/services/Park_Entrance_or_Egress_1/FeatureServer
+54840f7a3d374d5e9a0b441d354518fb,SHParkEntrances view,https://services2.arcgis.com/Iru0GxDFgGL6jQqp/arcgis/rest/services/SHParkEntrances_view/FeatureServer
+3ed3e0b8c8474773ab888e880220510d,CSP_PARK_ENTRANCE1,https://services8.arcgis.com/KRA3sgTQfdM5UxlB/arcgis/rest/services/csp_park_entrance1/FeatureServer
+0cc3ea66b2f945c68cdfb9e76af84767,Pilot Tree Quantification Survey – Tomoka State Park Entrance_results,https://services8.arcgis.com/qhgIImgl4UmEEyAS/arcgis/rest/services/survey123_88d014059d5e47bea70612c258c48aee_results/FeatureServer
+68be772f126244c8992bdd29abd545c6,Yosemite National Park Entrance Layers,https://services7.arcgis.com/2hYXmwteFLemN5bW/arcgis/rest/services/Yosemite_National_Park_Entrance_Layers/FeatureServer
+ccfe7da4456d47efae481131c24ed138,WalkTime_RailPark_Clipped,https://services1.arcgis.com/CtMjdUqInecbPao9/arcgis/rest/services/WalkTime_RailPark_Clipped/FeatureServer
+08c372d04da64f288913b7491d41fc45,ParkScore2022_2,https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/ParkScore2022_2/FeatureServer
+2633c2748d324240a7df7e46d41090fb,NJParks,https://services.arcgis.com/dIXa9SwblWkgom0n/arcgis/rest/services/NJParks/FeatureServer
+928c8d2d7c7741dc82bc9f3cc5455028,ParkEntrance,https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/ParkEntrance/FeatureServer
+473506597c1542e1b2c139ff0a7ecd7c,三維行人道路網,https://services3.arcgis.com/6mjY3Iwlnagu7Rsd/arcgis/rest/services/三維行人道路網/FeatureServer
+dcc47aa1178b4a7b815743f8ec488a16,3DPN,https://services8.arcgis.com/PXQv9PaDJHzt8rp0/arcgis/rest/services/三維行人道路網/FeatureServer
+e5722f562a754ca280dc25e71f0dbf89,"行方不明 (北海道,9/6 11:30)_未使用",https://services.arcgis.com/VZFBz62gxB8VrbIS/arcgis/rest/services/missings_09061130/FeatureServer
+ba6f328a35984af3947a8203235addb9,人行道,https://services5.arcgis.com/TDWyvSTBP0HI6kOO/arcgis/rest/services/人行道/FeatureServer
+c8652d12a6b44c33b2ac5311ed20548a,全国都道府県界データ2020,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/prefectureboundaries2020/FeatureServer
+4188a462a5464fa2ab38c5fc4da6a468,人行道地圖,https://services7.arcgis.com/9hNqB4uRt8ltIPya/arcgis/rest/services/Map2/FeatureServer
+e84fc8aed2e24793927da4ab99918ec0,Feature Layer_駅周辺人口,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/map_駅周辺人口/FeatureServer
+dbdb656749d04a6e8f6c25eeb8ac895d,全国都道府県界データ2021,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/prefectureboundaries2021/FeatureServer
+d473d15a95e1420c96e2063d48720ef3,全国都道府県界データ2025,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/ZENKOKU_PREF_view/FeatureServer
+99a54c7ee6284047b49e3d0597082417,全国市区町村界データ2020,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/municipalityboundaries2020/FeatureServer
+cee3b3f7ed4b4826a7dc5c074040ef2c,全国都道府県界データ2022,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/zenkokutodofukenkai/FeatureServer
+5df2d38368a948508c42d54e24fc1e9e,全国市区町村界データ2025,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/ZENKOKU_CITY_view/FeatureServer
+bf1517e6867c416d817a46d0b444dc5f,全国都道府県界データ2020（簡易版）,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/%E5%8D%98%E7%B4%94%E5%8C%96%E9%83%BD%E9%81%93%E5%BA%9C%E7%9C%8C/FeatureServer
+537b4be40b0049aeb2dd7e622c9c41be,全国市区町村界データ2022,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/全国市区町村界データ2022/FeatureServer
+bd2aeae176c148c8b33effa9c32eb727,全国市区町村界データ2021,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/municipalityboundaries2021/FeatureServer
+d644fdb63a4d4575ab862887361b019a,全国市町村界データ2025,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/ZENKOKU_CITY2_view/FeatureServer
+b20594a4987643b09d7a5c550b9f865b,ZENKOKU_PREF１_2025_2020,https://services4.arcgis.com/UQtNFx3R5zo91ZqM/arcgis/rest/services/ZENKOKU_PREF１_2025_2020/FeatureServer
+1b663a51d8684f90a7bbd2795baa2b53,全国市区町村界データ（簡易版）,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/all_Japan_shikuchoson/FeatureServer
+ccbc329fc1a44918b8cf20731f53ced4,臺北市人行道_2_WFL1,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/臺北市人行道_2_WFL1/FeatureServer
+880e1e3eb9094a9994ec3c49da38cc73,行政界（東京・埼玉のみ）,https://services-ap1.arcgis.com/PZQkxlojiiLRSa6b/arcgis/rest/services/japan_ver83_tokyo_saitama/FeatureServer
+c145e30920e04b59928079c39a2f7fcd,全国市区町村界データ2016,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/japan_ver81_v2/FeatureServer
+d4e1992666d748a1a01fd1a34b20f88b,全国都道府県界データ2016,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/全国都道府県界/FeatureServer
+475e79ee54e146758088d5f35adb5981,【防災クロスビュー】全国都道府県界データ2022,https://services.arcgis.com/VZFBz62gxB8VrbIS/arcgis/rest/services/全国都道府県界データ2022/FeatureServer
+18d760692b3d4be2a44c7d7c907eeff0,行人隧道Subway,https://services7.arcgis.com/NxQWkCk9hN4ahMEN/arcgis/rest/services/行人隧道Subway/FeatureServer
+0b62f3188125400d877c15f39ef527cb,都市モデル（写真つき）データ対象外エリア,https://services-ap1.arcgis.com/PZQkxlojiiLRSa6b/arcgis/rest/services/都市モデル（写真つき）データ対象外エリア/FeatureServer
+e47424d56ca34d968a999a1c97117bef,人行道其他設施,https://services3.arcgis.com/pKves1c0n6gyoHMM/arcgis/rest/services/人行道其他設施/FeatureServer
+11ce1ea9e4df4f78bfc2f19cb6a71b2a,人行道路,https://services5.arcgis.com/yqmzFsAzBUNEIWLw/arcgis/rest/services/人行道路/FeatureServer
+1e780a15644e41378c2b7f004917a320,宗像市境界,https://services7.arcgis.com/DvLRfloxPbzDDJvu/arcgis/rest/services/munakata_city_boundary/FeatureServer
+0e053960981244d6bdb4300934580f17,令和7年警察白書_資料,https://services1.arcgis.com/KbxBPISGJFVF6WCN/arcgis/rest/services/R7_policehakusho_2513/FeatureServer
+d15346b3e0f94a5fb7f9bd9198983783,全国市区町村界データ,https://services8.arcgis.com/rGc6Kyg1ETR5TWY9/arcgis/rest/services/sikuchoson/FeatureServer
+9df33f551de84d08b9fbf522940c6ce9,臺北市人行道_2_WSL3,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/臺北市人行道_2_WSL3/FeatureServer
+fa885df35f3b4d16a5c9bb7b8db8b739,J_Pref,https://services6.arcgis.com/76b8Ug5zs47rBvXw/arcgis/rest/services/J_Pref/FeatureServer
+f4c8c7e393bd4997b0d4082678703849,道路別外国人通行量,https://services2.arcgis.com/EUIZKGwUD5PwRolt/arcgis/rest/services/道路別外国人通行量/FeatureServer
+a42d2d0014ae4d378dcce301a71f1e72,Akita_Boundary,https://services6.arcgis.com/oiB3BKEeOOPUxQMg/arcgis/rest/services/Akita_Boundary/FeatureServer
+31aad80b243d486393b3e84a713922b3,石川県市町境界線,https://services-ap1.arcgis.com/V8JRVBO4N1zV3vKL/arcgis/rest/services/石川県市町境界線/FeatureServer
+a302347b7ee64523b96aa8bbbe7b4261,都市モデル（写真なし）対象外エリア,https://services-ap1.arcgis.com/PZQkxlojiiLRSa6b/arcgis/rest/services/都市モデル（写真なし）対象外エリア/FeatureServer
+76f05f3a8fc14530b611bacb756edd55,伊達市行政界,https://services.arcgis.com/4gJK83cSMdlrv6II/arcgis/rest/services/date_cityarea/FeatureServer
+2d5dbd69b90346da831918296025a4ec,JAPAN_Pref,https://services6.arcgis.com/76b8Ug5zs47rBvXw/arcgis/rest/services/JAPAN_Pref/FeatureServer
+ee2bd4f3dac64ce3a57b754821c0409e,J_Cities,https://services6.arcgis.com/76b8Ug5zs47rBvXw/arcgis/rest/services/J_Cities/FeatureServer
+4de39e9c349645afa6cd888a351718dd,J_Cities_SEL,https://services6.arcgis.com/76b8Ug5zs47rBvXw/arcgis/rest/services/JCities_SEL/FeatureServer
+f91c925e8ec64dd5bbab1fcad2bbb56f,COVID-19災害時避難に関する情報発信(都道府県，2021/10/14時点),https://services.arcgis.com/VZFBz62gxB8VrbIS/arcgis/rest/services/covid19_pref_211014_gdb/FeatureServer
+4572e45ed9d5427b99ff30ff12d5d62e,北海道市町村界_持続研データ,https://services8.arcgis.com/WRxfpxFvlzZmwK5V/arcgis/rest/services/北海道市町村界_持続研データ/FeatureServer
+d262d015bd6f40f18afcf79f1d3fe206,人行道人手孔類設施圖_SEC3大溪,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/人行道人手孔類設施圖_SEC3大溪/FeatureServer
+74105d7f290e46408230b14d6abd70ac,sidewalk,https://services7.arcgis.com/9hNqB4uRt8ltIPya/arcgis/rest/services/sidewalk/FeatureServer
+c1d541132ffb48f483e633b3bd0973bd,tokyo region data_WFL1,https://services.arcgis.com/wlVTGRSYTzAbjjiC/arcgis/rest/services/tokyo_region_data_WFL1/FeatureServer
+fd73174848ec4d2e8271908eb086b698,人行道人手孔類設施圖_SEC3觀音,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/人行道人手孔類設施圖_SEC3觀音/FeatureServer
+af1aef84b06e4b37b590205ad1321d6e,同興路人行地下道_1130823,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/同興路人行地下道_1130823/FeatureServer
+c3aeba58d8d14a078788c8cf5f806c47,全国市区町村界データ（簡易版）,https://services8.arcgis.com/rGc6Kyg1ETR5TWY9/arcgis/rest/services/all_Japan_shikuchoson_eacb8/FeatureServer
+f6e20e73af9540fbb33c4fb059c5b427,COVID-19災害時避難に関する情報発信(都道府県，2020/8/4時点),https://services.arcgis.com/VZFBz62gxB8VrbIS/arcgis/rest/services/covid19_pref_0804_gdb/FeatureServer
+8143f8b1346e448fb02cfe21ac391fd2,COVID-19災害時避難に関する情報発信(都道府県，2021/1/31時点),https://services.arcgis.com/VZFBz62gxB8VrbIS/arcgis/rest/services/covid19_pref_210131_gdb/FeatureServer
+99029c7c58754f3c95ab21871e4072ac,COVID-19災害時避難に関する情報発信(都道府県，2020/11/25時点),https://services.arcgis.com/VZFBz62gxB8VrbIS/arcgis/rest/services/covid19_pref_201125_gdb/FeatureServer
+66b1d1d0a3184d7481feb956847e265b,COVID-19災害時避難に関する情報発信(都道府県，2021/2/17時点),https://services.arcgis.com/VZFBz62gxB8VrbIS/arcgis/rest/services/covid19_pref_210217_gdb/FeatureServer
+2bc139f68885438bb9b41a408263d2a7,人行道不平整,https://services5.arcgis.com/yqmzFsAzBUNEIWLw/arcgis/rest/services/人行道不平整/FeatureServer
+dbeb08aa5cff4cff947c54be9f377045,都道府県境界,https://services5.arcgis.com/MozSXzTvgwWC93ph/arcgis/rest/services/都道府県境界/FeatureServer
+bab29d25292346eea34b6718530ccd36,同興路人行地下道_1130731,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/同興路人行地下道_1130731/FeatureServer
+143139062695474189c60e32307ebf5b,miyagi_polygon,https://services7.arcgis.com/sNECdWtl22Z2VPMm/arcgis/rest/services/miyagi_polygon/FeatureServer
+3abd1eebfd5d4d4596bd051c3fe30364,神奈川県 議員数,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/神奈川県_議員数/FeatureServer
+32763c93b93a48859c11edd5edee0136,自治体境界（安平町・厚真町・むかわ町）,https://services8.arcgis.com/rGc6Kyg1ETR5TWY9/arcgis/rest/services/厚真安平むかわポリゴン/FeatureServer
+ef1b42981e07463c80580f23bb999ed2,岐阜市境界,https://services5.arcgis.com/60MyzLRf6P5j0kxh/arcgis/rest/services/岐阜市境界/FeatureServer
+e2f633385d694cefa1a188125b1e4942,愛知県境,https://services9.arcgis.com/dhba7L5KPMAgY8qZ/arcgis/rest/services/愛知県境/FeatureServer
+897c44fb8e224450970b6f2b90508c2b,桃園人行道圖資,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/桃園人行道圖資/FeatureServer
+7c1b406d387c4a9aad53ed8e0713e860,市町村,https://services8.arcgis.com/mhkHAkiq5mJSk1jT/arcgis/rest/services/市町村/FeatureServer
+deed8abea3bc4d5cac055b7a048d9b8a,新潟市_区境界,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/新潟市_区境界/FeatureServer
+730a7bb49d9f4d69a6cbd2d405134eae,Katsushika_Shinsui_3D_WFL1,https://services3.arcgis.com/vxu8kdzTbvh09f2g/arcgis/rest/services/Katsushika_Shinsui_3D_WFL1/FeatureServer
+e5b81fb1d5cb4187922a9e5d962c4e65,市区町村界_福岡県,https://services2.arcgis.com/jw8Ejl3tna9DGeHY/arcgis/rest/services/市区町村界_福岡県/FeatureServer
+92949a41e55d486293eaea4014e7e919,区境界,https://services8.arcgis.com/Ciq9EPSLaNy0q61o/arcgis/rest/services/区境界/FeatureServer
+b7ef77cb52ca45a98fe9f04e8ad92dc0,海がない県,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/海がない県/FeatureServer
+d2de6253ec654910ac9d29d8f0693642,都道府県のリサイクル率,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/都道府県のリサイクル率/FeatureServer
+104002bc595849729aa37d2e4f16dd8d,全国市区町村界データ,https://services8.arcgis.com/QShZ8CNRrp0QQpIJ/arcgis/rest/services/全国市区町村界データ/FeatureServer
+62a38f0d035f4e7ba15702aeff76a865,臺北市人行道_2_WSL4,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/臺北市人行道_2_WSL4/FeatureServer
+bbd76df8a50a40499cf4c5fb0f5be608,大熊町,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/大熊町/FeatureServer
+f0c1ab87da514e59a88e48b84c957404,日本梨,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/日本梨/FeatureServer
+7a914689305e44a99def11598ad02c4f,市区町村界_福岡県,https://services7.arcgis.com/Ac6xYvQfrofz5NnQ/arcgis/rest/services/市区町村界_福岡県/FeatureServer
+b4bd611d738943f98cce21c2ca175894,Pref_v3,https://services9.arcgis.com/NnwLG3bYtZmOkD23/arcgis/rest/services/Pref_v3/FeatureServer
+632b6574ceea413ba1523e5af2c1dd79,自治体境界線（愛媛県 ESRIジャパン提供）,https://services8.arcgis.com/rGc6Kyg1ETR5TWY9/arcgis/rest/services/愛媛県自治体境界線/FeatureServer
+e41972e301754926bd633eeb0517ba2b,自治体境界線（広島県 ESRIジャパン提供）,https://services8.arcgis.com/rGc6Kyg1ETR5TWY9/arcgis/rest/services/広島県自治体境界線/FeatureServer
+02490bc21f334d4fb107f49f2154581a,自治体境界線（岡山県 ESRIジャパン提供）,https://services8.arcgis.com/rGc6Kyg1ETR5TWY9/arcgis/rest/services/okayama_boundary/FeatureServer
+6b6cae893cca4302b3ce4ea726ee5024,對向人行道,https://services7.arcgis.com/lBPc8U344JEzXGW0/arcgis/rest/services/對向人行道/FeatureServer
+6cd0099f897a4f30bb9a5dd02a58f2a9,Traffic2_japan_boundary,https://services9.arcgis.com/8Vqr0axm1tljC8Vt/arcgis/rest/services/Traffic2_japan_boundary/FeatureServer
+69becd39c1e5441496981f41b43335a4,ふくしま12市町村,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/ふくしま12市町村/FeatureServer
+d28197fc7c9e462a8632af7787e0e028,臺北市人行道_2_WSL2,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/臺北市人行道_2_WSL2/FeatureServer
+1c52da8b6850479599dc0c1c363cc136,japan_ver82_04089618,https://services7.arcgis.com/4iJb5Qo81Cslpoh9/arcgis/rest/services/japan_ver82_04089618/FeatureServer
+011859090688477a9756e7b943501328,乾うどんそば,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/乾うどんそば/FeatureServer
+89b12b9b0cf8449d85a76ac90f0c8922,生うどんそば,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/生うどんそば/FeatureServer
+6355e67bac104bef952a4bb45da8e94e,人行道面,https://services5.arcgis.com/yqmzFsAzBUNEIWLw/arcgis/rest/services/人行道面/FeatureServer
+a62d41f348ca441ba37d31ae4d19c559,小麦生産高,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/小麦生産高/FeatureServer
+404a8015b9af4a9a91e196f4a7fd67f6,2025_2052_LayerMerge,https://services8.arcgis.com/PPsILwS1YdrFFsCJ/arcgis/rest/services/2025_2052_LayerMerge/FeatureServer
+8709dde386604547b756f4eeebef67b1,臺北市人行道_2_WSL1,https://services6.arcgis.com/89UtaIS8RICl3XAp/arcgis/rest/services/臺北市人行道_2_WSL1/FeatureServer
+05e8d430d52c43a898de6c3576bdd840,市区町村界,https://services5.arcgis.com/H3dTSEP5fFv7yRpf/arcgis/rest/services/市区町村界/FeatureServer
+6a76098b9179428b92b482ce9a48cb27,草木皆丁-發展新界潛在違規丁地地圖,https://services7.arcgis.com/dxLfUtIv8cyfFkAw/arcgis/rest/services/界LOT_12042021/FeatureServer
+4eac2d5d7b3444a0ac23e8a5c1cd98a8,全国自治体境界線ポリゴンデータトリミング,https://services8.arcgis.com/rGc6Kyg1ETR5TWY9/arcgis/rest/services/全国自治体境界線ポリゴン_データトリミング/FeatureServer
+1e9a5a961c1242599306d009d3de67a1,241224_市町村界データ_郡山市,https://services9.arcgis.com/MmtTrIli2C9E7obZ/arcgis/rest/services/241224_市町村界データ_郡山市/FeatureServer
+a520842d9fb24d69a400a08a84cc47f8,避難者数（総務省消防庁被害状況_第27報 2018/7/15 14:45）,https://services.arcgis.com/VZFBz62gxB8VrbIS/arcgis/rest/services/総務省消防庁被害状況_第27報/FeatureServer
+41671b337e1349b0ad7d49893d398821,nagoya,https://services1.arcgis.com/KbxBPISGJFVF6WCN/arcgis/rest/services/nagoya/FeatureServer
+2b2688047a4541b69bef465a6c0d4a83,道路規制区間,https://services8.arcgis.com/rGc6Kyg1ETR5TWY9/arcgis/rest/services/dourokisei202608051300/FeatureServer
+f8eb1a60e99f4995aa3bfcd8c174a596,人行道,https://services8.arcgis.com/yg9IFoJMgLZnSwbn/arcgis/rest/services/人行道/FeatureServer
+9b905565796448b3a84cb9db693bf04b,japan_ver83,https://services6.arcgis.com/OhXN0ZmojCx1em6O/arcgis/rest/services/japan_ver83/FeatureServer
+fbdb9a2485234f8c80d8a3acb937010b,市町村界,https://services8.arcgis.com/1UJdtTrKyzapf40h/arcgis/rest/services/市町村界/FeatureServer
+8867907636ee4991a96c99cf0b41555a,フルーツ大カテゴリー,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/フルーツ大カテゴリー/FeatureServer
+7a1a63cf962d4b3eba35a44866f9e365,ご当地サーモン,https://services2.arcgis.com/VU4b4rYbH7gmgDu0/arcgis/rest/services/ご当地サーモン/FeatureServer
+af87941f888a441082fc79175c14fd0d,"Sidewalks, Obstructions, Crosswalks, Pedestrian Signals Etc.",https://services3.arcgis.com/u2GVj9XBeyjTKkMn/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+ee16995a65df43578cd87c72f3256fc9,ADA_ROW_INVENTORY,https://services1.arcgis.com/9Y4hSlLf13E9S0Eo/arcgis/rest/services/PROD/FeatureServer
+74936ab0023f4ea7b37a1b27b43f6e30,Gettysburg_College_Pedestrian_Study_Story_Map,https://services3.arcgis.com/Q8oqEoMKmjX54XXv/arcgis/rest/services/Gettysburg_College_Pedestrian_Study_Story_Map/FeatureServer
+4512206c1d2a40209781eaa90e623453,pwCurbRamps_COPY,https://services1.arcgis.com/9meaaHE3uiba0zr8/arcgis/rest/services/pwCurbRamps_COPY/FeatureServer
+eab4c26e9b264138a7dd5eaea5e03345,Waukegan Data_WFL1,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Waukegan_Data_WFL1/FeatureServer
+5ed7561d1c514fe08ed99d1a73047a8b,Pedestrian Ramp Enhanced _ADA_PSOMAS,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/Pedestrian_Ramp_Enhanced__ADA_PSOMAS/FeatureServer
+7de33e75b7b64d508151942ab868fe25,Pedestrian Ramp Enhanced _ADA_Salem,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/Pedestrian_Ramp_Enhanced__ADA_Salem/FeatureServer
+dc96385351c74ca195169ca7a5e760b0,ADA Pedestrian Compliance,https://services2.arcgis.com/WI04Bd6haCzitbuQ/arcgis/rest/services/service_3806e9e10f04479b9fd2bb6296f1319c/FeatureServer
+bc17838ace3648fca2c6d1a3d32a158b,PedestrianRamp_And_Intersections,https://services5.arcgis.com/tsDpkyNqjjzAB8LP/arcgis/rest/services/PedestrianRamp_And_Intersections/FeatureServer
+cea0560dac144ec9a7d3e85072e3901f,PedestrianRamp_And_Intersections ViewLayer,https://services5.arcgis.com/tsDpkyNqjjzAB8LP/arcgis/rest/services/PedestrianRamp_And_Intersections_ViewLayer/FeatureServer
+6dc9bc01c6234ac9a590123516984701,"Sidewalks, Driveways, Curbramps - ADA Survey_stakeholder",https://services.arcgis.com/j3zNT485kmwrBtMJ/arcgis/rest/services/survey123_a63e3076878844e5a1a170d6d7858c38_stakeholder/FeatureServer
+3ec9740d90ea4e129f53450c8fe8f41b,ImageLocations,https://services8.arcgis.com/F3eqpl8ixwADS2P2/arcgis/rest/services/ImageLocations/FeatureServer
+fac19385b7de4e37873e569309ccf439,"Sidewalks, Driveways, Curbramps - ADA Survey",https://services.arcgis.com/j3zNT485kmwrBtMJ/arcgis/rest/services/service_c829cdcda8aa45378e66c30057327cbb/FeatureServer
+18a6e88bb09b4db6a6e858161587a4cb,PR64423 ADA Field Review,https://services2.arcgis.com/jCPZmQjF0kIPAohC/arcgis/rest/services/PR64423_ADA_Field_Review/FeatureServer
+17ed2f6c13cf4d398832c4a74301ecbe,MnDOT D 6 ADA Prioritization,https://services2.arcgis.com/ZkOsbg84o8DsPPaP/arcgis/rest/services/MnDOT_D_6_ADA_Prioritization_Data/FeatureServer
+b059e234fd94487f881c114f9f7427a0,Kirkwood BikePed Facilities,https://services6.arcgis.com/xfWpj0h5ogK4uF7w/arcgis/rest/services/Kirkwood_BikePed_Facilities/FeatureServer
+060733ed3d234d51b903fe0fa9c287d9,R_031728_ADA_Bridges_Approaches,https://services.arcgis.com/aDVuwZJfhoSYo0Ie/arcgis/rest/services/R_031728_ADA_Bridges_Approaches/FeatureServer
+4e527cc3042c493597201180614344d6,ADA Inventory,https://services2.arcgis.com/yL7v93RXrxlqkeDx/arcgis/rest/services/ADA_Inventory/FeatureServer
+08f25ab8ee594b12b1c98ea780247594,Statewide Highway Corridor Prioritization Indicators,https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Statewide_Highway_Corridor_Prioritization_Indicators/FeatureServer
+4455aa9121b24c749998907ad96e99a0,IAT Web app application_WFL1,https://services3.arcgis.com/FsUrhUGHe9VfghT8/arcgis/rest/services/IAT_Web_app_application_WFL1/FeatureServer
+45a41dc1cc594239b5156ca807588825,BL_Public_Portal_WFL1,https://services8.arcgis.com/zzJ2UPY3tNkBWkep/arcgis/rest/services/BL_Public_Portal_WFL1/FeatureServer
+06657939a6654475a268f6c59960337f,ADA_103980,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/ADA_103980/FeatureServer
+ccd2b287b11e47ae9defb1a78bdca721,2022_06_23 Web Map_WFL1,https://services.arcgis.com/ppFhFO7kjyIF441C/arcgis/rest/services/2022_06_23_Web_Map_WFL1/FeatureServer
+ef531064b9eb4cca811b84da8fadf898,Street Utilities,https://services3.arcgis.com/L5NRzG7ffjNfkLLl/arcgis/rest/services/Street_Utilities/FeatureServer
+18b5799bbd7e436387dce5bdb0eacb2f,Bus Stops - ADA Survey,https://services.arcgis.com/j3zNT485kmwrBtMJ/arcgis/rest/services/service_82a8b16315df4ae085e00e80edd3ddef/FeatureServer
+c5912ee2a6204790b9f209fa0b3a239b,TeamGIS CityGIS,https://services2.arcgis.com/h7NQM1XqjqsHDRs4/arcgis/rest/services/TeamGIS_CityGIS/FeatureServer
+b8c447d624f047b2a9a5f4c1ca36ca46,ADA basic Survey,https://services.arcgis.com/mMBpeYj0vPFotzbe/arcgis/rest/services/service_1984b98151c544b7853fd4e4b44bac0e/FeatureServer
+10091b5366d34544be586e9fa53a51c2,AGO Bike Ped Layers August 2023_WFL1,https://services6.arcgis.com/1UWmeVkkResmC9lR/arcgis/rest/services/AGO_Bike_Ped_Layers_August_2023_WFL1/FeatureServer
+44b17761cbb74fb7b6dbd67f42e146a6,SRTS Walk and Bike to School Map_WFL1,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/SRTS_Walk_and_Bike_to_School_Map_WFL1/FeatureServer
+f217c04e398e4ec2b9e9e116d73e1dd5,AGO Bike Ped Layers_WFL1,https://services6.arcgis.com/1UWmeVkkResmC9lR/arcgis/rest/services/AGO_Bike_Ped_Layers_WFL1/FeatureServer
+0e266a56739148d5bb6d8db9f2f746e2,N_YS_UpdatedPhase0_Jan2025,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/N_YS_UpdatedPhase0_Jan2025/FeatureServer
+d58919339295448bb06f887ff2ae2316,Multimodal_Data,https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/Multimodal_Data/FeatureServer
+697064cee64a41ccac10801131781b80,Bus Stops - ADA Survey_stakeholder,https://services.arcgis.com/j3zNT485kmwrBtMJ/arcgis/rest/services/survey123_94a3f3e23d904c5d9343d3472c50da61_stakeholder/FeatureServer
+63a8ef6e0cae477dbdf32e7f7228a857,ParkingDeckHillStreetConvocation,https://services2.arcgis.com/wdQEqhSQSuYA89VW/arcgis/rest/services/ParkingDeckHillStreetConvocation/FeatureServer
+3583dd7130a34fcbbac9b773b3851a84,Area 11_ East Brainerd _ TASK 3_WFL1,https://services2.arcgis.com/PYn6bWCjT6bhw1z3/arcgis/rest/services/Area_11__East_Brainerd___TASK_3_WFL1/FeatureServer
+6e4db83060224f4290387fba023f5ee3,NYSAMPO_LAYERS,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/NYSAMPO_LAYERS/FeatureServer
+a8d5eefc4adf409b808f9e2391f3fbf9,CS_context_publish,https://services1.arcgis.com/Cx6nu3bxRHgwsm05/arcgis/rest/services/CS_context_publish/FeatureServer
+8a42dea7fcd443c5ac36c061a1503599,NY_Demo_Subset2026,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/NY_Demo_Subset2026/FeatureServer
+b974d42d2f5740f0bd1ce4a00460412d,OHAIGLER_PLAN6540_TASK3_AREA11_050324_WFL1,https://services2.arcgis.com/PYn6bWCjT6bhw1z3/arcgis/rest/services/OHAIGLER_PLAN6540_TASK3_AREA11_050324_WFL1/FeatureServer
+9ae31bbd90c04066be4895fd03996615,Hopeful Heights Transportation Map,https://services1.arcgis.com/uujCiiEZAflDbdxE/arcgis/rest/services/Hopeful_Heights_Transportation_Map/FeatureServer
+40439d61881747fa960b286b28b872aa,Polk TPO _I4 Intermodal Station_WFL1,https://services.arcgis.com/04HiymDgLlsbhaV4/arcgis/rest/services/Polk_TPO__I4_Intermodal_Station_WFL1/FeatureServer
+983eded7fefa46739950c7949da2fad9,ADA Inventory,https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/service_6ba5e7625daa4a3596ae3aa5654dff56/FeatureServer
+e93679ad545743428a2647393c167ea4,NYS_2026_Albany,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/NYS_2026_Albany/FeatureServer
+b616fd2387f04085b419d956b702b0d5,TSP_2050_Interactive_Map,https://services2.arcgis.com/jCPZmQjF0kIPAohC/arcgis/rest/services/TSP_2050_Interactive_Map/FeatureServer
+8bcf8b914992431aa86b6b37844d58bd,LocalGov_gdb,https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/LocalGov_gdb/FeatureServer
+0c4c5ee822fe424daeafdaa57c504e5a,ADA basic Survey_stakeholder,https://services.arcgis.com/mMBpeYj0vPFotzbe/arcgis/rest/services/survey123_610846fac9b84fa49424e3273055e620_stakeholder/FeatureServer
+c455bf4b2e5a48e49151f11c3afd463c,BC_CS_Inventory _022_TRIAL,https://services1.arcgis.com/B4MnusZHL3vmqU3t/arcgis/rest/services/BC_CS_Inventory__022_TRIAL/FeatureServer
+feddc9e02d44493484117896bac6a729,NearNC,https://services3.arcgis.com/ImYoiBnIj5kSaAsi/arcgis/rest/services/NearNC/FeatureServer
+ece868bbd40746119a593f27c34667ee,ToegankelijkheidStoepen,https://services1.arcgis.com/sbwSZYQOs4GMs7tr/arcgis/rest/services/ToegankelijkheidStoepen/FeatureServer
+77ee4a166d654188990f624737c1d994,Verbetering van de voetpaden of toegankelijkheid,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Verbetering_van_de_voetpaden_of_toegankelijkheid/FeatureServer
+b471648c235f4ef189f4a8bf9befc0bc,SlimNaarApen,https://services.arcgis.com/1KSVSmnHT2Lw9ea6/arcgis/rest/services/SlimNaarApen/FeatureServer
+42451f827e9d49fea9a54120d8073982,SlimNaarApenACC,https://services.arcgis.com/1KSVSmnHT2Lw9ea6/arcgis/rest/services/SlimNaarApenACC/FeatureServer
+ccad6f13312f4407931c2c2e113fe5fa,Map Bolsward2_WFL1,https://services.arcgis.com/PHrUCWXcVq4HQRPl/arcgis/rest/services/Map_Bolsward2_WFL1/FeatureServer
+0244a84c63a74cfca19945842e9fcaa8,Map Bolsward_contrast_WFL1,https://services.arcgis.com/PHrUCWXcVq4HQRPl/arcgis/rest/services/Map_Bolsward_contrast_WFL1/FeatureServer
+2467edcb81a24c4590d6579d3546aa98,Extreme weersomstandigheden,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Extreme_weersomstandigheden/FeatureServer
+a6aea4c3ecc3432ba817e7823d3eca59,Opmerking over een bepaalde plek,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Opmerking_over_een_bepaalde_plek/FeatureServer
+f939486d1ecd4823bc71d2faae61e710,Minder veilige plekken,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Minder_veilige_plekken/FeatureServer
+e4c95274ad154aee9e6c35d72340a979,Responsdata_Ontwikkeling Nuenen_Zuid_31072026,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Responsdata_Ontwikkeling_Nuenen_Zuid_31072026/FeatureServer
+f41d31148e264c969644d89e27c08a22,Opvallende situaties in het verkeer,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Opvallende_situaties_in_het_verkeer/FeatureServer
+aad83c7d24fa42e9b09f5e5d5304a359,Verbetering van de parkeervoorzieningen,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Verbetering_van_de_parkeervoorzieningen/FeatureServer
+ef07c38794b94c469daf6262409dc635,Verbetering van het groen,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Verbetering_van_het_groen/FeatureServer
+0202e676e65c4402853add539ed847ab,Verbetering van de fietsvoorzieningen,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Verbetering_van_de_fietsvoorzieningen/FeatureServer
+2d3a1763fcf34f35a65dc30499bd8e08,Verbetering van de speel_ en ontmoetingsplekken,https://services.arcgis.com/DABS9i9bsOzDRab2/arcgis/rest/services/Verbetering_van_de_speel__en_ontmoetingsplekken/FeatureServer
+c61d4a6fe1b54284ac7e53db118076ee,Drop Kerbs evaluation data,https://services-eu1.arcgis.com/wdfNi1bRjans3E0y/arcgis/rest/services/Drop_Kerbs_evaluation_data/FeatureServer
+271fe6035ba94f308e3303dd4497444a,City_Centre_Kerbs,https://services2.arcgis.com/Ne8d9gKn5SJ3eAaw/arcgis/rest/services/City_Centre_Kerbs/FeatureServer
+2a3feecce81241c685c18ec974af4f5c,Dropped Kerbs,https://services-eu1.arcgis.com/QZAGIh5sxgti26x6/arcgis/rest/services/Dropped_Kerbs/FeatureServer
+942c27b1c99c4369a5d1483f706f29ce,Digitized Traffic Aids Drawings in Hong Kong,https://services3.arcgis.com/6j1KwZfY2fZrfNMR/arcgis/rest/services/Digitized_Traffic_Aids_Drawings_in_Hong_Kong/FeatureServer
+f489ac9cdb9f452cbe1541b8c3efeb69,planning_local_plan_data_08,https://services.arcgis.com/drifeOPKLpgnJ8Qa/arcgis/rest/services/planning_local_plan_data_08/FeatureServer
+d79cd715d96646f2bc461beb577fe177,Dropped Crossings,https://services-eu1.arcgis.com/QZAGIh5sxgti26x6/arcgis/rest/services/Dropped_Crossings/FeatureServer
+acab0b52b09345e7bd50cde2fadcca43,Pedestrian Crossing Points (May 2022 v3),https://services2.arcgis.com/a4vR8lmmksFixzmB/arcgis/rest/services/all_xings_polys_May2022_v3/FeatureServer
+43351243057f4879988a94791891ef6a,BroomhillParkSurveyPmentExempt,https://services2.arcgis.com/Ne8d9gKn5SJ3eAaw/arcgis/rest/services/BroomhillParkSurveyPmentExempt/FeatureServer
+48e3d382523d4cc7a02ff26d7577d284,Pedestrian_Crossings_view,https://services2.arcgis.com/a4vR8lmmksFixzmB/arcgis/rest/services/Pedestrian_Crossings_view/FeatureServer
+7856127c065649e6957d5d2df87af61a,Strathbungo Parking Survey Pavement Exemption and Replies per Postcode,https://services2.arcgis.com/Ne8d9gKn5SJ3eAaw/arcgis/rest/services/Strathbungo_Parking_Survey_Pavement_Exemption_and_Replies_per_Postcode/FeatureServer
+8eada1f030b64d20b9b84133a27cc38e,CorePaths23_Review,https://services2.arcgis.com/Ne8d9gKn5SJ3eAaw/arcgis/rest/services/CorePaths23_Review/FeatureServer
+797ca9e03eaf46c8865c706cbac18944,B024731_WalkAudit,https://services7.arcgis.com/CJWMHSBPXpojJnX3/arcgis/rest/services/B024731_WalkAudit/FeatureServer
+b6f74d55d98c4c7cb88682cd99974e3c,CANS_WalkingCyclingAuditSurveys,https://services7.arcgis.com/s1x77NEr8DzSthdm/arcgis/rest/services/service_a32397ba24eb4b3c8f4dede8e76eb36d/FeatureServer
+04b57dde0f6f45f6bdecce8d808ed8ad,Quadrat answers- Method 1 - NEA,https://services7.arcgis.com/GFshrcmQ19Dam2Qr/arcgis/rest/services/survey123_4be8401636be46839418b22a1fe3539a/FeatureServer
+de947b259eac4e97a7f4f45d95ac9225,Where is it difficult to move around? Question,https://services6.arcgis.com/FQzLCYAdkXvRRiyW/arcgis/rest/services/service_4cbc7c9323444e36919d9432043da7f4/FeatureServer
+8121574fdb444973adf659f92fcd9335,Pedestrian Crossings LBTH,https://services8.arcgis.com/9cXLx9rteg7Z9pTs/arcgis/rest/services/Pedestrian_Crossings_LBTH/FeatureServer
+295b6fe117554ae0bba57feffbeb17d2,Isaac Creed - sq2 accessibility audit,https://services1.arcgis.com/8vAM7KeYw8jt7MVr/arcgis/rest/services/survey123_f4332f1386854bedbbd1631795e9ba72/FeatureServer
+4c06381bdec0477d986cf95683615e53,Zach d Scoring matrix _form,https://services1.arcgis.com/8vAM7KeYw8jt7MVr/arcgis/rest/services/survey123_3447ac60639c48aa98615d3a3a716780_form/FeatureServer
+8988f5ea8fe44d55a130fd1c38f119c4,Built Environment Survey_form,https://services8.arcgis.com/m40DKsqBpLeNb9FG/arcgis/rest/services/survey123_1bdcc993c28f497b997c2ff7b0a39489_form/FeatureServer
+cd9fa71012cc4bc18ee0843886a0c12a,PC7455_NCC_PT_Nottingham,https://services.arcgis.com/zmBQLV64TsFvEpV0/arcgis/rest/services/PC7455_NCC_PT_Nothingham/FeatureServer
+9ecda35e7f53437b84e87724942559cf,Accessibility Data June 2021,https://services-eu1.arcgis.com/SEIHigRppeVyVssQ/arcgis/rest/services/Accessibility_Data/FeatureServer
+c6e509f9e76b479699c924535970b722,ADA_Nodes_and_Assets_Phase_3_Feb21,https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/ADA_Nodes_and_Assets_Phase_3_Feb21/FeatureServer
+bf1165126e7043a796e46183ff091032,Nodes_Jun3_final,https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/Nodes_Jun3_final/FeatureServer
+eea762d3ead84d3d8f674555648b1a3f,BU ADA Study Web Map Final_WFL1,https://services3.arcgis.com/TV5OIvfmS2nGRZmi/arcgis/rest/services/BU_ADA_Study_Web_Map_Final_WFL1/FeatureServer
+4b515c85deaa47c3a64bfbe0556c1039,BU ADA Study_form,https://services3.arcgis.com/TV5OIvfmS2nGRZmi/arcgis/rest/services/service_36c49ac6ac3e443e90f0a521afc47ecc_form/FeatureServer
+08a627b9e5194210ad98abf14c0de59d,BU ADA Study_results,https://services3.arcgis.com/TV5OIvfmS2nGRZmi/arcgis/rest/services/survey123_41159e02d4d341e5b9b534e3a39f2d4b_results/FeatureServer
+c5de515a5507400991b8151b7855ffad,BU ADA Study,https://services3.arcgis.com/TV5OIvfmS2nGRZmi/arcgis/rest/services/service_36c49ac6ac3e443e90f0a521afc47ecc/FeatureServer
+1fef38b94fae48ae854fa65ca9993301,Greenwich ADA Survey,https://services6.arcgis.com/krSNOBBGf8rF7cNp/arcgis/rest/services/service_b0f5b39d153d419dabca56815ea28447/FeatureServer
+be77b44430614d16b5672a528662fd91,Port Chester ADA Survey,https://services6.arcgis.com/krSNOBBGf8rF7cNp/arcgis/rest/services/service_046edb9d18894ee6baabbf6ac3409507/FeatureServer
+78e8ca816cf2468885f32d49f280e5bc,BusStopData_FieldLayer_FullView,https://services2.arcgis.com/ZyVP1uFGBJZ59KCA/arcgis/rest/services/BusStopData_FieldLayer_FullView/FeatureServer
+373d7633c3ae46cdbffe370003452a23,Perpendicular Curb Ramp CR,https://services.arcgis.com/r4A0V7UzH9fcLVvv/arcgis/rest/services/service_9cee0af7a5004b22bb4b19af62968473/FeatureServer
+3ad73e10bab14ec3ac2a1d0a4556f77f,Parallel Curb Ramp CR,https://services.arcgis.com/r4A0V7UzH9fcLVvv/arcgis/rest/services/service_84e8e9eb22cd4c31b7c4dc3c4b029c17/FeatureServer
+3d3e9b84bece406cbf5c010500417c64,Directional Curb Ramp CR,https://services.arcgis.com/r4A0V7UzH9fcLVvv/arcgis/rest/services/service_3e93cedc57d5454fa767b38c90703d6f/FeatureServer
+6ec67c76aabe444ba596e03a5c563847,ADA_Nodes_and_Assets_Phase_3_for_share_test,https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/ADA_Nodes_and_Assets_Phase_3_for_share_test/FeatureServer
+a4b6a24c0e2843b485974090409d0628,ADA_Nodes_and_Assets_Phase_3_for_share_test2,https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/ADA_Nodes_and_Assets_Phase_3_for_share_test2/FeatureServer
+23eb99c90f334569a8eb90f3d653fbf1,ADA_Nodes_and_Assets_Phase_3_for_share_WFL1,https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/ADA_Nodes_and_Assets_Phase_3_for_share_WFL1/FeatureServer
+903d666bedfb4b2ebebb76ae0fd4356d,ADA_Nodes_and_Assets_Phase_3_for_share_test3,https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/ADA_Nodes_and_Assets_Phase_3_for_share_test3/FeatureServer
+a86dc19ef62748baa83fbc9310ef934d,ADA_Nodes_and_Assets_Phase_3_for_share_test3_1,https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/ADA_Nodes_and_Assets_Phase_3_for_share_test3_1/FeatureServer
+8e32d20c09fb4b459f371892276a1a5f,ADA Curb Ramp Requests (202510) Public View,https://services.arcgis.com/hdlG36cOubTzNDBb/arcgis/rest/services/ADA_Curb_Ramp_Requests_202510_Public_View/FeatureServer
+2576a00a47824667ba904a9509106bbc,Sidewalks,https://services5.arcgis.com/0pgGLzT0Nh7FVjon/arcgis/rest/services/sidewalks_merged/FeatureServer
+2972488bca264c4bb19240c895289c0a,Florida Statewide Curb Ramps,https://services1.arcgis.com/O1JpcwDW8sjYuddV/arcgis/rest/services/Florida_Statewide_Curb_Ramps/FeatureServer
+430ff499a83f43f5a03be49f8a1778ea,str_Sidewalks_PavementDistricts_HOSTED,https://services.arcgis.com/oNvpY90qsPDizwkN/arcgis/rest/services/str_Sidewalks_PavementDistricts_HOSTED/FeatureServer
+063d5512e7fe4181aaec8ece021f561e,SidewalksCurbRamps,https://services1.arcgis.com/SVtsrBXEiBhI5L5n/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+4de1de91e20541daa81b0409781f38fa,KYTC - Sidewalk or Ramp Obstructions,https://services2.arcgis.com/CcI36Pduqd0OR4W9/arcgis/rest/services/Sidewalk_or_Ramp_Obstructions/FeatureServer
+3169f82dafe243499e97bbe93f06b3c4,KYTC - Sidewalk Obstructions,https://services2.arcgis.com/CcI36Pduqd0OR4W9/arcgis/rest/services/Sidewalk_Obstructions/FeatureServer
+4049a5909d454290a60637d4693d3fb8,KYTC - Sidewalk or Ramp Obstructions - Points,https://services2.arcgis.com/CcI36Pduqd0OR4W9/arcgis/rest/services/Sidewalk_or_Ramp_Obstructions_Points/FeatureServer
+1620bca524be4dbc94d3190b9fc0fd64,SidewalksCurbRamps,https://services1.arcgis.com/BrJrVYDObuVeZdbH/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+4a211487e5134c548b1406da65e71e41,KeizerADAWebMap,https://services2.arcgis.com/89BLPQl3PdPQE7iy/arcgis/rest/services/KeizerADAWebMap/FeatureServer
+5fffb9b6035b4fd084ce9c2ff9d188e2,SidewalksCurbRamps,https://services2.arcgis.com/yA8uDYLwXT5AnxTb/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+c04752743c6a4b609a29697b97845239,SidewalksCurbRamps,https://services7.arcgis.com/piPfTFmrV9d1DIvN/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+daffcfbb1b104f6bb351a3b366f87d9e,SidewalksCurbRamps,https://services6.arcgis.com/ik8KxKYLKpzUeLsM/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+5adfffc3898148d7bbd2b445609cc2e5,KYTC - Detectable Warning System,https://services2.arcgis.com/CcI36Pduqd0OR4W9/arcgis/rest/services/Detectable_Warning_System/FeatureServer
+f6d0e5ede76b4e02842965c25db21a35,KYTC - Pedestrian Push Buttons,https://services2.arcgis.com/CcI36Pduqd0OR4W9/arcgis/rest/services/Pedestrian_Push_Buttons/FeatureServer
+fc1c24c87e6e4b2cb1c68853658be1ed,Middlesex_College_Ramps,https://services.arcgis.com/BnY3izA2Kwu6jVHq/arcgis/rest/services/Middlesex_College_Ramps/FeatureServer
+ea09eb36fed14ea3a97cdfe5471ea417,SidewalksCurbRamps,https://services2.arcgis.com/yj9NEYUuOce5iBjA/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+820b4ff733b741258442cf9bfac5535c,SidewalksCurbRamps,https://services2.arcgis.com/2zE4x6y8cTIstSBE/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+715316a7c383403a9af222fb8935f016,SidewalksCurbRamps_1,https://services2.arcgis.com/LvCBNZuwhTWWbvod/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+d7fa2f0053004ddfbde5ccd8ad6ad6c7,SidewalksCurbRamps,https://services.arcgis.com/tgUWep3BZhLoHKNh/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+fecf4db5d9284df183afbcfdb1175eac,Ped Ramps,https://gis.achdidaho.org/server/rest/services/ArcGIS_Hub/Ped_Ramps/FeatureServer
+5e06ffe8cc394319b6ef12d84e7f946f,ADA Curb Ramps,https://services7.arcgis.com/p0Gk2nDbPs7KEqSZ/arcgis/rest/services/ADACurbRamps_1/FeatureServer
+e2b7a161151c4d1ab04af7a7cc1715b4,Sidewalk Requests Newest,https://services.arcgis.com/hdlG36cOubTzNDBb/arcgis/rest/services/Sidewalk_Requests_Newest/FeatureServer
+8c4ce8ed8e2d4848b7fd5141b858f496,Curb Ramps,https://services6.arcgis.com/f6G5SbcwuEVmR1CW/arcgis/rest/services/OpenDataLayers2/FeatureServer/2
+f26cfd8873df46f78700b006dc0a0e40,Curb Ramp_Public,https://services2.arcgis.com/duYcbdxVVOdnGdbq/arcgis/rest/services/Curb_Ramp_Public/FeatureServer
+429fdf47f086464982982adfb6f5534c,SidewalksCurbRamps,https://services.arcgis.com/OYwao4bWJR5ergop/arcgis/rest/services/SidewalksCurbRamps/FeatureServer
+d5dfe278c0a54f67abb968bf09db6df0,Verona ADA Sidewalks and Ramps (Public View),https://services7.arcgis.com/pHmFHJP91hi1vraE/arcgis/rest/services/Verona_ADA_Sidewalks_and_Ramps_Public_View/FeatureServer
+aa5afaa03b5549769875fa3257508a85,No Curb Ramp (all) VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/No_Curb_Ramp_(all)_VL/FeatureServer
+67a20d9d93da4c97baf98758f112ad87,Trail Data (all) Viewing,https://services8.arcgis.com/islNjbBmKpeFSAL6/arcgis/rest/services/Trail_Data_(all)_Viewing/FeatureServer
+30829f696cba49838e5dd917ead5fa4b,Dallas Sidewalk Master Plan June 2021,https://services2.arcgis.com/rwnOSbfKSwyTBcwN/arcgis/rest/services/Dallas_Sidewalk_Master_Plan_June2021/FeatureServer
+88c0d5d1d560488fb012db10c7380115,City of Hood River Streets Data (Public Data),https://services8.arcgis.com/ntDpQKDDK1w3mQId/arcgis/rest/services/City_of_Hood_River_Streets_Data_(Public_Data)/FeatureServer
+934251adbbec4be7901ffda0b919bcf1,PW_SRQ_CurbRamp,https://services3.arcgis.com/AWDwYUpli8WqpWxQ/arcgis/rest/services/PW_SRQ_CurbRamp/FeatureServer
+008c170da001487f9d80cc5f985ca468,Greenwich_Rating_Map,https://services7.arcgis.com/mtvt1ldTe9lHRcvd/arcgis/rest/services/Greenwich_Rating_Map/FeatureServer
+d6fcb23d352a40ba97ffd852f22e6db9,City of Milton's ADA Ramps,https://gis.miltonga.gov/arcgis/rest/services/Milton_ADARamps/FeatureServer
+298a03f1028f4b1bbd30dc5d248b77a5,Lincolnwood_NoCurbRamp_VL,https://services1.arcgis.com/1Wj8xAact2ptcedL/arcgis/rest/services/Lincolnwood_NoCurbRamp_VL/FeatureServer
+ae5442619da64f91af6e70220d3f3eb6,Chesapeake Sidewalk Inventory,https://services9.arcgis.com/fVcw4GvGXZ2a5g3r/arcgis/rest/services/Chesapeake_Sidewalk_Inventory/FeatureServer
+8995da1b3c9d46359a1adb761db2ef25,Trottoirs déneigés,https://services8.arcgis.com/jJ9BCntksycSGAMU/arcgis/rest/services/Trottoirs_déneigés/FeatureServer
+3a630313757c456f93b1360317110249,LATR Transportation Commitments,https://services1.arcgis.com/HbzrdBZjOwNHp70P/arcgis/rest/services/LATR_Layers/FeatureServer
+b8ca44d5276549d789ec282543e23992,ADA compliance sidewalks,https://services.arcgis.com/j3zNT485kmwrBtMJ/arcgis/rest/services/ADA_compliance_sidewalks/FeatureServer
+bf632ae027e7416db0cb66abaaf68814,FacilitiesStreets_PublicView,https://services1.arcgis.com/upSnbuH7dAfu37yT/arcgis/rest/services/FacilitiesStreets_PublicView/FeatureServer
+ff2bdccab24f43c69fee5045fd85753b,"Sidewalks, Driveways, Curb ramps, and public rights-of-way - ADA Transition Plan 2020 Survey",https://services.arcgis.com/j3zNT485kmwrBtMJ/arcgis/rest/services/service_969addd08d7b457c9833cca62aef9ea2/FeatureServer
+21f011bdab114a6a99213b2672641d30,Sidewalk Damage Plus ADA Non-compliance,https://services9.arcgis.com/LcLOGTtPOHyTSbT6/arcgis/rest/services/Sidewalk_Damage/FeatureServer
+689169c12a62437d8a84039a0f540837,Layer - Curb & Ramps,https://services2.arcgis.com/gEkdGxewdPuR5Nso/arcgis/rest/services/Curb_Ramps/FeatureServer
+7a286f9cd36f41e382696db4eeffebc2,Curb Ramps 2022,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_TRANS_CURBRAMPS_P/FeatureServer
+4920af15c5774aa5b6567b890451c033,311 Calls for Curb Ramps and Sidewalks -- 2012 to Present,https://services.arcgis.com/VhMjCzR3cIjEkh7L/arcgis/rest/services/311_Calls_for_Curb_Ramps_and_Sidewalks_--_2012_to_Present/FeatureServer

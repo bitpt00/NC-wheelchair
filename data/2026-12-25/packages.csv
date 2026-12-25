@@ -1,0 +1,4 @@
+﻿代号,工作包,压缩字节,清单,条目总数,通过校验,压缩包SHA256
+A,多城公园无障碍数据与复算包.zip,89225688,SHA256SUMS.txt,77,77,c6f0f26db7011db55e2c3ba38488043b7e4b8c083bdf2deddfab73c59030ef05
+B,公园无障碍研究_城市数据与核验包.zip,11865901,SHA256.txt,64,64,b8127cc61d9b26b1cd5fd7aed5b44fa18ca5987f74c562478d356facab50a00c
+C,公园无障碍研究_同版数据补充包.zip,108790777,downloads.csv 的补存同版行,145,145,9e93523efb3146be6bfbdd42ac6e784077176e1f1cafd0cd4330ca68273b127a
