@@ -1,0 +1,266 @@
+﻿id,调查范围,类型,路段数,节点数,两端可查,独立ID数,宽度编码,纵坡编码,高差编码,等级编码分布,维护字段,说明,url
+R2_JP00,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）,地下铁站,137,124,137,137,137,137,137,"{'SSS': 54, 'ASS': 30, 'ZSS': 22, 'AZZ': 18, 'ZZZ': 8, 'XXX': 4, 'SZZ': 1}",['2025-10-17'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+※2026/10/20 updafed:歩行空間ネットワークデータ（CSV形式・GeoJSON形式・Shapefile形式）と確認用データを更新しました。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 赤羽橋駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワ",https://ckan.hokonavi.go.jp/dataset/b544bc33-b4bf-416c-949e-edc257989db0/resource/a2d42479-5cbc-4c0b-8a67-b41b66570942/download/nwd_oedo_akabanebashi_geojson.zip
+R2_JP01,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）,地下铁站,307,270,307,307,307,307,307,"{'SSS': 148, 'ASS': 51, 'ZSS': 44, 'SZZ': 23, 'AZZ': 19, 'ZZZ': 16, 'XXX': 4, 'ACS': 1, 'AAS': 1}",['2025-10-17'],"※本データセットは、[公共交通オープンデータチャレンジ2026](https://challenge2026.odpt.org/) の期間中（2027年3月12日まで）のみの限定公開です。
+
+※2026/10/20 updafed:歩行空間ネットワークデータ（CSV形式・GeoJSON形式・Shapefile形式）と確認用データを更新しました。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 都庁前駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*",https://ckan.hokonavi.go.jp/dataset/0497448d-15ca-44be-b27b-89d99f83c85d/resource/34a413dc-2859-4cb8-b460-b0216d646c5d/download/nwd_oedo_tochomae_geojson.zip
+R2_JP02,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）,地下铁站,235,211,235,235,235,235,235,"{'SSS': 85, 'ASS': 47, 'CSS': 42, 'AZZ': 30, 'CZZ': 15, 'SZZ': 6, 'SAS': 4, 'SCS': 3, 'XXX': 3}",['2025-11-04'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 麻布十番駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001",https://ckan.hokonavi.go.jp/dataset/c12b859f-d53a-440c-99f7-7309ff851a8d/resource/a9d65944-4c99-4e2b-9984-fa82b528abc9/download/nwd_oedo_azabu-juban_geojson.zip
+R2_JP03,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）,地下铁站,154,138,154,154,154,154,154,"{'SSS': 75, 'ASS': 25, 'CSS': 23, 'AZZ': 11, 'SZZ': 10, 'CZZ': 8, 'XXX': 2}",['2025-11-04'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 代々木駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/0017",https://ckan.hokonavi.go.jp/dataset/573faa86-9665-43e9-8435-4940f1749cd5/resource/0f8640e1-8d05-40e4-8be5-8302e8bc03aa/download/nwd_oedo_yoyogi_geojson.zip
+R2_JP04,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）,地下铁站,267,247,267,267,267,267,267,"{'SSS': 124, 'CSS': 42, 'SZZ': 31, 'ASS': 19, 'AZZ': 16, 'CZZ': 12, 'XXX': 11, 'SAS': 8, 'CCS': 4}",['2025-11-04'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 上野御徒町駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/00",https://ckan.hokonavi.go.jp/dataset/2e382ada-db20-4aa8-a48c-3cb8673c7db2/resource/6a7fe02a-fec1-459e-9e44-846992ba6692/download/nwd_oedo_ueno-okachimachi_geojson.zip
+R2_JP05,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）,地下铁站,298,267,298,298,298,298,298,"{'SSS': 111, 'CSS': 55, 'ASS': 50, 'AZZ': 33, 'CZZ': 22, 'SZZ': 10, 'XXX': 7, 'SAS': 6, 'ACS': 2, 'CAS': 1, 'AAS': 1}",['2025-11-04'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 六本木駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/0017",https://ckan.hokonavi.go.jp/dataset/dab17927-f6d9-4410-aaec-c5918860324c/resource/0f32c968-826f-49cb-8ec6-f4b135021353/download/nwd_oedo_roppongi_geojson.zip
+R2_JP06,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）,地下铁站,120,110,120,120,120,120,120,"{'SSS': 68, 'CSS': 17, 'SZZ': 12, 'ASS': 10, 'CZZ': 6, 'AZZ': 4, 'XXX': 3}",['2025-11-04'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 東新宿駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/0017",https://ckan.hokonavi.go.jp/dataset/e45cf561-c947-4d0c-95b5-b4c31207dc08/resource/84a2a4e6-22d8-4fba-b84c-8be8c44fb09b/download/nwd_oedo_higashi-shinjuku_geojson.zip
+R2_JP07,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）,地下铁站,333,301,333,333,333,333,333,"{'SSS': 156, 'CSS': 67, 'ASS': 44, 'ASZ': 30, 'SSZ': 22, 'XXX': 10, 'AAS': 2, 'XSS': 1, 'SCS': 1}",['2025-10-17'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 国立競技場駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/00",https://ckan.hokonavi.go.jp/dataset/1108976a-8642-452e-8d2e-ed2ca6a71f71/resource/3e8e93e6-9782-47fb-99e3-e625826019a4/download/nwd_oedo_kokuritsu-kyogijo_geojson.zip
+R2_JP08,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）,地下铁站,295,271,295,295,295,295,295,"{'SSS': 168, 'CSS': 49, 'ASS': 32, 'SSZ': 27, 'ASZ': 11, 'XXX': 7, 'ACS': 1}",['2025-10-17'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 青山一丁目駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/00",https://ckan.hokonavi.go.jp/dataset/ea3daead-46e4-41f8-a18e-e1f65f8835a6/resource/5b825bb9-886a-4f38-a1a9-1595497660b6/download/nwd_oedo_aoyama-itchome_geojson.zip
+R2_JP09,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）,地下铁站,378,340,378,378,378,378,378,"{'SSS': 174, 'CSS': 91, 'ASS': 41, 'ASZ': 30, 'SSZ': 24, 'XXX': 9, 'SCS': 3, 'CSZ': 2, 'SAS': 2, 'AAS': 1, 'ACS': 1}",['2025-10-17'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 新宿駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/00175",https://ckan.hokonavi.go.jp/dataset/a00afe74-d687-42d0-9ca3-65b111249063/resource/f4af3c4d-7a15-4036-ae36-3133c1206d81/download/nwd_oedo_daimon_geojson.zip
+R2_JP10,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）,地下铁站,254,225,254,254,254,254,254,"{'SSS': 163, 'AZZ': 39, 'ASS': 31, 'SZZ': 15, 'SCS': 3, 'SAS': 1, 'ABS': 1, 'SBS': 1}",['2025-09-17'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 新宿西口駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001",https://ckan.hokonavi.go.jp/dataset/4200135e-9754-4974-a371-bd47bdb6a530/resource/1ad0189f-f289-4ba0-8bf4-b7a76420a845/download/nwd_oedo_shinjuku-nishiguchi_geojson.zip
+R2_JP11,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）,地下铁站,263,233,263,263,263,263,263,"{'SSS': 178, 'AZZ': 30, 'ASS': 23, 'SZZ': 21, 'SBS': 6, 'SSZ': 3, 'ZSS': 1, 'SAS': 1}",['2025-09-19'],"※本データセットは、公共交通オープンデータチャレンジ2026 の期間中（2027年3月12日まで）のみの限定公開です。
+
+■概要
+
+# ■概要
+
+本データセットは、都営地下鉄大江戸線 新宿駅の構内図データをもとにして、国土交通省が整備した地理空間データです。
+
+歩行経路や空間構成を、「歩行空間ネットワークデータ」と「構内地図データ」として整備しました。
+
+*  歩行空間ネットワークデータ：
+    *  「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/conten",https://ckan.hokonavi.go.jp/dataset/2d8ff84b-f110-41ad-b5e5-7b8ec9c6cb45/resource/d4519a9a-917a-4de8-9104-83e21246c04c/download/nwd_oedo_shinjuku_geojson.zip
+R2_JP12,歩行空間ネットワークデータ（赤羽駅周辺）,地面及复合片区,4302,3831,4302,4302,4166,4166,4166,"{'SAA': 1299, 'XXX': 872, 'AAA': 421, 'SBA': 378, 'SSS': 310, 'SAS': 308, 'ABA': 143, 'SBS': 70, 'AAS': 61, 'ASS': 57, 'AZZ': 51, 'SCS': 47, 'SAB': 36, 'SCA': 35, 'SZZ': 31, 'ACS': 28, 'SSA': 24, 'SBB': 22, 'ABS': 16, 'ZAA': 16, 'ZSS': 12, 'ABB': 12, 'ZAS': 9, 'AAB': 9, 'ACA': 6, 'SCB': 4, 'ZCS': 4, 'SZS': 4, 'ZBA': 3, 'CAS': 2, 'SAC': 2, 'ACB': 1, 'ASB': 1, 'CSS': 1, 'ZCA': 1, 'XAX': 1, 'SCC': 1, 'ASA': 1, 'ZBS': 1, 'SZA': 1, 'AAZ': 1}","['2025-10-09', '2025-10-27', '2025-12-03', '2025-12-17', '2026-01-21']","国土交通省が整備した、赤羽駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2026/03/19
+",https://ckan.hokonavi.go.jp/dataset/2a0005b1-cdf2-43b7-81f8-2ce05a987da2/resource/55b154d0-ced2-494e-94cb-ff02c623ee79/download/link.geojson
+R2_JP16,歩行空間ネットワークデータ（台東区上野駅周辺）,地面及复合片区,1233,1113,1233,1233,1233,1233,1233,"{'SAA': 736, 'AAA': 187, 'SBA': 176, 'ABA': 33, 'SZZ': 27, 'SBB': 20, 'SAB': 19, 'ZAA': 10, 'XXX': 9, 'AAB': 8, 'ABB': 8}",,"国土交通省が整備した、台東区上野駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2019/03/29
+",https://ckan.hokonavi.go.jp/dataset/2df4cb39-8b2e-4692-97ea-3f6b4132c109/resource/16c453cb-21c0-4e38-8975-0a35803b7edc/download/link.geojson
+R2_JP17,歩行空間ネットワークデータ（渋谷区南部）,地面及复合片区,1823,1641,1823,1823,1823,1823,1823,"{'SAA': 1060, 'SBA': 404, 'AAA': 108, 'AZZ': 99, 'SZZ': 65, 'ABA': 36, 'ZAA': 24, 'SAB': 11, 'XAA': 7, 'AAB': 4, 'XXX': 3, 'ZBA': 2}",,"国土交通省が整備した、渋谷区南部の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2020/03/31
+",https://ckan.hokonavi.go.jp/dataset/8401dd6c-a3fb-48f2-8a9d-2955f6320569/resource/289e1742-5ea6-4e28-a4d5-4838253c0de1/download/link.geojson
+R2_JP18,歩行空間ネットワークデータ（大阪府大東市・住道駅周辺）,地面及复合片区,1253,1117,1253,1253,1253,1253,1253,"{'SAA': 795, 'AAA': 243, 'SBA': 83, 'ABA': 42, 'AZZ': 36, 'ZAA': 21, 'SZZ': 17, 'ZZZ': 6, 'ZBA': 5, 'SAB': 3, 'AAB': 2}",,"国土交通省が整備した、大阪府大東市・住道駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/728b6d22-a251-4475-a581-7e8daec400d9/resource/248329bd-92ce-48cd-acd4-f193b596d0b4/download/link.geojson
+R2_JP19,歩行空間ネットワークデータ（東京都府中市）,地面及复合片区,1555,1364,1555,1555,1555,1555,1555,"{'SAA': 909, 'SBA': 286, 'AAA': 223, 'ABA': 38, 'ZAA': 31, 'SZZ': 22, 'AZZ': 21, 'SAB': 9, 'AAB': 7, 'ZAB': 4, 'ZBA': 4, 'SBB': 1}",,"国土交通省が整備した、東京都府中市の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/07d5f5e3-4ede-44e5-b4ee-4cf978f9bef4/resource/0909bab4-cacd-4735-9ef8-392e24acd926/download/link.geojson
+R2_JP20,歩行空間ネットワークデータ（東京都渋谷区・渋谷駅、千駄ヶ谷駅周辺／東京都新宿区・新宿駅周辺）,地面及复合片区,7921,7155,7921,7921,7921,7921,7921,"{'SAA': 4876, 'SBA': 1320, 'AAA': 655, 'AZZ': 312, 'ABA': 229, 'SZZ': 225, 'SAB': 108, 'ZAA': 92, 'SBB': 35, 'ZZZ': 19, 'XXX': 15, 'AAB': 14, 'ZBA': 7, 'ABB': 7, 'XAA': 7}",,"国土交通省が整備した、東京都渋谷区・渋谷駅、千駄ヶ谷駅周辺／東京都新宿区・新宿駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/eaf1695b-fc4c-41f0-8ff1-3279d0cfa839/resource/1d2d13e1-3202-4d0e-bb37-b91e80aab01e/download/link.geojson
+R2_JP21,歩行空間ネットワークデータ（東京都新宿区・新国立競技場周辺）,地面及复合片区,457,436,457,457,457,457,457,"{'SAA': 396, 'SBA': 45, 'AAA': 11, 'SAB': 3, 'SBB': 1, 'SZZ': 1}",,"国土交通省が整備した、東京都新宿区・新国立競技場周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/80f20531-e514-4d57-90f1-85be6dcc080e/resource/43f14c84-9e5e-43a2-adda-69e418b953aa/download/link.geojson
+R2_JP22,歩行空間ネットワークデータ（東京都江東区・新木場駅周辺）,地面及复合片区,562,516,562,562,562,562,562,"{'SAA': 315, 'SBA': 122, 'SZZ': 57, 'AZZ': 27, 'AAA': 24, 'ABA': 14, 'ZAA': 1, 'SAB': 1, 'ZZZ': 1}",,"国土交通省が整備した、東京都江東区・新木場駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/f458b93e-275f-4bee-bb95-840ba4210a09/resource/889c10a3-9548-4e57-bdb4-77e7021ebbce/download/link.geojson
+R2_JP23,歩行空間ネットワークデータ（東京都江東区・国際展示場周辺）,地面及复合片区,623,552,623,623,623,623,623,"{'SAA': 417, 'SBA': 57, 'SZZ': 55, 'AZZ': 45, 'ZAA': 21, 'AAA': 18, 'XXX': 3, 'XZZ': 2, 'ABA': 2, 'SBB': 1, 'AAB': 1, 'SAB': 1}",,"国土交通省が整備した、東京都江東区・国際展示場周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/a28dce83-394b-466a-bc00-968a7f51a421/resource/068ef281-5bfd-48f9-9554-a3f8562d559a/download/link.geojson
+R2_JP24,歩行空間ネットワークデータ（東京都江東区・有明テニスの森公園周辺）,地面及复合片区,802,731,802,802,802,802,802,"{'SAA': 525, 'SBA': 103, 'AZZ': 84, 'AAA': 32, 'SZZ': 19, 'ZAA': 18, 'SAB': 14, 'ABA': 6, 'XXX': 1}",,"国土交通省が整備した、東京都江東区・有明テニスの森公園周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/9d7337a4-50d0-4aa8-b221-cc260ad0bf36/resource/af52aad1-5e5d-4fcc-b57d-5bbd67df45f5/download/link.geojson
+R2_JP25,歩行空間ネットワークデータ（東京都江東区・東京テレポート駅周辺）,地面及复合片区,671,603,671,671,671,671,671,"{'SAA': 403, 'XXX': 67, 'SBA': 62, 'SZZ': 55, 'AZZ': 35, 'AAA': 20, 'ZAA': 17, 'ABA': 8, 'SAB': 3, 'AAB': 1}",,"国土交通省が整備した、東京都江東区・東京テレポート駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/74ae3322-7739-40ab-9e89-65cdf3d0658c/resource/dbdde090-9c17-4da0-9188-0fe35e4975b8/download/link.geojson
+R2_JP26,歩行空間ネットワークデータ（神奈川県川崎市溝口駅周辺地区）,地面及复合片区,675,611,675,675,675,675,675,"{'SAA': 501, 'AAA': 146, 'ZAA': 14, 'ZBA': 5, 'ABA': 4, 'SAB': 2, 'SBA': 2, 'ABB': 1}",,"国土交通省が整備した、神奈川県川崎市溝口駅周辺地区の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2022/05/10
+",https://ckan.hokonavi.go.jp/dataset/1578f0ac-fa88-4f51-8d31-367b2c1eea4d/resource/d9bbd1c4-ea96-4750-9841-19e87fdffe80/download/link.geojson
+R2_JP27,歩行空間ネットワークデータ（東京都港区・お台場海浜公園周辺）,地面及复合片区,1220,1090,1220,1220,1220,1220,1220,"{'SAA': 709, 'SZZ': 219, 'SBA': 87, 'AZZ': 72, 'XXX': 47, 'AAA': 44, 'ZAA': 26, 'ABA': 7, 'SAB': 5, 'AAB': 2, 'XZZ': 1, 'SBB': 1}",,"国土交通省が整備した、東京都港区・お台場海浜公園周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/e6eb2c0d-f1e7-4901-b154-c0a9c0f53c3d/resource/5b78e3f4-35e0-4ad8-a272-2b9e9d613b79/download/link.geojson
+R2_JP28,歩行空間ネットワークデータ（香川県高松市）,地面及复合片区,2720,2516,2720,2720,2720,2720,2720,"{'SAA': 1751, 'SBA': 613, 'AAA': 96, 'SZZ': 80, 'AZZ': 73, 'ZAA': 61, 'ABA': 26, 'XXX': 9, 'SAB': 6, 'ZZZ': 5}",,"国土交通省が整備した、香川県高松市の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/5698a32c-f045-4f96-8291-49ee22f1f96d/resource/aaae0cdb-1346-42dc-8cf6-959f9b67f039/download/link.geojson
+R2_JP29,歩行空間ネットワークデータ（福井県鯖江市）,地面及复合片区,2492,2353,2492,2492,2492,2492,2492,"{'SAA': 1209, 'AAA': 518, 'SBA': 513, 'ABA': 119, 'SAB': 26, 'AAB': 26, 'SBB': 19, 'SZZ': 17, 'XXX': 14, 'ZAA': 13, 'AZZ': 13, 'ABB': 4, 'ZBA': 1}",,"国土交通省が整備した、福井県鯖江市の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/05/26
+",https://ckan.hokonavi.go.jp/dataset/ec2ce99b-8b33-41ad-9892-a3834ed8ed4d/resource/46a92f0c-e52d-4116-baea-0f36e252d945/download/link.geojson
+R2_JP30,歩行空間ネットワークデータ（神奈川県川崎市新川崎・鹿島田駅周辺地区）,地面及复合片区,565,528,565,565,565,565,565,"{'SAA': 317, 'AAA': 108, 'SBA': 72, 'SZZ': 31, 'ZAA': 26, 'SAB': 6, 'ABA': 5}",,"国土交通省が整備した、神奈川県川崎市新川崎・鹿島田駅周辺地区の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2021/02/24
+",https://ckan.hokonavi.go.jp/dataset/47644c78-2384-4a10-9d5d-96cd9dda4283/resource/80401294-fbe4-49bb-9aa1-e2e66374cd2b/download/link.geojson
+R2_JP31,歩行空間ネットワークデータ（神奈川県川崎市新百合ヶ丘駅周辺地区）,地面及复合片区,566,501,566,566,566,566,566,"{'SAA': 304, 'SBA': 77, 'SZZ': 69, 'AAA': 56, 'ABA': 31, 'AZZ': 23, 'SAB': 3, 'AAB': 1, 'ZAB': 1, 'SBB': 1}",,"国土交通省が整備した、神奈川県川崎市新百合ヶ丘駅周辺地区の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2020/03/02
+",https://ckan.hokonavi.go.jp/dataset/f9b722c7-13d4-4e6d-833b-97a2d0efb676/resource/7e26160f-a26c-406e-934b-f16582e6a63e/download/link.geojson
+R2_JP32,歩行空間ネットワークデータ（神奈川県川崎市武蔵小杉駅周辺地区）,地面及复合片区,1241,1083,1241,1241,1241,1241,1241,"{'SAA': 671, 'AAA': 266, 'ABA': 156, 'SBA': 55, 'ZAA': 41, 'SZZ': 21, 'AZZ': 12, 'ZBA': 10, 'SAB': 7, 'ZZZ': 1, 'AAB': 1}",,"国土交通省が整備した、神奈川県川崎市武蔵小杉駅周辺地区の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2020/03/02
+",https://ckan.hokonavi.go.jp/dataset/f71d308b-0f2d-4ecc-937e-ab7b7e458a55/resource/ce8e98e4-7101-4411-889a-6e3045717bcb/download/link.geojson
+R2_JP33,歩行空間ネットワークデータ（渋谷区千駄ヶ谷駅周辺）,地面及复合片区,2180,2028,2180,2180,2180,2180,2180,"{'SAA': 1187, 'SBA': 460, 'AAA': 226, 'ABA': 117, 'AZZ': 86, 'SAB': 42, 'SZZ': 21, 'SBB': 18, 'XXX': 7, 'ZBA': 5, 'ABB': 5, 'ZAA': 4, 'AAB': 2}",,"国土交通省が整備した、渋谷区千駄ヶ谷駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2019/11/29
+",https://ckan.hokonavi.go.jp/dataset/a9c407c3-7823-4cee-9535-769b811289ae/resource/ec78b0ce-08ed-4c66-b495-9bb7251ef923/download/link.geojson
+R2_JP34,歩行空間ネットワークデータ（港区大門駅周辺）,地面及复合片区,1322,1197,1322,1322,1322,1322,1322,"{'SAA': 698, 'AAA': 256, 'SBA': 132, 'SAB': 63, 'AZZ': 57, 'ABA': 38, 'SBB': 30, 'ZAA': 13, 'SZZ': 12, 'AAB': 11, 'ZZZ': 6, 'ABB': 6}",,"国土交通省が整備した、港区大門駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2019/03/29
+",https://ckan.hokonavi.go.jp/dataset/203730b0-45de-4573-a353-a13d7270d076/resource/075cf314-5266-4a04-a74c-ba7f0636d73e/download/link.geojson
+R2_JP35,歩行空間ネットワークデータ（神奈川県川崎市川崎駅周辺地区）,地面及复合片区,2672,2288,2672,2672,2672,2672,2672,"{'SAA': 1547, 'AAA': 370, 'SZZ': 274, 'AZZ': 144, 'ZAA': 118, 'SBA': 84, 'SAB': 53, 'ABA': 43, 'ZBA': 13, 'AAB': 7, 'ZZZ': 6, 'SBB': 6, 'ABB': 5, 'ZAB': 2}",,"国土交通省が整備した、神奈川県川崎市川崎駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2019/03/07
+",https://ckan.hokonavi.go.jp/dataset/35f6ca90-ef8d-44c1-8749-1dd207a50bb8/resource/9a81d096-4323-44f3-9348-d9039de35122/download/link.geojson
+R2_JP36,歩行空間ネットワークデータ（池袋駅周辺）,地面及复合片区,2196,1887,2196,2196,2196,2196,2196,"{'SAA': 1570, 'SBA': 288, 'AAA': 189, 'SAB': 40, 'ZAA': 34, 'ABA': 28, 'AZZ': 13, 'SZZ': 11, 'SBB': 10, 'AAB': 6, 'ABB': 3, 'ZBA': 3, 'XXX': 1}",,"国土交通省が整備した、池袋駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2019/01/28
+",https://ckan.hokonavi.go.jp/dataset/324ba112-3bc0-4b9c-8a36-7d30edf4cf92/resource/3a384823-0c28-4621-915f-4550537404a6/download/link.geojson
+R2_JP37,歩行空間ネットワークデータ（東京駅周辺）,地面及复合片区,4947,4161,4947,4947,4947,4947,4947,"{'SAA': 3793, 'AAA': 469, 'SBA': 350, 'SAB': 58, 'SZZ': 55, 'ZAA': 49, 'ABA': 45, 'AAB': 40, 'XXX': 35, 'AZZ': 27, 'ZBA': 14, 'ZAB': 7, 'SBB': 3, 'ABB': 2}",,"国土交通省が整備した、東京駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2019/01/23
+",https://ckan.hokonavi.go.jp/dataset/8ef1f4a8-1848-4491-9a87-ac13b706307c/resource/00e59f21-4074-4d50-8616-93235fbb9464/download/link.geojson
+R2_JP38,歩行空間ネットワークデータ （新横浜地区）,地面及复合片区,1845,1604,1845,1845,1845,1845,1845,"{'SAA': 1236, 'SZZ': 170, 'AAA': 164, 'SBA': 143, 'ZAA': 56, 'XXX': 28, 'ABA': 20, 'ZBA': 13, 'SAB': 8, 'SBB': 3, 'AZZ': 2, 'ZAB': 2}",,"国土交通省が整備した、新横浜地区の歩行空間ネットワークデータです。
+データの仕様については、[歩行空間ネットワークデータ整備仕様（2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2018/10/29
+",https://ckan.hokonavi.go.jp/dataset/f704ee09-6f1e-4492-8dc3-8d98f5505998/resource/6c41ad49-6700-42c3-87b0-fa561f43a1ba/download/link.geojson
+R2_JP39,歩行空間ネットワークデータ（新宿駅周辺）,地面及复合片区,1866,1720,1866,1866,1866,1866,1866,"{'SAA': 1206, 'SBA': 202, 'AAA': 165, 'SZZ': 94, 'AZZ': 67, 'SAB': 46, 'ABA': 44, 'ZAA': 16, 'SBB': 12, 'XXX': 5, 'ZZZ': 4, 'AAB': 3, 'ABB': 2}",,"国土交通省が整備した、新宿駅周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2018/10/29
+",https://ckan.hokonavi.go.jp/dataset/18bc3f49-51b0-4d90-b0e2-afbdf142de29/resource/5abd6a98-2025-4323-b09d-ed4ea2ddf4aa/download/link.geojson
+R2_JP40,歩行空間ネットワークデータ（姫路市）,地面及复合片区,1494,1273,1494,1494,1494,1494,1494,"{'SAA': 1362, 'AAA': 62, 'ZAA': 31, 'SZZ': 27, 'AZZ': 7, 'SBA': 4, 'SAB': 1}",,"国土交通省が整備した、姫路市の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2018/06/20
+",https://ckan.hokonavi.go.jp/dataset/5edb1697-70cc-4b8f-a5e1-aa65631906cd/resource/5b06b13a-f0de-47c2-a828-982e02972e0d/download/link.geojson
+R2_JP41,歩行空間ネットワークデータ（会津若松市）,地面及复合片区,1418,1203,1418,1418,1418,1418,1418,"{'SAA': 1089, 'AAA': 227, 'ZAA': 80, 'SAB': 8, 'AZZ': 6, 'SBA': 5, 'ZBA': 2, 'AAB': 1}",,"国土交通省が整備した、会津若松市の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2018/06/20
+",https://ckan.hokonavi.go.jp/dataset/de0ad9e0-ac42-472f-91e7-7df21d1cfaaf/resource/13e90dd8-70db-4392-9a5f-9642e034575a/download/link.geojson
+R2_JP42,歩行空間ネットワークデータ（皇居外苑、日本武道館を含む千代田区、中央区周辺）,地面及复合片区,1548,1335,1548,1548,1548,1548,1548,"{'SAA': 1187, 'AAA': 138, 'SBA': 127, 'SZZ': 24, 'SAB': 19, 'ABA': 16, 'AZZ': 12, 'XXX': 12, 'ZAA': 4, 'ZAB': 3, 'AAB': 3, 'ABB': 2, 'SBB': 1}",,"国土交通省が整備した、皇居外苑、日本武道館を含む千代田区、中央区周辺の歩行空間ネットワークデータです。
+データの仕様については、[「歩行空間ネットワークデータ整備仕様（2024年7月）」](https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_tk_000056.html)を参照ください。
+
+最終更新日: 2018/06/20
+",https://ckan.hokonavi.go.jp/dataset/dee0869a-c58f-445e-9a8c-4d3fc31be344/resource/1ced54f1-ebba-4b91-a6cf-f80a965719ad/download/link.geojson

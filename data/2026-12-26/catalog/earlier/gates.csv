@@ -1,0 +1,17 @@
+﻿地点或对象,论文或项目,如何处理,具体限制,链接
+"全球 1,028 城市单元",Ma 等，Nature Communications 2026,100 米步行时间成本面，人口网格到公园，按面积、需求及时间衰减计机会。,未找到逐门路由证据。原文未指明每座公园采用哪些终点像元。,https://doi.org/10.1038/s41467-026-80207-2
+全球，公开回复第 19–20 页,Ma 等，R3.8,评审提及入口密度，作者用 NDVI 给供给质量加权，入口密度被列为可扩展方向。,这是品质指标的问答，不能单独证明路径算法如何选终点。,https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-80207-2/MediaObjects/41467_2026_80207_MOESM3_ESM.pdf
+全球，补充图 17，第 24 页,Ma 等，Supplementary Information,公园质心用于公园间连接图与聚类系数。,不能把公园之间的空间结构指标，当作居民出行路由的终点。,https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-80207-2/MediaObjects/41467_2026_80207_MOESM1_ESM.pdf
+北京中心六区,Accessibility and Social Equity of Urban Park Green Spaces in Megacities，Land 2026,"百度地图 API 获取入口 POI 种子，卫星影像核位置，街景排除后勤门和封闭边界，研究报告 1,726 个入口。",可复制工作流程，未确认坐标表单独公开。仍要核门槛、宽度和轮椅通行时间。,https://www.mdpi.com/2073-445X/15/3/484
+意大利 14 个大都市地区,Green Urban Public Spaces Accessibility，Land 2024，2.4.2 节,OSM 已有入口与道路交点结合，无前两类时沿边界每 100 米取点。Urban Atlas 方案对全部绿地用等距点。,可将几种终点拿来对照。边界等距点只作为假设情景。,https://www.mdpi.com/2073-445X/13/12/2174
+北京多模式比较,Spatial variations in urban park accessibility and equity under multimodal travel,路网与公园边界交点，缺交点时用路网与公园的最近接点替代。,论文方法片段。无障碍分析只能把交点列为待核候选。,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690711/
+中国城市入口识别,Zhang 等，Sustainable Cities and Society 2023，104824,识别入口后，用百度街景和实地调查验证。文中报告总体准确率 86.17%。,记录的是入口识别性能，不能借用作其他城市或无障碍分类精度。,https://doi.org/10.1016/j.scs.2023.104824
+长三角 27 座城市,Multiple dimension equity assessment of walking for visual and physical access，Scientific Reports,从百度地图获取 27 个选定中心公园的空间数据，包含出入口与边界。,一城一个选定公园不能代表全城。外部地图查询不等于研究数据可直接再发布。,https://www.nature.com/articles/s41598-026-47920-w
+深圳核心区,Static and dynamic assessments of park accessibility and equity，Environmental Research Communications,按 3 公顷分组，小公园用质心，大公园用入口。,两种口径混合，需测试额外偏差。卡在分界值的定义应核原式。,https://doi.org/10.1088/2515-7620/adb094
+可复算方法,Calculating access to parks and other polygonal resources，Spatial and Spatio-temporal Epidemiology,用 OpenRouteService 和 QGIS 构建服务区，进一步识别步道起点或停车接入。,停车接入和步行入口分开，核实接续路段。,https://www.sciencedirect.com/science/article/pii/S1877584523000436
+多种 GIS 方法比较,Access to urban parks: Comparing spatial accessibility measures using three GIS-based approaches,比较网络、入口及其他定义产生的可达性度量。,作为方法比较依据，未当作可直接下载的门点库。,https://www.sciencedirect.com/science/article/pii/S0198971521001204
+入口增设情景,Cui 等 2024，Journal of Cleaner Production，142951,全球论文参考文献 29，研究增加入口对公园服务的影响。,作为下一轮追溯线索，本次没有把其入口点当作已取得数据。,https://doi.org/10.1016/j.jclepro.2024.142951
+美国 ParkServe,Trust for Public Land，2025 技术文档,绝大多数由公园外 200 英尺缓冲区与街网相交得到。地方可提供自定义接入点替换自动点。,项目明确提示围障等限制，未维护可供下载的逐入口图层。,https://parkserve.tpl.org/downloads/ParkServe_Documentation_2025.pdf
+大不列颠,Ordnance Survey，OS Open Greenspace,AccessPoint 关联绿地，分人行、混合等类型。无明确边界的场地可能没有单列入口。,通过场地 ID 和类型复核，不能用无点推定不可达。,https://docs.os.uk/os-downloads/products/land-and-terrain-portfolio/os-open-greenspace/os-open-greenspace-overview/data-creation
+英格兰,Access to green and blue space 技术说明,按绿地类型使用既有入口和根据公共通行权等生成的候选接入点。,同为政府数据也要保留点的生成方式。,https://www.gov.uk/government/statistics/access-to-green-and-blue-space-in-england/technical-background-access-to-green-and-blue-space-in-england
+英格兰,Defra，Green Infrastructure Access Points,绿地与公共通行路权网络相交生成的接入点。,属派生数据，无法视作逐门实测。,https://environment.data.gov.uk/dataset/f0a31950-dede-4706-9a7f-1fb2bccca87f

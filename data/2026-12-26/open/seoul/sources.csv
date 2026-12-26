@@ -1,0 +1,6 @@
+﻿filename,bytes,sha256,source_md5,url
+ground_truth_protocol.zip,55710,8256bf1a843c6cbe330d91f5c3ecbf0985f2660bd2ebcedbbeda5b509943d572,328b07c6f3648c7865174e48cb57c43a,https://zenodo.org/api/records/22699523/files/ground_truth_protocol.zip/content
+imagery_1.zip,1505552206,ec0edd531fb9db28723916c900c5e63ecc7926ff83cbaf18adee0b367619ee2a,220880dafcbaceb4df1d27e12ada2687,https://zenodo.org/api/records/22699523/files/imagery_1.zip/content
+imagery_2.zip,1424472220,7d62b67230aca21d552d33e3ec361358335044d72a364434fe64d6d88f2e6598,850ad84eca1860cca862747f45bb8e0d,https://zenodo.org/api/records/22699523/files/imagery_2.zip/content
+imagery_3.zip,1719301697,5a7e91f9c0f895ad6695055d5b3daa314b6ca88569b1dda8f36d92569ab7ff6a,84fceef93e2980a60f1998786ccc51a5,https://zenodo.org/api/records/22699523/files/imagery_3.zip/content
+summary_attributes.csv,32368,c3296ec329474b7615091f553a3c3b1b398cf1245e009a4f3defb51b44dd83cd,4f1b49f9eedb15c8e4baea9535dab805,https://zenodo.org/api/records/22699523/files/summary_attributes.csv/content

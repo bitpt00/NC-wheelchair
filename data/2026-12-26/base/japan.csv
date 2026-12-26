@@ -1,0 +1,986 @@
+﻿id,名称,格式,内容,说明,url,许可
+R2_JP00_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）［CSV形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/b544bc33-b4bf-416c-949e-edc257989db0/resource/4613666d-734e-4a6e-b374-972713d7968c/download/nwd_oedo_akabanebashi_csv.zip,公共データ利用規約(第1.0版）
+R2_JP00_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）［GeoJSON形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/b544bc33-b4bf-416c-949e-edc257989db0/resource/a2d42479-5cbc-4c0b-8a67-b41b66570942/download/nwd_oedo_akabanebashi_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP00_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）［Shapefile形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/b544bc33-b4bf-416c-949e-edc257989db0/resource/38ebe4dc-eb78-40bb-a5ea-95edddaddfbf/download/nwd_oedo_akabanebashi_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP00_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）,ZIP,構内地図データ（都営地下鉄大江戸線 赤羽橋駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Shinjuku_NN_Floor.geojson: 階層
+* Shinjuku_NN_Space.geojson: 空間
+* Shinjuku_NN_Fixture.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/b544bc33-b4bf-416c-949e-edc257989db0/resource/3ffefd6c-2066-42d3-8bca-ec2bf39c1262/download/stationmap_oedo_akabanebashi_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP00_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）,ZIP,構内地図データ（都営地下鉄大江戸線 赤羽橋駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Shinjuku_NN_Floor.dbf, Shinjuku_NN_Floor.prj, Shinjuku_NN_Floor.shp, Shinjuku_NN_Floor.shx: 階層
+* Shinjuku_NN_Space.dbf, Shinjuku_NN_Space.prj, Shinjuku_NN_Space.shp, Shinjuku_NN_Space.shx: 空間
+* Shinjuku_NN_Facility.dbf, Shinjuku_NN_Facility.prj, Shinjuku_NN_Facility.shp, Shinjuku_NN_Facility.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/b544bc33-b4bf-416c-949e-edc257989db0/resource/2c102826-94ff-43b3-8cd7-8dd95c5a0e41/download/stationmap_oedo_akabanebashi_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP00_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 赤羽橋駅）,PDF,確認用データ（都営地下鉄大江戸線 新宿駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/b544bc33-b4bf-416c-949e-edc257989db0/resource/7b30e911-d7a4-4f58-a293-23f170d66e9d/download/station_oedo_akabanebashi.pdf,公共データ利用規約(第1.0版）
+R2_JP01_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）［CSV形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/0497448d-15ca-44be-b27b-89d99f83c85d/resource/68d7f1f9-b6f5-4355-ac53-395d7591137d/download/nwd_oedo_tochomae_csv.zip,公共データ利用規約(第1.0版）
+R2_JP01_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）［GeoJSON形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/0497448d-15ca-44be-b27b-89d99f83c85d/resource/34a413dc-2859-4cb8-b460-b0216d646c5d/download/nwd_oedo_tochomae_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP01_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）［Shapefile形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/0497448d-15ca-44be-b27b-89d99f83c85d/resource/93961538-7dd1-48aa-91e9-bb2c422f5e24/download/nwd_oedo_tochomae_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP01_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）,ZIP,構内地図データ（都営地下鉄大江戸線 都庁前駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Tochomae_NN_Floor.geojson: 階層
+* Tochomae_NN_Space.geojson: 空間
+* Tochomae_NN_Fixture.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/0497448d-15ca-44be-b27b-89d99f83c85d/resource/30a2e7a1-bfdc-45a5-b502-dac80950f936/download/stationmap_oedo_tochomae_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP01_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）,ZIP,構内地図データ（都営地下鉄大江戸線 都庁前駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Tochomae_Floor_NN.dbf, Tochomae_Floor_NN.prj, Tochomae_Floor_NN.shp, Tochomae_Floor_NN.shx: 階層
+* Tochomae_Space_NN.dbf, Tochomae_Space_NN.prj, Tochomae_Space_NN.shp, Tochomae_Space_NN.shx: 空間
+* Tochomae_Facility_NN.dbf, Tochomae_Facility_NN.prj, Tochomae_Facility_NN.shp, Tochomae_Facility_NN.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/0497448d-15ca-44be-b27b-89d99f83c85d/resource/3bdc07af-a9da-433c-94e5-f3ef7c7acea2/download/stationmap_oedo_tochomae_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP01_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 都庁前駅）,PDF,確認用データ（都営地下鉄大江戸線 都庁前駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/0497448d-15ca-44be-b27b-89d99f83c85d/resource/2213a4d5-bce2-454b-b265-38d357734352/download/station_oedo_tochomae.pdf,公共データ利用規約(第1.0版）
+R2_JP02_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）［CSV形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/c12b859f-d53a-440c-99f7-7309ff851a8d/resource/a70353f9-ff89-490b-a16b-1596ed9de28f/download/nwd_oedo_azabu-juban_csv.zip,公共データ利用規約(第1.0版）
+R2_JP02_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）［GeoJSON形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/c12b859f-d53a-440c-99f7-7309ff851a8d/resource/a9d65944-4c99-4e2b-9984-fa82b528abc9/download/nwd_oedo_azabu-juban_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP02_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）［Shapefile形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/c12b859f-d53a-440c-99f7-7309ff851a8d/resource/364fcaa3-ebfa-481e-b0c1-adb68d91b47e/download/nwd_oedo_azabu-juban_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP02_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）,ZIP,構内地図データ（都営地下鉄大江戸線 麻布十番駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Azabu-juban_Floor_NN.geojson: 階層
+* Azabu-juban_Space_NN.geojson: 空間
+* Azabu-juban_Fixture_NN.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/c12b859f-d53a-440c-99f7-7309ff851a8d/resource/5ce2b482-a02b-498f-9ccf-b4f48f0ac363/download/stationmap_oedo_azabu-juban_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP02_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）,ZIP,構内地図データ（都営地下鉄大江戸線 麻布十番駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Azabu-juban_NN_Floor.dbf, Azabu-juban_NN_Floor.prj, Azabu-juban_NN_Floor.shp, Azabu-juban_NN_Floor.shx: 階層
+* Azabu-juban_NN_Space.dbf, Azabu-juban_NN_Space.prj, Azabu-juban_NN_Space.shp, Azabu-juban_NN_Space.shx: 空間
+* Azabu-juban_NN_Facility.dbf, Azabu-juban_NN_Facility.prj, Azabu-juban_NN_Facility.shp, Azabu-juban_NN_Facility.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/c12b859f-d53a-440c-99f7-7309ff851a8d/resource/668785f8-c8ca-42c7-a02c-2aae98f82911/download/stationmap_oedo_azabu-juban_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP02_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 麻布十番駅）,PDF,確認用データ（都営地下鉄大江戸線 麻布十番駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/c12b859f-d53a-440c-99f7-7309ff851a8d/resource/95b6b60b-fc3b-41e2-b0ad-f64287940010/download/station_oedo_azabu-juban.pdf,公共データ利用規約(第1.0版）
+R2_JP03_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）［CSV形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/573faa86-9665-43e9-8435-4940f1749cd5/resource/e8b59f97-67ef-44ad-8a44-bbe9e2d010ec/download/nwd_oedo_yoyogi_csv.zip,
+R2_JP03_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）［GeoJSON形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/573faa86-9665-43e9-8435-4940f1749cd5/resource/0f8640e1-8d05-40e4-8be5-8302e8bc03aa/download/nwd_oedo_yoyogi_geojson.zip,
+R2_JP03_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）［Shapefile形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/573faa86-9665-43e9-8435-4940f1749cd5/resource/da3ef7db-9771-4961-ad88-0751411fbd06/download/nwd_oedo_yoyogi_shapefile.zip,
+R2_JP03_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）,ZIP,構内地図データ（都営地下鉄大江戸線 代々木駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Yoyogi_Floor_NN.geojson: 階層
+* Yoyogi_Space_NN.geojson: 空間
+* Yoyogi_Fixture_NN.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/573faa86-9665-43e9-8435-4940f1749cd5/resource/83b704c0-f009-4034-b1ac-854be697e509/download/stationmap_oedo_yoyogi_geojson.zip,
+R2_JP03_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）,ZIP,構内地図データ（都営地下鉄大江戸線 代々木駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Yoyogi_Floor_NN.dbf, Yoyogi_Floor_NN.prj, Yoyogi_Floor_NN.shp, Yoyogi_Floor_NN.shx: 階層
+* Yoyogi_Space_NN.dbf, Yoyogi_Space_NN.prj, Yoyogi_Space_NN.shp, Yoyogi_Space_NN.shx: 空間
+* Yoyogi_Facility_NN.dbf, Yoyogi_Facility_NN.prj, Yoyogi_Facility_NN.shp, Yoyogi_Facility_NN.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/573faa86-9665-43e9-8435-4940f1749cd5/resource/48ca32aa-060b-40b3-8238-ac98e795653d/download/stationmap_oedo_yoyogi_shapefile.zip,
+R2_JP03_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 代々木駅）,PDF,確認用データ（都営地下鉄大江戸線 代々木駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/573faa86-9665-43e9-8435-4940f1749cd5/resource/8dc62679-3212-4ae3-8bf1-dcdb6c2d5366/download/station_oedo_yoyogi.pdf,
+R2_JP04_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）［CSV形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/2e382ada-db20-4aa8-a48c-3cb8673c7db2/resource/41698e4e-e198-44e7-8d26-acb3a62da18b/download/nwd_oedo_ueno-okachimachi_csv.zip,
+R2_JP04_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）［GeoJSON形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/2e382ada-db20-4aa8-a48c-3cb8673c7db2/resource/6a7fe02a-fec1-459e-9e44-846992ba6692/download/nwd_oedo_ueno-okachimachi_geojson.zip,
+R2_JP04_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）［Shapefile形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/2e382ada-db20-4aa8-a48c-3cb8673c7db2/resource/fbdb4962-a6f7-438c-8ae8-6a100ec04f59/download/nwd_oedo_ueno-okachimachi_shapefile.zip,
+R2_JP04_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）,ZIP,構内地図データ（都営地下鉄大江戸線 上野御徒町駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Ueno-okachimachi_Floor_NN.geojson: 階層
+* Ueno-okachimachi_Space_NN.geojson: 空間
+* Ueno-okachimachi_Fixture_NN.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/2e382ada-db20-4aa8-a48c-3cb8673c7db2/resource/eadff356-e66c-49ed-b467-a450c6453a12/download/stationmap_oedo_ueno-okachimachi_geojson.zip,
+R2_JP04_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）,ZIP,構内地図データ（都営地下鉄大江戸線 上野御徒町駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Ueno-okachimachi_Floor_NN.dbf, Ueno-okachimachi_Floor_NN.prj, Ueno-okachimachi_Floor_NN.shp, Ueno-okachimachi_Floor_NN.shx: 階層
+* Ueno-okachimachi_Space_NN.dbf, Ueno-okachimachi_Space_NN.prj, Ueno-okachimachi_Space_NN.shp, Ueno-okachimachi_Space_NN.shx: 空間
+* Ueno-okachimachi_Facility_NN.dbf, Ueno-okachimachi_Facility_NN.prj, Ueno-okachimachi_Facility_NN.shp, Ueno-okachimachi_Facility_NN.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/2e382ada-db20-4aa8-a48c-3cb8673c7db2/resource/3435ac55-137c-4e26-a7cb-50872e282155/download/stationmap_oedo_ueno-okachimachi_shapefile.zip,
+R2_JP04_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 上野御徒町駅）,PDF,確認用データ（都営地下鉄大江戸線 上野御徒町駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/2e382ada-db20-4aa8-a48c-3cb8673c7db2/resource/d3805541-4cb2-4715-a94f-d14386a24a53/download/station_oedo_ueno-okachimachi.pdf,
+R2_JP05_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）［CSV形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/dab17927-f6d9-4410-aaec-c5918860324c/resource/e72bae3a-1af4-4924-b898-778063781ee8/download/nwd_oedo_roppongi_csv.zip,
+R2_JP05_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）［GeoJSON形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/dab17927-f6d9-4410-aaec-c5918860324c/resource/0f32c968-826f-49cb-8ec6-f4b135021353/download/nwd_oedo_roppongi_geojson.zip,
+R2_JP05_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）［Shapefile形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/dab17927-f6d9-4410-aaec-c5918860324c/resource/e4eb76fa-ff04-4d63-bede-54bb68b13a90/download/nwd_oedo_roppongi_shapefile.zip,
+R2_JP05_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）,ZIP,構内地図データ（都営地下鉄大江戸線 六本木駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Roppongi_Floor_NN.geojson: 階層
+* Roppongi_Space_NN.geojson: 空間
+* Roppongi_Fixture_NN.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/dab17927-f6d9-4410-aaec-c5918860324c/resource/e16cd615-a618-4ca6-90d8-18a2d6b9ed8b/download/stationmap_oedo_roppongi_geojson.zip,
+R2_JP05_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）,ZIP,構内地図データ（都営地下鉄大江戸線 六本木駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Roppongi_Floor_NN.dbf, Roppongi_Floor_NN.prj, Roppongi_Floor_NN.shp, Roppongi_Floor_NN.shx: 階層
+* Roppongi_Space_NN.dbf, Roppongi_Space_NN.prj, Roppongi_Space_NN.shp, Roppongi_Space_NN.shx: 空間
+* Roppongi_Facility_NN.dbf, Roppongi_Facility_NN.prj, Roppongi_Facility_NN.shp, Roppongi_Facility_NN.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/dab17927-f6d9-4410-aaec-c5918860324c/resource/86be9db5-246a-4f19-aa6e-feb199af4c14/download/stationmap_oedo_roppongi_shapefile.zip,
+R2_JP05_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 六本木駅）,PDF,確認用データ（都営地下鉄大江戸線 六本木駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/dab17927-f6d9-4410-aaec-c5918860324c/resource/ecbfe8de-5df8-410e-a9a0-c0622a815f0b/download/station_oedo_roppongi.pdf,
+R2_JP06_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）［CSV形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/e45cf561-c947-4d0c-95b5-b4c31207dc08/resource/fb140e24-0471-4b65-b314-36102243af1c/download/nwd_oedo_higashi-shinjuku_csv.zip,公共データ利用規約(第1.0版）
+R2_JP06_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）［GeoJSON形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/e45cf561-c947-4d0c-95b5-b4c31207dc08/resource/84a2a4e6-22d8-4fba-b84c-8be8c44fb09b/download/nwd_oedo_higashi-shinjuku_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP06_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）［Shapefile形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/e45cf561-c947-4d0c-95b5-b4c31207dc08/resource/e45123d1-8919-4ffd-beed-ba10b67b2e36/download/nwd_oedo_higashi-shinjuku_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP06_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）,ZIP,構内地図データ（都営地下鉄大江戸線 東新宿駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Higashi-shinjuku_Floor_NN.geojson: 階層
+* Higashi-shinjuku_Space_NN.geojson: 空間
+* Higashi-shinjuku_Fixture_NN.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/e45cf561-c947-4d0c-95b5-b4c31207dc08/resource/972012d7-2b6d-4fe4-8f7b-3304f2434c7e/download/stationmap_oedo_higashi-shinjuku_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP06_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）,ZIP,構内地図データ（都営地下鉄大江戸線 東新宿駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Higashi-shinjuku_NN_Floor.dbf, Higashi-shinjuku_NN_Floor.prj, Higashi-shinjuku_NN_Floor.shp, Higashi-shinjuku_NN_Floor.shx: 階層
+* Higashi-shinjuku_NN_Space.dbf, Higashi-shinjuku_NN_Space.prj, Higashi-shinjuku_NN_Space.shp, Higashi-shinjuku_NN_Space.shx: 空間
+* Higashi-shinjuku_NN_Facility.dbf, Higashi-shinjuku_NN_Facility.prj, Higashi-shinjuku_NN_Facility.shp, Higashi-shinjuku_NN_Facility.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/e45cf561-c947-4d0c-95b5-b4c31207dc08/resource/8f2ee693-8354-4192-a164-53d4a5664063/download/stationmap_oedo_higashi-shinjuku_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP06_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 東新宿駅）,PDF,確認用データ（都営地下鉄大江戸線 東新宿駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/e45cf561-c947-4d0c-95b5-b4c31207dc08/resource/992f7905-87fc-4e16-b30e-8aca62a224ec/download/station_oedo_higashi-shinjuku.pdf,公共データ利用規約(第1.0版）
+R2_JP07_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）［CSV形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/1108976a-8642-452e-8d2e-ed2ca6a71f71/resource/17618ce8-503e-4df2-840a-9bc2a0f0a08c/download/nwd_oedo_kokuritsu-kyogijo_csv.zip,公共データ利用規約(第1.0版）
+R2_JP07_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）［GeoJSON形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/1108976a-8642-452e-8d2e-ed2ca6a71f71/resource/3e8e93e6-9782-47fb-99e3-e625826019a4/download/nwd_oedo_kokuritsu-kyogijo_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP07_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）［Shapefile形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/1108976a-8642-452e-8d2e-ed2ca6a71f71/resource/b85d9d4a-70aa-46f8-9ead-4ece07d4577b/download/nwd_oedo_kokuritsu-kyogijo_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP07_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）,ZIP,構内地図データ（都営地下鉄大江戸線 国立競技場駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Kokuritsu-kyogijo_NN_Floor.geojson: 階層
+* Kokuritsu-kyogijo_NN_Space.geojson: 空間
+* Kokuritsu-kyogijo_NN_Fixture.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/1108976a-8642-452e-8d2e-ed2ca6a71f71/resource/c103d9fe-cd30-4e59-bdaf-d54c7e9ede76/download/stationmap_oedo_kokuritsu-kyogijo_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP07_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）,ZIP,構内地図データ（都営地下鉄大江戸線 国立競技場駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Kokuritsu-kyogijo_NN_Floor.dbf, Kokuritsu-kyogijo_NN_Floor.prj, Kokuritsu-kyogijo_NN_Floor.shp, Kokuritsu-kyogijo_NN_Floor.shx: 階層
+* Kokuritsu-kyogijo_NN_Space.dbf, Kokuritsu-kyogijo_NN_Space.prj, Kokuritsu-kyogijo_NN_Space.shp, Kokuritsu-kyogijo_NN_Space.shx: 空間
+* Kokuritsu-kyogijo_NN_Facility.dbf, Kokuritsu-kyogijo_NN_Facility.prj, Kokuritsu-kyogijo_NN_Facility.shp, Kokuritsu-kyogijo_NN_Facility.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/1108976a-8642-452e-8d2e-ed2ca6a71f71/resource/445451e1-b4ac-4ce4-8d74-2ef5563ae94a/download/stationmap_oedo_kokuritsu-kyogijo_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP07_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 国立競技場駅）,PDF,確認用データ（都営地下鉄大江戸線 国立競技場駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/1108976a-8642-452e-8d2e-ed2ca6a71f71/resource/2a7f2038-e809-46bd-b94c-df008712d731/download/station_oedo_kokuritsu-kyogijo.pdf,公共データ利用規約(第1.0版）
+R2_JP08_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）［CSV形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/ea3daead-46e4-41f8-a18e-e1f65f8835a6/resource/bb5bc1b4-38fb-4c01-987b-1af466a618d8/download/nwd_oedo_aoyama-itchome_csv.zip,公共データ利用規約(第1.0版）
+R2_JP08_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）［GeoJSON形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/ea3daead-46e4-41f8-a18e-e1f65f8835a6/resource/5b825bb9-886a-4f38-a1a9-1595497660b6/download/nwd_oedo_aoyama-itchome_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP08_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）［Shapefile形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/ea3daead-46e4-41f8-a18e-e1f65f8835a6/resource/15ff97ce-9fc4-4414-b451-0da8b4b18bc1/download/nwd_oedo_aoyama-itchome_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP08_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）,ZIP,構内地図データ（都営地下鉄大江戸線 青山一丁目駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Aoyama-itchome_Floor_NN.geojson: 階層
+* Aoyama-itchome_Space_NN.geojson: 空間
+* Aoyama-itchome_Fixture_NN.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/ea3daead-46e4-41f8-a18e-e1f65f8835a6/resource/302b2dda-3835-4737-9b93-86d1b3ac4af3/download/stationmap_oedo_aoyama-itchome_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP08_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）,ZIP,構内地図データ（都営地下鉄大江戸線 青山一丁目駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Aoyama-itchome_Floor_NN.dbf, Aoyama-itchome_Floor_NN.prj, Aoyama-itchome_Floor_NN.shp, Aoyama-itchome_Floor_NN.shx: 階層
+* Aoyama-itchome_Space_NN.dbf, Aoyama-itchome_Space_NN.prj, Aoyama-itchome_Space_NN.shp, Aoyama-itchome_Space_NN.shx: 空間
+* Aoyama-itchome_Facility_NN.dbf, Aoyama-itchome_Facility_NN.prj, Aoyama-itchome_Facility_NN.shp, Aoyama-itchome_Facility_NN.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/ea3daead-46e4-41f8-a18e-e1f65f8835a6/resource/3beef13b-da0b-419c-8a88-90b6631646b5/download/stationmap_oedo_aoyama-itchome_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP08_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 青山一丁目駅）,PDF,確認用データ（都営地下鉄大江戸線 青山一丁目駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/ea3daead-46e4-41f8-a18e-e1f65f8835a6/resource/fc0cd536-79b3-45d0-9d73-8fb4bd3f2ab3/download/station_oedo_aoyama-itchome.pdf,公共データ利用規約(第1.0版）
+R2_JP09_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）［CSV形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/a00afe74-d687-42d0-9ca3-65b111249063/resource/6c9348a6-46ad-4590-a1f7-3ffd4411de7e/download/nwd_oedo_daimon_csv.zip,公共データ利用規約(第1.0版）
+R2_JP09_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）［GeoJSON形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/a00afe74-d687-42d0-9ca3-65b111249063/resource/f4af3c4d-7a15-4036-ae36-3133c1206d81/download/nwd_oedo_daimon_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP09_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）［Shapefile形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/a00afe74-d687-42d0-9ca3-65b111249063/resource/470e7eb6-f60e-4551-89bd-68e627d94825/download/nwd_oedo_daimon_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP09_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）,ZIP,構内地図データ（都営地下鉄大江戸線 大門駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Daimon_Floor_NN.geojson: 階層
+* Daimon_Space_NN.geojson: 空間
+* Daimon_Fixture_NN.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/a00afe74-d687-42d0-9ca3-65b111249063/resource/c8f3b4b6-0186-4986-acf8-e454c821e0cb/download/stationmap_oedo_daimon_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP09_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）,ZIP,構内地図データ（都営地下鉄大江戸線 大門駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Daimon_Floor_NN.dbf, Daimon_Floor_NN.prj, Daimon_Floor_NN.shp, Daimon_Floor_NN.shx: 階層
+* Daimon_Space_NN.dbf, Daimon_Space_NN.prj, Daimon_Space_NN.shp, Daimon_Space_NN.shx: 空間
+* Daimon_Facility_NN.dbf, Daimon_Facility_NN.prj, Daimon_Facility_NN.shp, Daimon_Facility_NN.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/a00afe74-d687-42d0-9ca3-65b111249063/resource/99b3f1f1-1616-4e8f-9b04-4d5f49f49f99/download/stationmap_oedo_daimon_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP09_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 大門駅）,PDF,確認用データ（都営地下鉄大江戸線 大門駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/a00afe74-d687-42d0-9ca3-65b111249063/resource/471a02ca-4938-4dd1-93b3-ed860b718457/download/station_oedo_daimon.pdf,公共データ利用規約(第1.0版）
+R2_JP10_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）［CSV形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/4200135e-9754-4974-a371-bd47bdb6a530/resource/882c8e7d-728e-4e37-a55a-c20c18ce569f/download/nwd_oedo_shinjuku-nishiguchi_csv.zip,公共データ利用規約(第1.0版）
+R2_JP10_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）［GeoJSON形式］,"# ■ 概要
+「[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/4200135e-9754-4974-a371-bd47bdb6a530/resource/1ad0189f-f289-4ba0-8bf4-b7a76420a845/download/nwd_oedo_shinjuku-nishiguchi_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP10_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）［Shapefile形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/4200135e-9754-4974-a371-bd47bdb6a530/resource/bbb1ec08-1e6a-4abf-8bca-6d41e833e6d9/download/nwd_oedo_shinjuku-nishiguchi_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP10_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）,ZIP,構内地図データ（都営地下鉄大江戸線 新宿西口駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Shinjuku-nishiguchi_NN_Floor.geojson: 階層
+* Shinjuku-nishiguchi_NN_Space.geojson: 空間
+* Shinjuku-nishiguchi_NN_Fixture.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/4200135e-9754-4974-a371-bd47bdb6a530/resource/b0251aca-5a90-469f-9cc0-4c981c1d2e8f/download/stationmap_oedo_shinjuku-nishiguchi_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP10_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）,ZIP,構内地図データ（都営地下鉄大江戸線 新宿西口駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Shinjuku-nishiguchi_NN_Floor.dbf, Shinjuku-nishiguchi_NN_Floor.prj, Shinjuku-nishiguchi_NN_Floor.shp, Shinjuku-nishiguchi_NN_Floor.shx: 階層
+* Shinjuku-nishiguchi_NN_Space.dbf, Shinjuku-nishiguchi_NN_Space.prj, Shinjuku-nishiguchi_NN_Space.shp, Shinjuku-nishiguchi_NN_Space.shx: 空間
+* Shinjuku-nishiguchi_NN_Facility.dbf, Shinjuku-nishiguchi_NN_Facility.prj, Shinjuku-nishiguchi_NN_Facility.shp, Shinjuku-nishiguchi_NN_Facility.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/4200135e-9754-4974-a371-bd47bdb6a530/resource/0a363306-c147-4108-9b18-8b699e750302/download/stationmap_oedo_shinjuku-nishiguchi_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP10_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿西口駅）,PDF,確認用データ（都営地下鉄大江戸線 新宿西口駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/4200135e-9754-4974-a371-bd47bdb6a530/resource/26c0b38d-a6ce-432d-b2a0-ef222ab0f117/download/station_oedo_shinjuku-nishiguchi.pdf,公共データ利用規約(第1.0版）
+R2_JP11_0,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）［CSV形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したCSV形式のデータです。
+
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.csv：ノード情報（ID、緯度、経度、階層、種別など）
+* link.csv：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/2d8ff84b-f110-41ad-b5e5-7b8ec9c6cb45/resource/2879b623-ecb0-46a3-8d67-351f8a7f7353/download/nwd_oedo_shinjuku_csv.zip,公共データ利用規約(第1.0版）
+R2_JP11_1,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）［GeoJSON形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したGeoJSON形式のデータです。
+ 
+駅構内の通路・階段・出入口などを、ノード（点）とリンク（線）の接続関係として表現しています。
+
+Web利用に適した軽量形式です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.geojson：ノード情報（ID、緯度、経度、階層、種別など）
+* link.geojson：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+",https://ckan.hokonavi.go.jp/dataset/2d8ff84b-f110-41ad-b5e5-7b8ec9c6cb45/resource/d4519a9a-917a-4de8-9104-83e21246c04c/download/nwd_oedo_shinjuku_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP11_2,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）,ZIP,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）［Shapefile形式］,"# ■ 概要
+「[[歩行空間ネットワークデータ整備仕様（国土交通省: 2024年7月）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001757259.pdf)」に準拠したShapefile形式のデータです。
+ 
+駅構内の歩行経路を地理空間情報として記述しており、Web地図やGISソフトで表示・解析が可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+* node.dbf, node.prj, node.shp, node.shx：ノード情報（ID、緯度、経度、階層、種別など）
+* link.dbf, link.prj, link.shp, link.shx：リンク情報（ID、接続ノード、距離、勾配、段差、方向など）
+ています。",https://ckan.hokonavi.go.jp/dataset/2d8ff84b-f110-41ad-b5e5-7b8ec9c6cb45/resource/956eca2b-f9fb-48b0-919b-ed039fb51c3f/download/nwd_oedo_shinjuku_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP11_3,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）,ZIP,構内地図データ（都営地下鉄大江戸線 新宿駅）［GeoJSON形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したGeoJSON形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に表現しており、Webでの可視化に適しています。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（B1, B2, ...）を示します。
+
+* Shinjuku_NN_Floor.geojson: 階層
+* Shinjuku_NN_Space.geojson: 空間
+* Shinjuku_NN_Fixture.geojson: 設備",https://ckan.hokonavi.go.jp/dataset/2d8ff84b-f110-41ad-b5e5-7b8ec9c6cb45/resource/9c5ecc7b-a6e4-4d92-978c-9b66ca642172/download/stationmap_oedo_shinjuku_geojson.zip,公共データ利用規約(第1.0版）
+R2_JP11_4,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）,ZIP,構内地図データ（都営地下鉄大江戸線 新宿駅）［Shapefile形式］,"# ■ 説明
+ 「[階層別屋内地理空間情報データ仕様書（国土地理院: 2019年3月）](https://www.gsi.go.jp/common/000212574.pdf)」に準拠したShapefile形式の構内地図データです。
+
+駅構内の建物・空間・設備を階層別に整理しており、GISソフトウェアで利用可能です。
+
+座標系：JGD2011
+
+# ■ ZIP内構成
+NNは階層（1, B1, B2, ...）を示します。
+
+* Shinjuku_NN_Floor.dbf, Shinjuku_NN_Floor.prj, Shinjuku_NN_Floor.shp, Shinjuku_NN_Floor.shx: 階層
+* Shinjuku_NN_Space.dbf, Shinjuku_NN_Space.prj, Shinjuku_NN_Space.shp, Shinjuku_NN_Space.shx: 空間
+* Shinjuku_NN_Facility.dbf, Shinjuku_NN_Facility.prj, Shinjuku_NN_Facility.shp, Shinjuku_NN_Facility.shx: 設備
+",https://ckan.hokonavi.go.jp/dataset/2d8ff84b-f110-41ad-b5e5-7b8ec9c6cb45/resource/f8c5475c-bb5e-48ef-b987-cb3db08212bd/download/stationmap_oedo_shinjuku_shapefile.zip,公共データ利用規約(第1.0版）
+R2_JP11_5,歩行空間ネットワークデータ（都営地下鉄大江戸線 新宿駅）,PDF,確認用データ（都営地下鉄大江戸線 新宿駅）［PDF形式］,"歩行空間ネットワークデータ、構内地図データを重ね合わせて表現したPDF資料です。
+
+構内全体の見取り図、凡例、データ構成、階層構造の関係などを掲載しています。
+
+データの内容を理解するための参考資料としてご利用ください。",https://ckan.hokonavi.go.jp/dataset/2d8ff84b-f110-41ad-b5e5-7b8ec9c6cb45/resource/3b1dede4-10db-4e5f-862a-95983f16cc40/download/station_oedo_shinjuku.pdf,公共データ利用規約(第1.0版）
+R2_JP12_0,歩行空間ネットワークデータ（赤羽駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/2a0005b1-cdf2-43b7-81f8-2ce05a987da2/resource/289ccf7e-6e78-418f-8f1d-b19624a2cd9e/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP12_1,歩行空間ネットワークデータ（赤羽駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/2a0005b1-cdf2-43b7-81f8-2ce05a987da2/resource/55b154d0-ced2-494e-94cb-ff02c623ee79/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP12_2,歩行空間ネットワークデータ（赤羽駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/2a0005b1-cdf2-43b7-81f8-2ce05a987da2/resource/b79a62f1-601b-45a6-a93c-7e89107978a0/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP12_3,歩行空間ネットワークデータ（赤羽駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/2a0005b1-cdf2-43b7-81f8-2ce05a987da2/resource/042e7998-34cc-48ed-b23d-b5953898bed2/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP13_0,バリアフリー施設等データ（大阪府池田市）,ZIP,バリアフリー施設データ（CSV形式）,"# ■概要
+[バリアフリー施設等データ整備仕様（案）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001984682.pdf) に基づいた、CSV形式のデータです。
+
+バリアフリー施設と個々の設備、およびそれらの設備の写真をまとめています。
+
+# ■ZIP内構成
+* facility.csv: 施設情報（施設名称・住所・緯度・経度など）
+* facility_ext.csv: 施設属性情報（施設が有するバリアフリー設備の概要）
+* bf_toilet.csv: バリアフリートイレ情報（設備名称、視覚障害者誘導用ブロックの有無、音声案内の有無、戸の形式、出入口の幅員オストメイト用設備の有無など）
+* bf_elevator.csv: バリアフリー対応エレベータ情報（設備名称、出入口の幅、籠の幅、出入口扉のガラス窓の有無、籠内の車椅子使用者対応の操作盤の有無などなど）
+* bf_parking.csv: 車椅子使用者用駐車施設等データ（設備名称、側部乗降用スペースの有無、側部乗降用スペースの幅、後部乗降用スペースの有無、後部乗降用スペースの幅など）
+* entrance.csv: 出入口情報（設備名称、視覚障害者誘導用ブロックの有無、戸の形式など）
+* nursing_room.csv: 乳幼児用移設（設備名称、おむつ交換台の有無、湯沸かし器の有無、シンクの有無、おむつ用ごみ箱の有無など）
+* photo.csv: バリアフリー設備の写真
+",https://ckan.hokonavi.go.jp/dataset/78602a98-7335-47a3-8ada-4f6dcaa81915/resource/7863a741-9f39-4cbe-a8b0-e9fa544b08f3/download/facility_ikeda_core.zip,公共データ利用規約(第1.0版）
+R2_JP13_1,バリアフリー施設等データ（大阪府池田市）,ZIP,バリアフリー施設データ（画像1）,"# ■概要
+[バリアフリー施設等データ整備仕様（案）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001984682.pdf) に基づいた、バリアフリー施設の写真をまとめています。
+
+# ■ZIP内構成
+* バリアフリー施設データ（CSV形式）の photo.csv が定める、バリアフリー施設データの写真が格納されています。
+* 写真データは3つに分かれており、その1つめです。
+* サイズ: 508MB",https://ckan-resource.hokonavi.go.jp/facility_ikeda_image1.zip,公共データ利用規約(第1.0版）
+R2_JP13_2,バリアフリー施設等データ（大阪府池田市）,ZIP,バリアフリー施設データ（画像2）,"# ■概要
+[バリアフリー施設等データ整備仕様（案）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001984682.pdf) に基づいた、バリアフリー施設の写真をまとめています。
+
+# ■ZIP内構成
+* バリアフリー施設データ（CSV形式）の photo.csv が定める、バリアフリー施設データの写真が格納されています。
+* 写真データは3つに分かれており、その2つめです。
+* サイズ: 578MB",https://ckan-resource.hokonavi.go.jp/facility_ikeda_image2.zip,公共データ利用規約(第1.0版）
+R2_JP13_3,バリアフリー施設等データ（大阪府池田市）,ZIP,バリアフリー施設データ（画像3）,"# ■概要
+[バリアフリー施設等データ整備仕様（案）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001984682.pdf) に基づいた、バリアフリー施設の写真をまとめています。
+
+# ■ZIP内構成
+* バリアフリー施設データ（CSV形式）の photo.csv が定める、バリアフリー施設データの写真が格納されています。
+* 写真データは3つに分かれており、その3つめです。
+* サイズ: 498MB",https://ckan-resource.hokonavi.go.jp/facility_ikeda_image3.zip,公共データ利用規約(第1.0版）
+R2_JP14_0,バリアフリー施設等データ（大阪府豊中市）,ZIP,バリアフリー施設データ（CSV形式）,"# ■概要
+[バリアフリー施設等データ整備仕様（案）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001984682.pdf) に基づいた、CSV形式のデータです。
+
+バリアフリー施設と個々の設備、およびそれらの設備の写真をまとめています。
+
+# ■ZIP内構成
+* facility.csv: 施設情報（施設名称・住所・緯度・経度など）
+* facility_ext.csv: 施設属性情報（施設が有するバリアフリー設備の概要）
+* bf_toilet.csv: バリアフリートイレ情報（設備名称、視覚障害者誘導用ブロックの有無、音声案内の有無、戸の形式、出入口の幅員オストメイト用設備の有無など）
+* bf_elevator.csv: バリアフリー対応エレベータ情報（設備名称、出入口の幅、籠の幅、出入口扉のガラス窓の有無、籠内の車椅子使用者対応の操作盤の有無などなど）
+* bf_parking.csv: 車椅子使用者用駐車施設等データ（設備名称、側部乗降用スペースの有無、側部乗降用スペースの幅、後部乗降用スペースの有無、後部乗降用スペースの幅など）
+* entrance.csv: 出入口情報（設備名称、視覚障害者誘導用ブロックの有無、戸の形式など）
+* nursing_room.csv: 乳幼児用移設（設備名称、おむつ交換台の有無、湯沸かし器の有無、シンクの有無、おむつ用ごみ箱の有無など）
+* photo.csv: バリアフリー設備の写真",https://ckan.hokonavi.go.jp/dataset/5b1ecd13-b1d4-45f3-a98e-20c4b899c38d/resource/58eec699-33ec-4e0e-a75a-ce51029d3d39/download/facility_toyonaka_core.zip,公共データ利用規約(第1.0版）
+R2_JP14_1,バリアフリー施設等データ（大阪府豊中市）,ZIP,バリアフリー施設データ（画像）,"# ■概要
+[バリアフリー施設等データ整備仕様（案）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001984682.pdf) に基づいた、バリアフリー施設の写真データです。
+
+# ■ZIP内構成
+* バリアフリー施設データ（ZIP形式）の photo.csv が規定する、バリアフリー施設の写真データが格納されています。
+* サイズ: 73MB",https://ckan-resource.hokonavi.go.jp/facility_toyonaka_image.zip,公共データ利用規約(第1.0版）
+R2_JP15_0,バリアフリー施設等データ（東京都・車椅子使用者対応トイレのバリアフリー情報）,ZIP,車椅子使用者対応トイレのバリアフリー情報（ZIP形式）,"# ■概要
+[バリアフリー施設等データ整備仕様（案）](https://www.mlit.go.jp/sogoseisaku/soukou/content/001984682.pdf) に基づいた、CSV形式のデータです。
+
+車椅子使用者対応トイレが設置されている施設と個々の設備、およびそれらの設備の写真、利用時間をまとめています。
+
+# ■ZIP内構成
+* facility.csv: 施設情報（施設名称・住所・緯度・経度など）
+* facility_ext.csv: 施設属性情報（施設が有するバリアフリー設備の概要）
+* bf_toilet.csv: バリアフリー設備情報（トイレであれば、設備名称、視覚障害者誘導用ブロックの有無、音声案内の有無、戸の形式、出入口の幅員オストメイト用設備の有無など）
+* photo.csv: バリアフリー設備の写真
+* time.csv: バリアフリー設備の運用時間帯
+
+",https://ckan.hokonavi.go.jp/dataset/3c4752a2-e24a-4886-a312-0cd0928e4247/resource/d2a43ef1-5233-4a50-9b47-27de1ecfea32/download/facility_tokyo_barrier-free_toilet.zip,公共データ利用規約(第1.0版）
+R2_JP16_0,歩行空間ネットワークデータ（台東区上野駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/2df4cb39-8b2e-4692-97ea-3f6b4132c109/resource/d132ec71-749e-4b38-85d2-c2f2a78da29c/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP16_1,歩行空間ネットワークデータ（台東区上野駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/2df4cb39-8b2e-4692-97ea-3f6b4132c109/resource/16c453cb-21c0-4e38-8975-0a35803b7edc/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP16_2,歩行空間ネットワークデータ（台東区上野駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/2df4cb39-8b2e-4692-97ea-3f6b4132c109/resource/18dc2190-3c9b-40e6-8fe0-ec0d386a017d/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP16_3,歩行空間ネットワークデータ（台東区上野駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/2df4cb39-8b2e-4692-97ea-3f6b4132c109/resource/80140abb-8e4b-4083-b6e6-c96e28221bec/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP17_0,歩行空間ネットワークデータ（渋谷区南部）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/8401dd6c-a3fb-48f2-8a9d-2955f6320569/resource/8b5bbe4c-bcc6-4237-911f-862682659467/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP17_1,歩行空間ネットワークデータ（渋谷区南部）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/8401dd6c-a3fb-48f2-8a9d-2955f6320569/resource/289e1742-5ea6-4e28-a4d5-4838253c0de1/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP17_2,歩行空間ネットワークデータ（渋谷区南部）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/8401dd6c-a3fb-48f2-8a9d-2955f6320569/resource/143c1f85-77ea-4577-a1a6-a1f918a2c153/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP17_3,歩行空間ネットワークデータ（渋谷区南部）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/8401dd6c-a3fb-48f2-8a9d-2955f6320569/resource/491dd1df-a7bc-44c0-97d4-652fd30b2c81/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP18_0,歩行空間ネットワークデータ（大阪府大東市・住道駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/728b6d22-a251-4475-a581-7e8daec400d9/resource/301167dc-e8e3-4c00-9dfa-d2df32ccf18d/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP18_1,歩行空間ネットワークデータ（大阪府大東市・住道駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/728b6d22-a251-4475-a581-7e8daec400d9/resource/248329bd-92ce-48cd-acd4-f193b596d0b4/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP18_2,歩行空間ネットワークデータ（大阪府大東市・住道駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/728b6d22-a251-4475-a581-7e8daec400d9/resource/cac5a745-ffb8-4f51-8ce0-373f8c038026/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP18_3,歩行空間ネットワークデータ（大阪府大東市・住道駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/728b6d22-a251-4475-a581-7e8daec400d9/resource/a0a4555b-cbc6-4986-b82a-9e8ff0ecd15d/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP19_0,歩行空間ネットワークデータ（東京都府中市）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/07d5f5e3-4ede-44e5-b4ee-4cf978f9bef4/resource/51ba5132-0389-42bb-9834-c9838066184b/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP19_1,歩行空間ネットワークデータ（東京都府中市）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/07d5f5e3-4ede-44e5-b4ee-4cf978f9bef4/resource/0909bab4-cacd-4735-9ef8-392e24acd926/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP19_2,歩行空間ネットワークデータ（東京都府中市）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/07d5f5e3-4ede-44e5-b4ee-4cf978f9bef4/resource/7eeb0709-37bb-4280-ba26-e8de833b56b5/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP19_3,歩行空間ネットワークデータ（東京都府中市）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/07d5f5e3-4ede-44e5-b4ee-4cf978f9bef4/resource/8b09cff6-c59a-43b4-b0c8-f37ae72e5fca/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP20_0,歩行空間ネットワークデータ（東京都渋谷区・渋谷駅、千駄ヶ谷駅周辺／東京都新宿区・新宿駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/eaf1695b-fc4c-41f0-8ff1-3279d0cfa839/resource/864b086f-de71-48bc-be52-b1560a27fe49/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP20_1,歩行空間ネットワークデータ（東京都渋谷区・渋谷駅、千駄ヶ谷駅周辺／東京都新宿区・新宿駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/eaf1695b-fc4c-41f0-8ff1-3279d0cfa839/resource/1d2d13e1-3202-4d0e-bb37-b91e80aab01e/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP20_2,歩行空間ネットワークデータ（東京都渋谷区・渋谷駅、千駄ヶ谷駅周辺／東京都新宿区・新宿駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/eaf1695b-fc4c-41f0-8ff1-3279d0cfa839/resource/7f949aa2-114f-4812-95a4-e922eb9aab89/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP20_3,歩行空間ネットワークデータ（東京都渋谷区・渋谷駅、千駄ヶ谷駅周辺／東京都新宿区・新宿駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/eaf1695b-fc4c-41f0-8ff1-3279d0cfa839/resource/7f785b36-48db-4279-a4a5-5140e4dac7c5/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP21_0,歩行空間ネットワークデータ（東京都新宿区・新国立競技場周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/80f20531-e514-4d57-90f1-85be6dcc080e/resource/abad7357-abb5-41f7-b221-47c4de035d60/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP21_1,歩行空間ネットワークデータ（東京都新宿区・新国立競技場周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/80f20531-e514-4d57-90f1-85be6dcc080e/resource/43f14c84-9e5e-43a2-adda-69e418b953aa/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP21_2,歩行空間ネットワークデータ（東京都新宿区・新国立競技場周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/80f20531-e514-4d57-90f1-85be6dcc080e/resource/c34296f3-1b86-4b51-8b3c-e47876dbea02/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP21_3,歩行空間ネットワークデータ（東京都新宿区・新国立競技場周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/80f20531-e514-4d57-90f1-85be6dcc080e/resource/3c817b8f-aff2-4d8b-991a-3267c1c3955c/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP22_0,歩行空間ネットワークデータ（東京都江東区・新木場駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/f458b93e-275f-4bee-bb95-840ba4210a09/resource/4ac0085f-f089-492e-a667-494548564208/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP22_1,歩行空間ネットワークデータ（東京都江東区・新木場駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/f458b93e-275f-4bee-bb95-840ba4210a09/resource/889c10a3-9548-4e57-bdb4-77e7021ebbce/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP22_2,歩行空間ネットワークデータ（東京都江東区・新木場駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/f458b93e-275f-4bee-bb95-840ba4210a09/resource/25162492-a286-4d46-bf0a-45439ea29a2c/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP22_3,歩行空間ネットワークデータ（東京都江東区・新木場駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/f458b93e-275f-4bee-bb95-840ba4210a09/resource/5547690c-efa3-4100-8044-78e527a5b928/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP23_0,歩行空間ネットワークデータ（東京都江東区・国際展示場周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/a28dce83-394b-466a-bc00-968a7f51a421/resource/4b49987c-1710-4175-9446-5f9712deacb8/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP23_1,歩行空間ネットワークデータ（東京都江東区・国際展示場周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/a28dce83-394b-466a-bc00-968a7f51a421/resource/068ef281-5bfd-48f9-9554-a3f8562d559a/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP23_2,歩行空間ネットワークデータ（東京都江東区・国際展示場周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/a28dce83-394b-466a-bc00-968a7f51a421/resource/6cd5711e-5b2c-4471-b9d8-fc55d308a132/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP23_3,歩行空間ネットワークデータ（東京都江東区・国際展示場周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/a28dce83-394b-466a-bc00-968a7f51a421/resource/a45f8cd9-8996-4db9-8ba8-0aca09817b57/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP24_0,歩行空間ネットワークデータ（東京都江東区・有明テニスの森公園周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/9d7337a4-50d0-4aa8-b221-cc260ad0bf36/resource/eae49341-81d7-4c0f-93ac-9b7b309b565f/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP24_1,歩行空間ネットワークデータ（東京都江東区・有明テニスの森公園周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/9d7337a4-50d0-4aa8-b221-cc260ad0bf36/resource/af52aad1-5e5d-4fcc-b57d-5bbd67df45f5/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP24_2,歩行空間ネットワークデータ（東京都江東区・有明テニスの森公園周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/9d7337a4-50d0-4aa8-b221-cc260ad0bf36/resource/da73244e-d9cc-45f3-864c-82fdad20b7ba/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP24_3,歩行空間ネットワークデータ（東京都江東区・有明テニスの森公園周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/9d7337a4-50d0-4aa8-b221-cc260ad0bf36/resource/aa4ffe84-b066-46da-bb05-3c688b2abdbd/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP25_0,歩行空間ネットワークデータ（東京都江東区・東京テレポート駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/74ae3322-7739-40ab-9e89-65cdf3d0658c/resource/d2e01036-9cc7-4ad8-b21e-b767e5e808f8/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP25_1,歩行空間ネットワークデータ（東京都江東区・東京テレポート駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/74ae3322-7739-40ab-9e89-65cdf3d0658c/resource/dbdde090-9c17-4da0-9188-0fe35e4975b8/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP25_2,歩行空間ネットワークデータ（東京都江東区・東京テレポート駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/74ae3322-7739-40ab-9e89-65cdf3d0658c/resource/677d9fa8-4988-4ced-ac67-115ab7229786/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP25_3,歩行空間ネットワークデータ（東京都江東区・東京テレポート駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/74ae3322-7739-40ab-9e89-65cdf3d0658c/resource/41182ea2-e534-40df-9bd7-e8b32c0c8eee/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP26_0,歩行空間ネットワークデータ（神奈川県川崎市溝口駅周辺地区）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/1578f0ac-fa88-4f51-8d31-367b2c1eea4d/resource/5cf86118-1c31-44fd-811d-eb204928cb00/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP26_1,歩行空間ネットワークデータ（神奈川県川崎市溝口駅周辺地区）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/1578f0ac-fa88-4f51-8d31-367b2c1eea4d/resource/d9bbd1c4-ea96-4750-9841-19e87fdffe80/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP26_2,歩行空間ネットワークデータ（神奈川県川崎市溝口駅周辺地区）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/1578f0ac-fa88-4f51-8d31-367b2c1eea4d/resource/ba167005-2d2d-441f-a374-a11be3f42435/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP26_3,歩行空間ネットワークデータ（神奈川県川崎市溝口駅周辺地区）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/1578f0ac-fa88-4f51-8d31-367b2c1eea4d/resource/3f1e940a-e747-48d1-988a-47d0279bb7bb/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP27_0,歩行空間ネットワークデータ（東京都港区・お台場海浜公園周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/e6eb2c0d-f1e7-4901-b154-c0a9c0f53c3d/resource/41c52fc6-dc0d-4705-9d1d-e59d64b98fb2/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP27_1,歩行空間ネットワークデータ（東京都港区・お台場海浜公園周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/e6eb2c0d-f1e7-4901-b154-c0a9c0f53c3d/resource/5b78e3f4-35e0-4ad8-a272-2b9e9d613b79/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP27_2,歩行空間ネットワークデータ（東京都港区・お台場海浜公園周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/e6eb2c0d-f1e7-4901-b154-c0a9c0f53c3d/resource/2f93e6f7-60cf-4da5-b4d3-f4aad316e7c7/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP27_3,歩行空間ネットワークデータ（東京都港区・お台場海浜公園周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/e6eb2c0d-f1e7-4901-b154-c0a9c0f53c3d/resource/1f3b7b30-bfb0-420d-9e92-6c1d97862e7c/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP28_0,歩行空間ネットワークデータ（香川県高松市）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/5698a32c-f045-4f96-8291-49ee22f1f96d/resource/70d24ca7-7d57-4111-830e-43a60d05a249/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP28_1,歩行空間ネットワークデータ（香川県高松市）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/5698a32c-f045-4f96-8291-49ee22f1f96d/resource/aaae0cdb-1346-42dc-8cf6-959f9b67f039/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP28_2,歩行空間ネットワークデータ（香川県高松市）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/5698a32c-f045-4f96-8291-49ee22f1f96d/resource/0aae1468-804d-4f5e-86b3-15e24442ab09/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP28_3,歩行空間ネットワークデータ（香川県高松市）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/5698a32c-f045-4f96-8291-49ee22f1f96d/resource/a2ba9413-1386-42f6-917f-182f3bf68359/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP29_0,歩行空間ネットワークデータ（福井県鯖江市）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/ec2ce99b-8b33-41ad-9892-a3834ed8ed4d/resource/73dd63b8-f283-4390-a53b-3d4676f373c7/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP29_1,歩行空間ネットワークデータ（福井県鯖江市）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/ec2ce99b-8b33-41ad-9892-a3834ed8ed4d/resource/46a92f0c-e52d-4116-baea-0f36e252d945/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP29_2,歩行空間ネットワークデータ（福井県鯖江市）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/ec2ce99b-8b33-41ad-9892-a3834ed8ed4d/resource/9301274a-cc11-41a2-84b2-6dc1c11d9168/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP29_3,歩行空間ネットワークデータ（福井県鯖江市）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/ec2ce99b-8b33-41ad-9892-a3834ed8ed4d/resource/210688af-a1fa-463a-916b-ea11c9d05cc1/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP30_0,歩行空間ネットワークデータ（神奈川県川崎市新川崎・鹿島田駅周辺地区）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/47644c78-2384-4a10-9d5d-96cd9dda4283/resource/627036d4-9ed3-436a-ab37-e33709a6703a/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP30_1,歩行空間ネットワークデータ（神奈川県川崎市新川崎・鹿島田駅周辺地区）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/47644c78-2384-4a10-9d5d-96cd9dda4283/resource/80401294-fbe4-49bb-9aa1-e2e66374cd2b/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP30_2,歩行空間ネットワークデータ（神奈川県川崎市新川崎・鹿島田駅周辺地区）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/47644c78-2384-4a10-9d5d-96cd9dda4283/resource/d728156e-074d-4f10-8141-ebd40d994811/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP30_3,歩行空間ネットワークデータ（神奈川県川崎市新川崎・鹿島田駅周辺地区）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/47644c78-2384-4a10-9d5d-96cd9dda4283/resource/dd2cb62b-4be4-4bc2-8cec-651632ca3b2d/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP31_0,歩行空間ネットワークデータ（神奈川県川崎市新百合ヶ丘駅周辺地区）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/f9b722c7-13d4-4e6d-833b-97a2d0efb676/resource/15e4730d-fe93-4809-978a-075b94ef96bc/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP31_1,歩行空間ネットワークデータ（神奈川県川崎市新百合ヶ丘駅周辺地区）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/f9b722c7-13d4-4e6d-833b-97a2d0efb676/resource/7e26160f-a26c-406e-934b-f16582e6a63e/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP31_2,歩行空間ネットワークデータ（神奈川県川崎市新百合ヶ丘駅周辺地区）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/f9b722c7-13d4-4e6d-833b-97a2d0efb676/resource/bc90165a-f994-4772-83b1-a7779c48c8e1/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP31_3,歩行空間ネットワークデータ（神奈川県川崎市新百合ヶ丘駅周辺地区）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/f9b722c7-13d4-4e6d-833b-97a2d0efb676/resource/443a6a74-96ce-4e04-bca7-5aeccf1aa3ad/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP32_0,歩行空間ネットワークデータ（神奈川県川崎市武蔵小杉駅周辺地区）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/f71d308b-0f2d-4ecc-937e-ab7b7e458a55/resource/f68731b8-a9e4-42c8-8445-3fe832a0d07b/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP32_1,歩行空間ネットワークデータ（神奈川県川崎市武蔵小杉駅周辺地区）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/f71d308b-0f2d-4ecc-937e-ab7b7e458a55/resource/ce8e98e4-7101-4411-889a-6e3045717bcb/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP32_2,歩行空間ネットワークデータ（神奈川県川崎市武蔵小杉駅周辺地区）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/f71d308b-0f2d-4ecc-937e-ab7b7e458a55/resource/838c40c3-0b38-4f8a-a744-724c6d77a612/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP32_3,歩行空間ネットワークデータ（神奈川県川崎市武蔵小杉駅周辺地区）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/f71d308b-0f2d-4ecc-937e-ab7b7e458a55/resource/cfff8c82-a821-4a77-a2fb-4bdf7b393cf5/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP33_0,歩行空間ネットワークデータ（渋谷区千駄ヶ谷駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/a9c407c3-7823-4cee-9535-769b811289ae/resource/705dff70-2b09-42aa-94c2-0593f335d6a1/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP33_1,歩行空間ネットワークデータ（渋谷区千駄ヶ谷駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/a9c407c3-7823-4cee-9535-769b811289ae/resource/ec78b0ce-08ed-4c66-b495-9bb7251ef923/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP33_2,歩行空間ネットワークデータ（渋谷区千駄ヶ谷駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/a9c407c3-7823-4cee-9535-769b811289ae/resource/0412c499-bf39-4394-a576-81b1c23a659c/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP33_3,歩行空間ネットワークデータ（渋谷区千駄ヶ谷駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/a9c407c3-7823-4cee-9535-769b811289ae/resource/5d687b6f-2edb-4310-9014-521f7224cb1e/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP34_0,歩行空間ネットワークデータ（港区大門駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/203730b0-45de-4573-a353-a13d7270d076/resource/205eb0a7-04e0-4bca-972f-29aeb99d8fda/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP34_1,歩行空間ネットワークデータ（港区大門駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/203730b0-45de-4573-a353-a13d7270d076/resource/075cf314-5266-4a04-a74c-ba7f0636d73e/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP34_2,歩行空間ネットワークデータ（港区大門駅周辺）,CSV,CSV:形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/203730b0-45de-4573-a353-a13d7270d076/resource/3c70d1e7-fde0-4dcc-9ca8-8d077f409458/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP34_3,歩行空間ネットワークデータ（港区大門駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/203730b0-45de-4573-a353-a13d7270d076/resource/73ccc910-cb2f-4523-b9f2-8321b714e7aa/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP35_0,歩行空間ネットワークデータ（神奈川県川崎市川崎駅周辺地区）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/35f6ca90-ef8d-44c1-8749-1dd207a50bb8/resource/b7b3437d-c8bc-4e28-b6db-9017f35b8e8c/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP35_1,歩行空間ネットワークデータ（神奈川県川崎市川崎駅周辺地区）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/35f6ca90-ef8d-44c1-8749-1dd207a50bb8/resource/9a81d096-4323-44f3-9348-d9039de35122/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP35_2,歩行空間ネットワークデータ（神奈川県川崎市川崎駅周辺地区）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/35f6ca90-ef8d-44c1-8749-1dd207a50bb8/resource/875fc4c8-8e75-4905-b139-923434162889/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP35_3,歩行空間ネットワークデータ（神奈川県川崎市川崎駅周辺地区）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/35f6ca90-ef8d-44c1-8749-1dd207a50bb8/resource/b8e997b7-f290-4b18-939d-02986f7ca10b/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP36_0,歩行空間ネットワークデータ（池袋駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/324ba112-3bc0-4b9c-8a36-7d30edf4cf92/resource/015aaf66-9c33-412e-873d-40dc0481ec6c/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP36_1,歩行空間ネットワークデータ（池袋駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/324ba112-3bc0-4b9c-8a36-7d30edf4cf92/resource/3a384823-0c28-4621-915f-4550537404a6/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP36_2,歩行空間ネットワークデータ（池袋駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/324ba112-3bc0-4b9c-8a36-7d30edf4cf92/resource/03792620-1a26-4d7f-85ea-b4e46043e5b9/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP36_3,歩行空間ネットワークデータ（池袋駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/324ba112-3bc0-4b9c-8a36-7d30edf4cf92/resource/f5d9a6e5-fd54-4b77-acd3-6f73e77676ff/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP37_0,歩行空間ネットワークデータ（東京駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/8ef1f4a8-1848-4491-9a87-ac13b706307c/resource/e60c148a-cc2b-442f-854e-3ab8a600fefa/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP37_1,歩行空間ネットワークデータ（東京駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/8ef1f4a8-1848-4491-9a87-ac13b706307c/resource/00e59f21-4074-4d50-8616-93235fbb9464/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP37_2,歩行空間ネットワークデータ（東京駅周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/8ef1f4a8-1848-4491-9a87-ac13b706307c/resource/9f2a7b81-7d52-4451-bf5c-9f668d0c62c8/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP37_3,歩行空間ネットワークデータ（東京駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/8ef1f4a8-1848-4491-9a87-ac13b706307c/resource/58536efe-b272-4aa7-a303-2993826ede60/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP38_0,歩行空間ネットワークデータ （新横浜地区）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/f704ee09-6f1e-4492-8dc3-8d98f5505998/resource/307f3907-fc42-4d1a-a90e-1e8c1715c910/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP38_1,歩行空間ネットワークデータ （新横浜地区）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/f704ee09-6f1e-4492-8dc3-8d98f5505998/resource/6c41ad49-6700-42c3-87b0-fa561f43a1ba/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP38_2,歩行空間ネットワークデータ （新横浜地区）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/f704ee09-6f1e-4492-8dc3-8d98f5505998/resource/46dbf1da-263d-48e1-a87b-0471268edeac/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP38_3,歩行空間ネットワークデータ （新横浜地区）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/f704ee09-6f1e-4492-8dc3-8d98f5505998/resource/aa9b961c-9f08-4336-babd-6e955a7db09b/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP39_0,歩行空間ネットワークデータ（新宿駅周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/18bc3f49-51b0-4d90-b0e2-afbdf142de29/resource/9ed63bad-34d1-4ef4-98f8-44d487d0a5ec/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP39_1,歩行空間ネットワークデータ（新宿駅周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/18bc3f49-51b0-4d90-b0e2-afbdf142de29/resource/5abd6a98-2025-4323-b09d-ed4ea2ddf4aa/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP39_2,歩行空間ネットワークデータ（新宿駅周辺）,CSV,CSV形式（node.csv),,https://ckan.hokonavi.go.jp/dataset/18bc3f49-51b0-4d90-b0e2-afbdf142de29/resource/006d688e-24a4-4fae-9a49-30a6e8df8305/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP39_3,歩行空間ネットワークデータ（新宿駅周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/18bc3f49-51b0-4d90-b0e2-afbdf142de29/resource/462f206a-b231-419d-a8a8-1500760b3a02/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP40_0,歩行空間ネットワークデータ（姫路市）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/5edb1697-70cc-4b8f-a5e1-aa65631906cd/resource/61c8a211-72cc-4198-9028-1970adaeccbe/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP40_1,歩行空間ネットワークデータ（姫路市）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/5edb1697-70cc-4b8f-a5e1-aa65631906cd/resource/5b06b13a-f0de-47c2-a828-982e02972e0d/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP40_2,歩行空間ネットワークデータ（姫路市）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/5edb1697-70cc-4b8f-a5e1-aa65631906cd/resource/7f36933d-35eb-4b61-a50e-a0dcffc5eec2/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP40_3,歩行空間ネットワークデータ（姫路市）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/5edb1697-70cc-4b8f-a5e1-aa65631906cd/resource/20cf7944-8b2c-41e1-9295-7b8d8ce97583/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP41_0,歩行空間ネットワークデータ（会津若松市）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/de0ad9e0-ac42-472f-91e7-7df21d1cfaaf/resource/21680634-7e85-4dff-a719-4134ae705188/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP41_1,歩行空間ネットワークデータ（会津若松市）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/de0ad9e0-ac42-472f-91e7-7df21d1cfaaf/resource/13e90dd8-70db-4392-9a5f-9642e034575a/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP41_2,歩行空間ネットワークデータ（会津若松市）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/de0ad9e0-ac42-472f-91e7-7df21d1cfaaf/resource/39cfe2aa-5614-4125-9480-e924e5694816/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP41_3,歩行空間ネットワークデータ（会津若松市）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/de0ad9e0-ac42-472f-91e7-7df21d1cfaaf/resource/2ff7c65d-ba9f-4801-a43e-ec4cd02883db/download/node.geojson,公共データ利用規約(第1.0版）
+R2_JP42_0,歩行空間ネットワークデータ（皇居外苑、日本武道館を含む千代田区、中央区周辺）,CSV,CSV形式（link.csv）,,https://ckan.hokonavi.go.jp/dataset/dee0869a-c58f-445e-9a8c-4d3fc31be344/resource/1e3e2759-0020-4674-9394-b3c3a8ba3372/download/link.csv,公共データ利用規約(第1.0版）
+R2_JP42_1,歩行空間ネットワークデータ（皇居外苑、日本武道館を含む千代田区、中央区周辺）,GeoJSON,GeoJSON形式（link.geojson）,,https://ckan.hokonavi.go.jp/dataset/dee0869a-c58f-445e-9a8c-4d3fc31be344/resource/1ced54f1-ebba-4b91-a6cf-f80a965719ad/download/link.geojson,公共データ利用規約(第1.0版）
+R2_JP42_2,歩行空間ネットワークデータ（皇居外苑、日本武道館を含む千代田区、中央区周辺）,CSV,CSV形式（node.csv）,,https://ckan.hokonavi.go.jp/dataset/dee0869a-c58f-445e-9a8c-4d3fc31be344/resource/a57d319c-fb9a-4957-a4d3-373c145642c9/download/node.csv,公共データ利用規約(第1.0版）
+R2_JP42_3,歩行空間ネットワークデータ（皇居外苑、日本武道館を含む千代田区、中央区周辺）,GeoJSON,GeoJSON形式（node.geojson）,,https://ckan.hokonavi.go.jp/dataset/dee0869a-c58f-445e-9a8c-4d3fc31be344/resource/727a6bcd-0716-4d9b-8f4b-bb7ca71ae691/download/node.geojson,公共データ利用規約(第1.0版）

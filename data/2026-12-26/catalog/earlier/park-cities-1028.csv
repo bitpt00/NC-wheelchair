@@ -1,0 +1,1029 @@
+﻿UID,SourceData_ID_UC_G0,ISO,国家或地区原列,Level_1原列,代表点经度,代表点纬度,v1公园数,v3及发表附表公园数,v1空间记录数,核查范围,原压缩包内路径
+0,353,NZL,New Zealand,Canterbury,172.6184154,-43.52927341,811,811,811,数量一致,park_global_2025/parks_0.parquet
+1,1147,NZL,New Zealand,Auckland,174.7988234,-36.92734335,1865,1865,1865,数量一致,park_global_2025/parks_1.parquet
+6,2996,CIV,Cote d'Ivoire,Abidjan,-4.007672326,5.367911323,149,149,149,数量一致,park_global_2025/parks_6.parquet
+10,9909,CHN,China,Anhui,115.7703254,33.83668035,37,37,37,数量一致,park_global_2025/parks_10.parquet
+11,10099,CHN,China,Anhui,115.8236209,32.89228195,98,98,98,数量一致,park_global_2025/parks_11.parquet
+15,10481,CHN,China,Anhui,116.5183852,31.76176235,40,40,40,数量一致,park_global_2025/parks_15.parquet
+16,10127,CHN,China,"Anhui, Henan",116.8034738,33.96781853,25,25,25,数量一致,park_global_2025/parks_16.parquet
+17,10813,CHN,China,Anhui,117.0648848,30.55348963,58,58,58,数量一致,park_global_2025/parks_17.parquet
+18,10237,CHN,China,Anhui,116.9852931,33.64409159,19,19,19,数量一致,park_global_2025/parks_18.parquet
+22,10403,CHN,China,Anhui,116.968833,32.64174327,23,23,23,数量一致,park_global_2025/parks_22.parquet
+23,10629,CHN,China,Anhui,117.2681847,31.84227374,321,321,321,数量一致,park_global_2025/parks_23.parquet
+24,10447,CHN,China,Anhui,117.3557582,32.94131518,82,82,82,数量一致,park_global_2025/parks_24.parquet
+34,10927,CHN,China,Anhui,118.2846999,31.39674993,3,3,3,数量一致,park_global_2025/parks_34.parquet
+36,10793,CHN,China,Anhui,118.3553769,32.33047611,47,47,47,数量一致,park_global_2025/parks_36.parquet
+37,10927,CHN,China,"Anhui, Jiangsu",118.4589058,31.50885314,104,104,104,数量一致,park_global_2025/parks_37.parquet
+41,8745,CHN,China,"Beijing, Hebei, Tianjin",116.3953821,39.93568802,3136,3136,3136,数量一致,park_global_2025/parks_41.parquet
+42,8929,CHN,China,"Beijing, Hebei",116.8107083,40.11693462,10,10,10,数量一致,park_global_2025/parks_42.parquet
+45,8518,CHN,China,Chongqing,106.3288001,29.53089095,92,92,92,数量一致,park_global_2025/parks_45.parquet
+46,8557,CHN,China,Chongqing,106.5328998,29.5819004,517,517,517,数量一致,park_global_2025/parks_46.parquet
+48,11397,CHN,China,Fujian,117.0057886,25.08335313,12,12,12,数量一致,park_global_2025/parks_48.parquet
+51,11599,CHN,China,Fujian,118.7761728,25.33528452,3,3,3,数量一致,park_global_2025/parks_51.parquet
+52,11623,CHN,China,Fujian,118.3750589,24.76211757,243,243,243,数量一致,park_global_2025/parks_52.parquet
+53,11621,CHN,China,Fujian,119.3042699,26.06500077,171,171,171,数量一致,park_global_2025/parks_53.parquet
+55,11636,CHN,China,Fujian,119.0807129,25.37217378,26,26,26,数量一致,park_global_2025/parks_55.parquet
+56,11660,CHN,China,Fujian,119.3795365,25.70423253,45,45,45,数量一致,park_global_2025/parks_56.parquet
+57,11667,CHN,China,Fujian,119.5461158,25.92392131,32,32,32,数量一致,park_global_2025/parks_57.parquet
+60,4356,CHN,China,Gansu,103.7626822,36.08451117,158,158,158,数量一致,park_global_2025/parks_60.parquet
+62,9843,CHN,China,Guangxi,108.3467028,22.80447288,192,192,192,数量一致,park_global_2025/parks_62.parquet
+66,9939,CHN,China,Guangxi,109.3970511,24.32057704,89,89,89,数量一致,park_global_2025/parks_66.parquet
+70,10325,CHN,China,Guangxi,110.1593288,22.62046254,22,22,22,数量一致,park_global_2025/parks_70.parquet
+71,10023,CHN,China,Guangxi,110.30288,25.29216162,51,51,51,数量一致,park_global_2025/parks_71.parquet
+75,9019,CHN,China,Guizhou,106.6488917,26.57471477,72,72,72,数量一致,park_global_2025/parks_75.parquet
+76,8945,CHN,China,Guizhou,106.9237661,27.66575412,29,29,29,数量一致,park_global_2025/parks_76.parquet
+78,10591,CHN,China,Guangdong,110.3638335,21.23472356,83,83,83,数量一致,park_global_2025/parks_78.parquet
+82,10835,CHN,China,Guangdong,112.5013113,23.10257896,63,63,63,数量一致,park_global_2025/parks_82.parquet
+83,10849,CHN,China,Guangdong,112.7608073,23.32237796,6,6,6,数量一致,park_global_2025/parks_83.parquet
+85,10863,CHN,China,Guangdong,113.0482196,23.6641511,48,48,48,数量一致,park_global_2025/parks_85.parquet
+87,10933,CHN,China,"Guangdong, North, Yuen Long, Macau",113.5643382,22.93483856,2906,2906,2906,数量一致,park_global_2025/parks_87.parquet
+89,10859,CHN,China,Guangdong,113.5756332,24.76729262,19,19,19,数量一致,park_global_2025/parks_89.parquet
+90,11159,CHN,China,Guangdong,114.6955662,23.71816405,22,22,22,数量一致,park_global_2025/parks_90.parquet
+93,11407,CHN,China,Guangdong,116.3874101,23.27483872,43,43,43,数量一致,park_global_2025/parks_93.parquet
+94,11407,CHN,China,Guangdong,116.5837293,23.5317479,192,192,192,数量一致,park_global_2025/parks_94.parquet
+96,10695,CHN,China,Hainan,110.2347879,19.99265531,50,50,50,数量一致,park_global_2025/parks_96.parquet
+99,8789,CHN,China,Hebei,114.496292,38.06405811,168,168,168,数量一致,park_global_2025/parks_99.parquet
+100,9107,CHN,China,Hebei,114.4086438,36.7648169,154,154,154,数量一致,park_global_2025/parks_100.parquet
+101,7999,CHN,China,Hebei,114.9218723,40.71375648,52,52,52,数量一致,park_global_2025/parks_101.parquet
+105,8853,CHN,China,Hebei,115.4689503,38.87974681,60,60,60,数量一致,park_global_2025/parks_105.parquet
+111,9305,CHN,China,Hebei,115.6421813,37.05614106,5,5,5,数量一致,park_global_2025/parks_111.parquet
+112,9141,CHN,China,Hebei,115.6836862,37.74112954,28,28,28,数量一致,park_global_2025/parks_112.parquet
+114,8841,CHN,China,"Beijing, Hebei",115.799799,39.39277949,17,17,17,数量一致,park_global_2025/parks_114.parquet
+115,9037,CHN,China,Hebei,116.1172782,38.58414258,35,35,35,数量一致,park_global_2025/parks_115.parquet
+119,-1,CHN,China,Hebei,116.4505594,38.36466635,,7,,缺空间文件,
+123,8975,CHN,China,"Beijing, Hebei, Tianjin",116.7090316,39.53275268,60,60,60,数量一致,park_global_2025/parks_123.parquet
+125,9077,CHN,China,Hebei,116.4834303,38.95071061,4,4,4,数量一致,park_global_2025/parks_125.parquet
+126,9075,CHN,China,Hebei,116.7219166,39.11168164,1,1,1,数量一致,park_global_2025/parks_126.parquet
+127,9225,CHN,China,"Hebei, Tianjin",116.7760716,38.56281054,4,4,4,数量一致,park_global_2025/parks_127.parquet
+128,9281,CHN,China,Hebei,116.8901169,38.31096279,20,20,20,数量一致,park_global_2025/parks_128.parquet
+130,8879,CHN,China,"Beijing, Hebei, Tianjin",116.9312176,39.93637024,34,34,34,数量一致,park_global_2025/parks_130.parquet
+131,9419,CHN,China,Hebei,117.1833246,38.08272238,10,10,10,数量一致,park_global_2025/parks_131.parquet
+132,9393,CHN,China,Hebei,117.3306187,38.40722757,18,18,18,数量一致,park_global_2025/parks_132.parquet
+134,9097,CHN,China,Hebei,117.978395,40.18208152,29,29,29,数量一致,park_global_2025/parks_134.parquet
+135,9229,CHN,China,Hebei,118.2951564,39.69031555,279,279,279,数量一致,park_global_2025/parks_135.parquet
+140,9489,CHN,China,"Hebei, Liaoning",119.5836171,39.93698329,68,68,68,数量一致,park_global_2025/parks_140.parquet
+141,8427,CHN,China,Heilongjiang,123.9719283,47.32741301,16,16,16,数量一致,park_global_2025/parks_141.parquet
+142,-1,CHN,China,Heilongjiang,124.8365183,45.58325278,,46,,缺空间文件,
+143,8905,CHN,China,Heilongjiang,124.9708759,46.57877106,65,65,65,数量一致,park_global_2025/parks_143.parquet
+148,9397,CHN,China,Heilongjiang,126.5611325,45.8668649,148,148,148,数量一致,park_global_2025/parks_148.parquet
+149,9445,CHN,China,Heilongjiang,126.6512793,45.69822374,678,678,678,数量一致,park_global_2025/parks_149.parquet
+153,9673,CHN,China,Heilongjiang,130.2712597,47.30071841,10,10,10,数量一致,park_global_2025/parks_153.parquet
+154,9823,CHN,China,Heilongjiang,130.3514222,46.79626698,25,25,25,数量一致,park_global_2025/parks_154.parquet
+159,9025,CHN,China,Henan,112.46037,34.6527626,165,165,165,数量一致,park_global_2025/parks_159.parquet
+160,9387,CHN,China,Henan,112.5510088,33.01817596,26,26,26,数量一致,park_global_2025/parks_160.parquet
+162,8999,CHN,China,Henan,112.6012558,35.11429369,11,11,11,数量一致,park_global_2025/parks_162.parquet
+164,9365,CHN,China,Henan,112.957571,33.83549008,4,4,4,数量一致,park_global_2025/parks_164.parquet
+165,9149,CHN,China,Henan,112.9990592,34.72669716,29,29,29,数量一致,park_global_2025/parks_165.parquet
+167,9113,CHN,China,Henan,113.1641463,35.21597709,23,23,23,数量一致,park_global_2025/parks_167.parquet
+169,9385,CHN,China,Henan,113.4747757,34.14524199,2,2,2,数量一致,park_global_2025/parks_169.parquet
+171,9409,CHN,China,Henan,113.3342528,33.77705799,51,51,51,数量一致,park_global_2025/parks_171.parquet
+172,9277,CHN,China,Henan,113.6805756,34.6894228,1548,1548,1548,数量一致,park_global_2025/parks_172.parquet
+173,9429,CHN,China,Henan,113.7628502,34.14390833,52,52,52,数量一致,park_global_2025/parks_173.parquet
+174,9241,CHN,China,Henan,113.8895586,35.36029994,30,30,30,数量一致,park_global_2025/parks_174.parquet
+177,9571,CHN,China,Henan,114.0442721,33.57802734,106,106,106,数量一致,park_global_2025/parks_177.parquet
+178,9685,CHN,China,Henan,114.0285835,32.98947668,60,60,60,数量一致,park_global_2025/parks_178.parquet
+179,9777,CHN,China,Henan,113.9999621,32.47042731,,10,,缺空间文件,
+180,9831,CHN,China,Henan,114.1096069,32.12916336,14,14,14,数量一致,park_global_2025/parks_180.parquet
+181,9191,CHN,China,"Hebei, Henan",114.2830336,36.11082241,23,23,23,数量一致,park_global_2025/parks_181.parquet
+182,9255,CHN,China,Henan,114.2530793,35.69826472,21,21,21,数量一致,park_global_2025/parks_182.parquet
+185,9431,CHN,China,Henan,114.2934103,34.79373584,76,76,76,数量一致,park_global_2025/parks_185.parquet
+188,9703,CHN,China,Henan,114.6493899,33.60907747,6,6,6,数量一致,park_global_2025/parks_188.parquet
+190,9405,CHN,China,Henan,115.0267205,35.75354894,49,49,49,数量一致,park_global_2025/parks_190.parquet
+192,9761,CHN,China,Henan,115.6723521,34.40896588,85,85,85,数量一致,park_global_2025/parks_192.parquet
+196,9029,CHN,China,Hubei,110.8062806,32.62345454,15,15,15,数量一致,park_global_2025/parks_196.parquet
+197,9495,CHN,China,Hubei,111.3395687,30.70363588,148,148,148,数量一致,park_global_2025/parks_197.parquet
+198,9455,CHN,China,Hubei,112.1633982,32.09719628,211,211,211,数量一致,park_global_2025/parks_198.parquet
+199,9715,CHN,China,Hubei,112.2785143,30.3238605,20,20,20,数量一致,park_global_2025/parks_199.parquet
+206,10029,CHN,China,Hubei,113.9494904,30.92356204,15,15,15,数量一致,park_global_2025/parks_206.parquet
+208,10123,CHN,China,Hubei,114.1630415,30.57251679,278,278,278,数量一致,park_global_2025/parks_208.parquet
+209,10149,CHN,China,Hubei,114.2728863,30.75231811,10,10,10,数量一致,park_global_2025/parks_209.parquet
+211,10131,CHN,China,Hubei,114.4185564,30.50421681,401,401,401,数量一致,park_global_2025/parks_211.parquet
+216,10397,CHN,China,Hubei,115.0091374,30.17065796,48,48,48,数量一致,park_global_2025/parks_216.parquet
+217,9633,CHN,China,Hunan,109.9758236,27.52712266,15,15,15,数量一致,park_global_2025/parks_217.parquet
+220,9793,CHN,China,Hunan,111.6908046,29.01399831,9,9,9,数量一致,park_global_2025/parks_220.parquet
+223,10335,CHN,China,Hunan,112.6075774,26.89525297,49,49,49,数量一致,park_global_2025/parks_223.parquet
+225,10229,CHN,China,Hunan,112.9884215,28.20277712,371,371,371,数量一致,park_global_2025/parks_225.parquet
+226,10267,CHN,China,Hunan,112.9418786,27.87540045,63,63,63,数量一致,park_global_2025/parks_226.parquet
+228,10323,CHN,China,Hunan,113.1139595,27.84810541,20,20,20,数量一致,park_global_2025/parks_228.parquet
+229,10101,CHN,China,Hunan,113.1494613,29.37236271,52,52,52,数量一致,park_global_2025/parks_229.parquet
+232,4318,CHN,China,Nei Mongol,106.8358474,39.65350085,55,55,55,数量一致,park_global_2025/parks_232.parquet
+234,5236,CHN,China,Nei Mongol,109.8825298,40.62626732,119,119,119,数量一致,park_global_2025/parks_234.parquet
+237,5847,CHN,China,Nei Mongol,111.6630507,40.80408973,136,136,136,数量一致,park_global_2025/parks_237.parquet
+239,8797,CHN,China,Nei Mongol,118.9260826,42.26949308,65,65,65,数量一致,park_global_2025/parks_239.parquet
+240,8366,CHN,China,Nei Mongol,122.0391597,46.07752238,17,17,17,数量一致,park_global_2025/parks_240.parquet
+243,10143,CHN,China,Jiangsu,117.2068803,34.26725213,137,137,137,数量一致,park_global_2025/parks_243.parquet
+247,10457,CHN,China,Jiangsu,118.2627867,33.93491615,212,212,212,数量一致,park_global_2025/parks_247.parquet
+250,10887,CHN,China,Jiangsu,118.7196321,32.18498734,71,71,71,数量一致,park_global_2025/parks_250.parquet
+252,11021,CHN,China,Jiangsu,119.002051,31.68569839,15,15,15,数量一致,park_global_2025/parks_252.parquet
+253,10715,CHN,China,Jiangsu,119.0713015,33.57669577,46,46,46,数量一致,park_global_2025/parks_253.parquet
+256,10887,CHN,China,"Anhui, Jiangsu",118.8191966,32.00045204,349,349,349,数量一致,park_global_2025/parks_256.parquet
+259,10543,CHN,China,Jiangsu,119.2474885,34.63397924,52,52,52,数量一致,park_global_2025/parks_259.parquet
+261,11015,CHN,China,Jiangsu,119.5742443,32.13840355,71,71,71,数量一致,park_global_2025/parks_261.parquet
+262,10973,CHN,China,Jiangsu,119.4150571,32.37880107,111,111,111,数量一致,park_global_2025/parks_262.parquet
+268,11169,CHN,China,Jiangsu,119.7990859,31.41112661,14,14,14,数量一致,park_global_2025/parks_268.parquet
+274,11037,CHN,China,Jiangsu,119.9109223,32.47395822,10,10,10,数量一致,park_global_2025/parks_274.parquet
+277,10941,CHN,China,Jiangsu,120.1464295,33.36372202,30,30,30,数量一致,park_global_2025/parks_277.parquet
+280,11199,CHN,China,"Jiangsu, Shanghai",120.487822,31.61471623,1822,1822,1822,数量一致,park_global_2025/parks_280.parquet
+282,11153,CHN,China,Jiangsu,120.3393865,32.03018853,14,14,14,数量一致,park_global_2025/parks_282.parquet
+283,11335,CHN,China,"Jiangsu, Zhejiang",120.6249859,30.91588221,9,9,9,数量一致,park_global_2025/parks_283.parquet
+284,11225,CHN,China,Jiangsu,120.9741395,31.99242697,351,351,351,数量一致,park_global_2025/parks_284.parquet
+287,10663,CHN,China,Jiangxi,114.3920191,27.83212834,14,14,14,数量一致,park_global_2025/parks_287.parquet
+289,11003,CHN,China,Jiangxi,114.9084819,25.8372086,93,93,93,数量一致,park_global_2025/parks_289.parquet
+290,10779,CHN,China,Jiangxi,114.9402598,27.82032657,20,20,20,数量一致,park_global_2025/parks_290.parquet
+291,10831,CHN,China,Jiangxi,115.8038668,28.68604839,249,249,249,数量一致,park_global_2025/parks_291.parquet
+292,10831,CHN,China,Jiangxi,115.9355,28.62132062,262,262,262,数量一致,park_global_2025/parks_292.parquet
+293,10721,CHN,China,"Hubei, Jiangxi",115.9902618,29.70577236,40,40,40,数量一致,park_global_2025/parks_293.parquet
+295,11011,CHN,China,Jiangxi,117.1895356,29.3054005,19,19,19,数量一致,park_global_2025/parks_295.parquet
+296,11211,CHN,China,Jiangxi,117.9347217,28.44829498,39,39,39,数量一致,park_global_2025/parks_296.parquet
+298,9671,CHN,China,"Jilin, Liaoning",124.3732974,43.16152439,61,61,61,数量一致,park_global_2025/parks_298.parquet
+304,9637,CHN,China,Jilin,125.322447,43.89091238,296,296,296,数量一致,park_global_2025/parks_304.parquet
+305,9921,CHN,China,Jilin,126.5409678,43.87035939,20,20,20,数量一致,park_global_2025/parks_305.parquet
+309,9543,CHN,China,Liaoning,120.8274709,40.71155653,13,13,13,数量一致,park_global_2025/parks_309.parquet
+311,9521,CHN,China,Liaoning,121.1784749,41.11583889,16,16,16,数量一致,park_global_2025/parks_311.parquet
+314,9435,CHN,China,Liaoning,121.6859843,42.02586867,8,8,8,数量一致,park_global_2025/parks_314.parquet
+316,10113,CHN,China,Liaoning,121.6709093,39.01232853,94,94,94,数量一致,park_global_2025/parks_316.parquet
+319,9701,CHN,China,Liaoning,122.0693826,41.1077439,13,13,13,数量一致,park_global_2025/parks_319.parquet
+320,9919,CHN,China,Liaoning,122.1374186,40.22887138,6,6,6,数量一致,park_global_2025/parks_320.parquet
+322,9915,CHN,China,Liaoning,122.5039949,40.63584891,2,2,2,数量一致,park_global_2025/parks_322.parquet
+326,9881,CHN,China,Liaoning,123.0461857,41.15762525,66,66,66,数量一致,park_global_2025/parks_326.parquet
+328,9779,CHN,China,Liaoning,123.4921066,41.80070183,266,266,266,数量一致,park_global_2025/parks_328.parquet
+335,4655,CHN,China,Ningxia Hui,106.2278227,38.4633582,52,52,52,数量一致,park_global_2025/parks_335.parquet
+339,3780,CHN,China,Qinghai,101.7560554,36.62237505,40,40,40,数量一致,park_global_2025/parks_339.parquet
+341,6943,CHN,China,Shaanxi,107.2413581,34.35636059,29,29,29,数量一致,park_global_2025/parks_341.parquet
+342,8006,CHN,China,Shaanxi,108.9093975,34.30230367,656,656,656,数量一致,park_global_2025/parks_342.parquet
+346,6214,CHN,China,Shaanxi,109.7459422,38.25692019,27,27,27,数量一致,park_global_2025/parks_346.parquet
+352,9579,CHN,China,Shandong,115.4878301,35.24907958,53,53,53,数量一致,park_global_2025/parks_352.parquet
+354,-1,CHN,China,Shandong,115.6123333,36.3466836,,10,,缺空间文件,
+357,9481,CHN,China,Shandong,115.9493237,36.43496848,93,93,93,数量一致,park_global_2025/parks_357.parquet
+363,9351,CHN,China,"Hebei, Shandong",116.345439,37.45095865,12,12,12,数量一致,park_global_2025/parks_363.parquet
+365,9739,CHN,China,Shandong,116.3477607,35.35855474,19,19,19,数量一致,park_global_2025/parks_365.parquet
+366,9427,CHN,China,Shandong,116.4917439,37.25924324,7,7,7,数量一致,park_global_2025/parks_366.parquet
+367,9781,CHN,China,Shandong,116.6050869,35.40879726,85,85,85,数量一致,park_global_2025/parks_367.parquet
+372,9731,CHN,China,Shandong,117.0937159,36.15412553,167,167,167,数量一致,park_global_2025/parks_372.parquet
+373,9861,CHN,China,Shandong,116.9562464,35.398548,20,20,20,数量一致,park_global_2025/parks_373.parquet
+376,9981,CHN,China,Shandong,117.1613628,35.07411692,56,56,56,数量一致,park_global_2025/parks_376.parquet
+379,9630,CHN,China,Shandong,117.0815924,36.66237737,542,542,542,数量一致,park_global_2025/parks_379.parquet
+381,10125,CHN,China,Shandong,117.5776395,34.81368082,17,17,17,数量一致,park_global_2025/parks_381.parquet
+382,9853,CHN,China,Shandong,117.6485735,36.22208546,19,19,19,数量一致,park_global_2025/parks_382.parquet
+384,9953,CHN,China,Shandong,117.7237153,35.88413002,11,11,11,数量一致,park_global_2025/parks_384.parquet
+385,9723,CHN,China,Shandong,117.7805526,36.85214498,13,13,13,数量一致,park_global_2025/parks_385.parquet
+386,10199,CHN,China,Shandong,118.2463437,35.04154769,341,341,341,数量一致,park_global_2025/parks_386.parquet
+387,9693,CHN,China,Shandong,117.9868833,37.39986643,14,14,14,数量一致,park_global_2025/parks_387.parquet
+388,9801,CHN,China,Shandong,118.0820174,36.77968932,131,131,131,数量一致,park_global_2025/parks_388.parquet
+392,10073,CHN,China,Shandong,118.8171791,36.79347286,271,271,271,数量一致,park_global_2025/parks_392.parquet
+395,9757,CHN,China,Shandong,118.5815798,37.4813561,49,49,49,数量一致,park_global_2025/parks_395.parquet
+399,10261,CHN,China,Shandong,118.831426,35.58908792,5,5,5,数量一致,park_global_2025/parks_399.parquet
+401,10479,CHN,China,"Jiangsu, Shandong",119.3232139,35.15692297,17,17,17,数量一致,park_global_2025/parks_401.parquet
+402,10283,CHN,China,Shandong,119.4030999,36.01440778,32,32,32,数量一致,park_global_2025/parks_402.parquet
+403,10437,CHN,China,Shandong,119.4818398,35.41047975,47,47,47,数量一致,park_global_2025/parks_403.parquet
+404,10281,CHN,China,Shandong,119.7762912,36.39146995,7,7,7,数量一致,park_global_2025/parks_404.parquet
+405,10177,CHN,China,Shandong,119.9027204,37.0958812,47,47,47,数量一致,park_global_2025/parks_405.parquet
+407,10469,CHN,China,Shandong,120.0778436,35.9395933,108,108,108,数量一致,park_global_2025/parks_407.parquet
+412,10449,CHN,China,Shandong,120.3260719,36.26937136,365,365,365,数量一致,park_global_2025/parks_412.parquet
+415,10353,CHN,China,Shandong,121.3520074,37.496961,85,85,85,数量一致,park_global_2025/parks_415.parquet
+417,10603,CHN,China,Shandong,121.5844729,36.88204043,17,17,17,数量一致,park_global_2025/parks_417.parquet
+418,10585,CHN,China,Shandong,122.1051651,37.44737851,80,80,80,数量一致,park_global_2025/parks_418.parquet
+419,10657,CHN,China,Shandong,122.0695618,37.23932989,49,49,49,数量一致,park_global_2025/parks_419.parquet
+423,11345,CHN,China,"Jiangsu, Shanghai",121.4550007,31.13421584,1893,1893,1893,数量一致,park_global_2025/parks_423.parquet
+424,8482,CHN,China,Shanxi,110.6985647,35.65062668,8,8,8,数量一致,park_global_2025/parks_424.parquet
+425,8685,CHN,China,Shanxi,111.0027652,35.06306162,17,17,17,数量一致,park_global_2025/parks_425.parquet
+427,8584,CHN,China,Shanxi,111.5083174,36.08049322,14,14,14,数量一致,park_global_2025/parks_427.parquet
+432,8326,CHN,China,Shanxi,112.605187,37.81252337,165,165,165,数量一致,park_global_2025/parks_432.parquet
+433,8981,CHN,China,Shanxi,112.8539245,35.51057924,46,46,46,数量一致,park_global_2025/parks_433.parquet
+436,8895,CHN,China,Shanxi,113.1042081,36.18984257,50,50,50,数量一致,park_global_2025/parks_436.parquet
+437,7440,CHN,China,Shanxi,113.2403427,40.05214419,94,94,94,数量一致,park_global_2025/parks_437.parquet
+438,8709,CHN,China,Shanxi,113.5847348,37.86718697,60,60,60,数量一致,park_global_2025/parks_438.parquet
+441,6378,CHN,China,Sichuan,104.0515727,30.68061785,1407,1407,1407,数量一致,park_global_2025/parks_441.parquet
+444,6664,CHN,China,Sichuan,104.7091907,31.46710992,36,36,36,数量一致,park_global_2025/parks_444.parquet
+450,7943,CHN,China,Sichuan,106.0907322,30.79761344,29,29,29,数量一致,park_global_2025/parks_450.parquet
+452,1919,TWN,Taiwan,"Kaohsiung, Tainan, Taiwan",120.291477,22.82092679,1406,1406,1406,数量一致,park_global_2025/parks_452.parquet
+457,906,TWN,Taiwan,"Taichung, Taiwan",120.5828433,24.10915943,1144,1144,1144,数量一致,park_global_2025/parks_457.parquet
+458,501,TWN,Taiwan,"Kaohsiung, Taipei, Taiwan",120.9734909,24.80704417,553,553,553,数量一致,park_global_2025/parks_458.parquet
+459,1556,TWN,Taiwan,"New Taipei, Taipei, Taiwan",121.3540509,25.0115768,2711,2711,2711,数量一致,park_global_2025/parks_459.parquet
+460,2163,TWN,Taiwan,Taiwan,121.7634061,24.71516015,96,96,96,数量一致,park_global_2025/parks_460.parquet
+461,9175,CHN,China,Tianjin,116.9550632,38.94169571,11,11,11,数量一致,park_global_2025/parks_461.parquet
+462,9127,CHN,China,"Hebei, Tianjin",117.2831088,39.10792961,999,999,999,数量一致,park_global_2025/parks_462.parquet
+465,9739,CHN,China,"Hebei, Tianjin",117.3174347,38.63573679,3,3,3,数量一致,park_global_2025/parks_465.parquet
+466,9013,CHN,China,Tianjin,117.4020596,39.99739831,9,9,9,数量一致,park_global_2025/parks_466.parquet
+470,163,CHN,China,Xinjiang Uygur,76.01055605,39.45770528,24,24,24,数量一致,park_global_2025/parks_470.parquet
+471,2231,CHN,China,Xinjiang Uygur,79.93145277,37.11872091,29,29,29,数量一致,park_global_2025/parks_471.parquet
+472,1444,CHN,China,Xinjiang Uygur,80.26864587,41.18414953,24,24,24,数量一致,park_global_2025/parks_472.parquet
+473,894,CHN,China,Xinjiang Uygur,81.33260406,43.93194644,27,27,27,数量一致,park_global_2025/parks_473.parquet
+476,1908,CHN,China,Xinjiang Uygur,84.87201893,44.38569584,31,31,31,数量一致,park_global_2025/parks_476.parquet
+477,1544,CHN,China,Xinjiang Uygur,84.96037456,45.59266714,19,19,19,数量一致,park_global_2025/parks_477.parquet
+478,2310,CHN,China,Xinjiang Uygur,86.06075198,44.31409965,20,20,20,数量一致,park_global_2025/parks_478.parquet
+480,2659,CHN,China,Xinjiang Uygur,87.48604046,43.8857913,208,208,208,数量一致,park_global_2025/parks_480.parquet
+486,8169,CHN,China,Yunnan,102.5301344,24.36604702,16,16,16,数量一致,park_global_2025/parks_486.parquet
+488,8013,CHN,China,Yunnan,102.7765462,24.96211575,230,230,230,数量一致,park_global_2025/parks_488.parquet
+490,8485,CHN,China,Yunnan,103.7965765,25.52328603,17,17,17,数量一致,park_global_2025/parks_490.parquet
+491,11279,CHN,China,Zhejiang,118.90775,28.93654349,11,11,11,数量一致,park_global_2025/parks_491.parquet
+492,11233,CHN,China,Zhejiang,119.655933,30.63749266,2,2,2,数量一致,park_global_2025/parks_492.parquet
+493,11379,CHN,China,Zhejiang,119.6307689,29.1007655,130,130,130,数量一致,park_global_2025/parks_493.parquet
+494,11259,CHN,China,"Jiangsu, Zhejiang",120.0390959,30.92038255,57,57,57,数量一致,park_global_2025/parks_494.parquet
+495,11439,CHN,China,Zhejiang,120.0822941,29.2921553,85,85,85,数量一致,park_global_2025/parks_495.parquet
+496,11487,CHN,China,Zhejiang,120.0608354,28.92369024,13,13,13,数量一致,park_global_2025/parks_496.parquet
+497,11409,CHN,China,Zhejiang,120.2116238,29.71785931,15,15,15,数量一致,park_global_2025/parks_497.parquet
+500,11311,CHN,China,Zhejiang,120.3091717,30.45973387,778,778,778,数量一致,park_global_2025/parks_500.parquet
+501,11311,CHN,China,Zhejiang,120.4025865,30.12082219,322,322,322,数量一致,park_global_2025/parks_501.parquet
+502,11630,CHN,China,Zhejiang,120.6262849,27.78407417,130,130,130,数量一致,park_global_2025/parks_502.parquet
+504,11365,CHN,China,"Shanghai, Zhejiang",120.8802462,30.73791534,188,188,188,数量一致,park_global_2025/parks_504.parquet
+505,11653,CHN,China,Zhejiang,120.9323961,28.08020328,26,26,26,数量一致,park_global_2025/parks_505.parquet
+507,11489,CHN,China,Zhejiang,121.1959178,30.16658438,58,58,58,数量一致,park_global_2025/parks_507.parquet
+508,11665,CHN,China,Zhejiang,121.3963011,28.53338384,134,134,134,数量一致,park_global_2025/parks_508.parquet
+510,11673,CHN,China,Zhejiang,121.5011923,28.73470742,,19,,缺空间文件,
+511,11563,CHN,China,Zhejiang,121.5861441,29.8751054,1452,1452,1452,数量一致,park_global_2025/parks_511.parquet
+516,3397,DZA,Algeria,"Alger, Boumerd猫s",3.134968563,36.7277628,380,380,380,数量一致,park_global_2025/parks_516.parquet
+520,5648,DZA,Algeria,"Annaba, El Tarf",7.731682238,36.84219591,10,10,10,数量一致,park_global_2025/parks_520.parquet
+521,945,DZA,Algeria,Oran,-0.60066455,35.68679749,39,39,39,数量一致,park_global_2025/parks_521.parquet
+522,1082,AGO,Angola,Luanda,13.31201517,-8.882762957,53,53,53,数量一致,park_global_2025/parks_522.parquet
+525,4666,ARG,Argentina,Buenos Aires,-57.97047824,-34.92167187,239,239,239,数量一致,park_global_2025/parks_525.parquet
+526,4443,ARG,Argentina,"Buenos Aires, Ciudad de Buenos Aires",-58.53761222,-34.64538313,4414,4414,4414,数量一致,park_global_2025/parks_526.parquet
+528,3547,ARG,Argentina,Santa Fe,-60.6854658,-32.92962892,616,616,616,数量一致,park_global_2025/parks_528.parquet
+529,2335,ARG,Argentina,C贸rdoba,-64.1999883,-31.4010171,1176,1176,1176,数量一致,park_global_2025/parks_529.parquet
+530,1476,ARG,Argentina,Tucum谩n,-65.21258534,-26.82487389,286,286,286,数量一致,park_global_2025/parks_530.parquet
+532,29,ARG,Argentina,San Juan,-68.56282751,-31.53539404,1044,1044,1044,数量一致,park_global_2025/parks_532.parquet
+533,214,ARG,Argentina,Mendoza,-68.8260715,-32.92417783,751,751,751,数量一致,park_global_2025/parks_533.parquet
+534,312,ARM,Armenia,"Ararat, Armavir, Erevan, Kotayk",44.51473384,40.18497675,267,267,267,数量一致,park_global_2025/parks_534.parquet
+536,498,AUS,Australia,Western Australia,115.8613912,-32.00379889,4003,4003,4003,数量一致,park_global_2025/parks_536.parquet
+538,1029,AUS,Australia,South Australia,138.5956649,-34.90387141,1911,1911,1911,数量一致,park_global_2025/parks_538.parquet
+542,1747,AUS,Australia,Victoria,145.0372275,-37.84512658,7540,7540,7540,数量一致,park_global_2025/parks_542.parquet
+544,2540,AUS,Australia,Queensland,146.7709268,-19.29260171,188,188,188,数量一致,park_global_2025/parks_544.parquet
+545,1922,AUS,Australia,Australian Capital Territory,149.0938812,-35.37648072,452,452,452,数量一致,park_global_2025/parks_545.parquet
+546,1922,AUS,Australia,Australian Capital Territory,149.0962046,-35.21944329,645,645,645,数量一致,park_global_2025/parks_546.parquet
+551,2166,AUS,Australia,New South Wales,151.0061834,-33.85361828,4917,4917,4917,数量一致,park_global_2025/parks_551.parquet
+553,2399,AUS,Australia,New South Wales,151.682664,-32.93823374,366,366,366,数量一致,park_global_2025/parks_553.parquet
+555,2734,AUS,Australia,Queensland,153.0343979,-27.49228328,4596,4596,4596,数量一致,park_global_2025/parks_555.parquet
+557,2798,AUS,Australia,"New South Wales, Queensland",153.3869634,-27.99782119,1576,1576,1576,数量一致,park_global_2025/parks_557.parquet
+560,1081,AUT,Austria,"Nieder?sterreich, Wien",16.37648542,48.18306494,2330,2330,2330,数量一致,park_global_2025/parks_560.parquet
+562,2062,AZE,Azerbaijan,Absheron,49.71730854,40.56659583,240,240,240,数量一致,park_global_2025/parks_562.parquet
+563,2221,AZE,Azerbaijan,Absheron,49.93257235,40.44414948,1068,1068,1068,数量一致,park_global_2025/parks_563.parquet
+565,152,BHR,Bahrain,"Capital, Central, Northern, Southern",50.5355473,26.15955988,25,25,25,数量一致,park_global_2025/parks_565.parquet
+566,6090,BGD,Bangladesh,Dhaka,90.43797163,23.72117482,180,180,180,数量一致,park_global_2025/parks_566.parquet
+569,724,BLR,Belarus,Minsk,27.60031244,53.89368558,352,352,352,数量一致,park_global_2025/parks_569.parquet
+573,280,BLR,Belarus,"Brest, Lublin",23.71861331,52.09794202,61,61,61,数量一致,park_global_2025/parks_573.parquet
+576,549,BEL,Belgium,"Vlaanderen, Wallonie, Nord-Pas-de-Calais",3.248971499,50.84911273,529,529,529,数量一致,park_global_2025/parks_576.parquet
+578,689,BEL,Belgium,"Vlaanderen, Zeeland",3.745553572,51.07726272,554,554,554,数量一致,park_global_2025/parks_578.parquet
+580,1069,BEL,Belgium,Vlaanderen,4.391125289,51.18993826,1188,1188,1188,数量一致,park_global_2025/parks_580.parquet
+581,1393,BEL,Belgium,Wallonie,4.452664312,50.42824548,121,121,121,数量一致,park_global_2025/parks_581.parquet
+582,1290,BEL,Belgium,"Bruxelles, Vlaanderen, Wallonie",4.370791476,50.8559311,1167,1167,1167,数量一致,park_global_2025/parks_582.parquet
+584,1778,BEL,Belgium,"Vlaanderen, Wallonie",5.557649854,50.64701149,196,196,196,数量一致,park_global_2025/parks_584.parquet
+585,1588,BEN,Benin,"Atlantique, Littoral, Ou茅m茅",2.381235563,6.395904075,46,46,46,数量一致,park_global_2025/parks_585.parquet
+587,1375,BOL,Bolivia,Santa Cruz,-63.16701676,-17.7912622,694,694,694,数量一致,park_global_2025/parks_587.parquet
+589,666,BOL,Bolivia,Cochabamba,-66.1721696,-17.40913493,1113,1113,1113,数量一致,park_global_2025/parks_589.parquet
+591,212,BOL,Bolivia,La Paz,-68.17412181,-16.51846153,1235,1235,1235,数量一致,park_global_2025/parks_591.parquet
+592,591,BWA,Botswana,"Gaborone, Kweneng, South-East",25.90634738,-24.64191511,24,24,24,数量一致,park_global_2025/parks_592.parquet
+593,8403,BRA,Brazil,Para铆ba,-34.87717977,-7.141838996,290,290,290,数量一致,park_global_2025/parks_593.parquet
+594,8388,BRA,Brazil,Pernambuco,-34.91741077,-8.04954689,1260,1260,1260,数量一致,park_global_2025/parks_594.parquet
+599,8238,BRA,Brazil,Bahia,-38.4248203,-12.92696124,696,696,696,数量一致,park_global_2025/parks_599.parquet
+600,8154,BRA,Brazil,Cear谩,-38.55315113,-3.794512276,715,715,715,数量一致,park_global_2025/parks_600.parquet
+602,8124,BRA,Brazil,Esp铆rito Santo,-40.25598871,-20.21290588,183,183,183,数量一致,park_global_2025/parks_602.parquet
+603,8100,BRA,Brazil,Esp铆rito Santo,-40.36822233,-20.33829293,202,202,202,数量一致,park_global_2025/parks_603.parquet
+604,7981,BRA,Brazil,"Bahia, Pernambuco",-40.50677193,-9.419750995,282,282,282,数量一致,park_global_2025/parks_604.parquet
+606,7652,BRA,Brazil,"Maranh?o, Piau铆",-42.78752545,-5.104810909,373,373,373,数量一致,park_global_2025/parks_606.parquet
+607,7890,BRA,Brazil,Rio de Janeiro,-43.02787064,-22.83717856,167,167,167,数量一致,park_global_2025/parks_607.parquet
+608,7799,BRA,Brazil,Rio de Janeiro,-43.403446,-22.82771638,2107,2107,2107,数量一致,park_global_2025/parks_608.parquet
+611,7676,BRA,Brazil,Minas Gerais,-44.00727769,-19.90202578,1127,1127,1127,数量一致,park_global_2025/parks_611.parquet
+615,7470,BRA,Brazil,S?o Paulo,-45.89867886,-23.23508586,686,686,686,数量一致,park_global_2025/parks_615.parquet
+617,7277,BRA,Brazil,S?o Paulo,-46.5908547,-23.56274753,7535,7535,7535,数量一致,park_global_2025/parks_617.parquet
+619,7255,BRA,Brazil,S?o Paulo,-46.90483923,-23.18405276,578,578,578,数量一致,park_global_2025/parks_619.parquet
+621,7078,BRA,Brazil,S?o Paulo,-47.15303029,-22.87509402,1706,1706,1706,数量一致,park_global_2025/parks_621.parquet
+622,7052,BRA,Brazil,S?o Paulo,-47.45709957,-23.48739365,1469,1469,1469,数量一致,park_global_2025/parks_622.parquet
+626,6593,BRA,Brazil,S?o Paulo,-47.80093561,-21.17245669,382,382,382,数量一致,park_global_2025/parks_626.parquet
+627,5855,BRA,Brazil,Distrito Federal,-48.01683692,-15.838207,944,944,944,数量一致,park_global_2025/parks_627.parquet
+631,6115,BRA,Brazil,Minas Gerais,-48.27950146,-18.91504425,199,199,199,数量一致,park_global_2025/parks_631.parquet
+632,4593,BRA,Brazil,Par谩,-48.4418144,-1.389563498,263,263,263,数量一致,park_global_2025/parks_632.parquet
+633,6961,BRA,Brazil,Santa Catarina,-48.65338419,-27.60499193,180,180,180,数量一致,park_global_2025/parks_633.parquet
+635,6668,BRA,Brazil,Santa Catarina,-48.83499692,-26.30260523,107,107,107,数量一致,park_global_2025/parks_635.parquet
+640,6350,BRA,Brazil,Paran谩,-49.2734355,-25.46437963,1202,1202,1202,数量一致,park_global_2025/parks_640.parquet
+641,4945,BRA,Brazil,Goi谩s,-49.28750406,-16.71598596,812,812,812,数量一致,park_global_2025/parks_641.parquet
+643,6698,BRA,Brazil,Santa Catarina,-49.37746064,-28.70123215,134,134,134,数量一致,park_global_2025/parks_643.parquet
+647,5971,BRA,Brazil,Rio Grande do Sul,-51.12957737,-29.91874408,1310,1310,1310,数量一致,park_global_2025/parks_647.parquet
+648,4519,BRA,Brazil,Paran谩,-51.18198307,-23.30460225,256,256,256,数量一致,park_global_2025/parks_648.parquet
+649,5795,BRA,Brazil,Rio Grande do Sul,-51.17974893,-29.16084393,106,106,106,数量一致,park_global_2025/parks_649.parquet
+651,4056,BRA,Brazil,Paran谩,-51.9264251,-23.42252927,201,201,201,数量一致,park_global_2025/parks_651.parquet
+657,2618,BRA,Brazil,Mato Grosso do Sul,-54.61797751,-20.47598801,289,289,289,数量一致,park_global_2025/parks_657.parquet
+659,2258,BRA,Brazil,Mato Grosso,-56.08719308,-15.61068131,400,400,400,数量一致,park_global_2025/parks_659.parquet
+660,1377,BRA,Brazil,Amazonas,-59.99379231,-3.066950873,354,354,354,数量一致,park_global_2025/parks_660.parquet
+661,525,BRA,Brazil,Rond?nia,-63.84661371,-8.766128735,63,63,63,数量一致,park_global_2025/parks_661.parquet
+664,109,BGR,Bulgaria,"Grad Sofiya, Sofia",23.33179704,42.68634654,439,439,439,数量一致,park_global_2025/parks_664.parquet
+666,1487,BFA,Burkina Faso,Centre,-1.518659732,12.36117459,119,119,119,数量一致,park_global_2025/parks_666.parquet
+667,5029,MMR,Myanmar,Yangon,96.16451075,16.85314683,58,58,58,数量一致,park_global_2025/parks_667.parquet
+669,1741,KHM,Cambodia,"Kamp贸ng Sp?, Kandal, Phnom Penh",104.8661139,11.55130763,70,70,70,数量一致,park_global_2025/parks_669.parquet
+670,832,CMR,Cameroon,Littoral,9.746144598,4.048026215,15,15,15,数量一致,park_global_2025/parks_670.parquet
+671,2276,CMR,Cameroon,Centre,11.5176696,3.863414529,265,265,265,数量一致,park_global_2025/parks_671.parquet
+675,4012,CAN,Canada,Qu茅bec,-71.29078321,46.83529959,448,448,448,数量一致,park_global_2025/parks_675.parquet
+678,3700,CAN,Canada,Qu茅bec,-73.42307647,45.50673507,827,827,827,数量一致,park_global_2025/parks_678.parquet
+679,3700,CAN,Canada,Qu茅bec,-73.72791059,45.58058251,2314,2314,2314,数量一致,park_global_2025/parks_679.parquet
+680,3494,CAN,Canada,"Ontario, Qu茅bec",-75.71595939,45.385729,1262,1262,1262,数量一致,park_global_2025/parks_680.parquet
+683,2931,CAN,Canada,"Ontario, New York",-79.1864607,43.10548764,291,291,291,数量一致,park_global_2025/parks_683.parquet
+684,2869,CAN,Canada,Ontario,-79.5377996,43.66286041,5294,5294,5294,数量一致,park_global_2025/parks_684.parquet
+688,2408,CAN,Canada,Ontario,-80.43888712,43.42783588,671,671,671,数量一致,park_global_2025/parks_688.parquet
+689,-1,CAN,Canada,Ontario,-80.9953231,46.48893017,135,135,135,数量一致,park_global_2025/parks_689.parquet
+690,2255,CAN,Canada,Ontario,-81.24689664,42.98034018,260,260,260,数量一致,park_global_2025/parks_690.parquet
+693,2096,CAN,Canada,Ontario,-82.98388887,42.27845332,206,206,206,数量一致,park_global_2025/parks_693.parquet
+695,2013,CAN,Canada,Manitoba,-97.14595327,49.87969996,1011,1011,1011,数量一致,park_global_2025/parks_695.parquet
+696,1753,CAN,Canada,Saskatchewan,-104.606385,50.45427584,366,366,366,数量一致,park_global_2025/parks_696.parquet
+697,1841,CAN,Canada,Saskatchewan,-106.6467702,52.13400034,283,283,283,数量一致,park_global_2025/parks_697.parquet
+700,1564,CAN,Canada,Alberta,-113.5040991,53.51386527,1308,1308,1308,数量一致,park_global_2025/parks_700.parquet
+702,1262,CAN,Canada,Alberta,-114.0506455,51.04128227,2679,2679,2679,数量一致,park_global_2025/parks_702.parquet
+703,1034,CAN,Canada,British Columbia,-119.4348408,49.88417225,187,187,187,数量一致,park_global_2025/parks_703.parquet
+706,358,CAN,Canada,"British Columbia, Washington",-122.930921,49.18347387,1470,1470,1470,数量一致,park_global_2025/parks_706.parquet
+713,2334,CHL,Chile,Regi贸n Metropolitana de Santiago,-70.6608424,-33.47747228,4236,4236,4236,数量一致,park_global_2025/parks_713.parquet
+715,1162,CHL,Chile,Valpara铆so,-71.50682137,-33.02647307,373,373,373,数量一致,park_global_2025/parks_715.parquet
+718,3881,COL,Colombia,Cundinamarca,-74.11790807,4.638821631,3900,3900,3900,数量一致,park_global_2025/parks_718.parquet
+719,3968,COL,Colombia,Atl谩ntico,-74.80507832,10.9605336,458,458,458,数量一致,park_global_2025/parks_719.parquet
+721,2676,COL,Colombia,Antioquia,-75.5811722,6.244173044,865,865,865,数量一致,park_global_2025/parks_721.parquet
+723,1158,COL,Colombia,Valle del Cauca,-76.5146138,3.438442493,404,404,404,数量一致,park_global_2025/parks_723.parquet
+724,363,CRI,Costa Rica,"Alajuela, Cartago, Heredia, San Jos茅",-84.12352377,9.95619691,1906,1906,1906,数量一致,park_global_2025/parks_724.parquet
+727,419,HRV,Croatia,"Grad Zagreb, Zagreba?ka",15.98864381,45.80223578,422,422,422,数量一致,park_global_2025/parks_727.parquet
+729,367,CUB,Cuba,"Ciudad de la Habana, La Habana",-82.38021231,23.09257889,605,605,605,数量一致,park_global_2025/parks_729.parquet
+731,450,CYP,Cyprus,"Nicosia, Girne, Nicosia",33.35053714,35.15140384,298,298,298,数量一致,park_global_2025/parks_731.parquet
+732,560,CZE,Czech Republic,"Prague, St?edo?esky",14.43726895,50.07193509,12638,12638,12638,数量一致,park_global_2025/parks_732.parquet
+735,6321,COD,Democratic Republic of the Congo,Katanga,27.48604295,-11.65699341,14,14,14,数量一致,park_global_2025/parks_735.parquet
+736,1876,COD,Democratic Republic of the Congo,"Kinshasa City, Brazzaville, Pool",15.3142924,-4.386685559,65,65,65,数量一致,park_global_2025/parks_736.parquet
+742,698,DNK,Denmark,"Hovedstaden, Sj?lland",12.44562253,55.68361468,1696,1696,1696,数量一致,park_global_2025/parks_742.parquet
+743,1667,DOM,Dominican Republic,"Distrito Nacional, San Crist贸bal, Santo Domingo",-69.91907481,18.49425668,430,430,430,数量一致,park_global_2025/parks_743.parquet
+745,2544,ECU,Ecuador,Pichincha,-78.48132754,-0.177624009,944,944,944,数量一致,park_global_2025/parks_745.parquet
+749,792,ECU,Ecuador,Guayas,-79.9202083,-2.154195363,889,889,889,数量一致,park_global_2025/parks_749.parquet
+752,291,EGY,Egypt,"Al Buhayrah, Al Iskandariyah",29.88222759,31.13735312,214,214,214,数量一致,park_global_2025/parks_752.parquet
+754,4605,EGY,Egypt,"Al Jizah, Al Minufiyah, Al Qahirah, Al Qahirah, Al Qalyubiyah, Ash Sharqiyah",31.25258533,30.02860204,643,643,643,数量一致,park_global_2025/parks_754.parquet
+759,7132,EGY,Egypt,As Suways,32.52354076,30.02136234,44,44,44,数量一致,park_global_2025/parks_759.parquet
+760,916,SLV,El Salvador,"La Libertad, San Salvador",-89.18824511,13.70191971,359,359,359,数量一致,park_global_2025/parks_760.parquet
+763,5862,ETH,Ethiopia,"Addis Abeba, Oromia",38.755549,9.001772857,154,154,154,数量一致,park_global_2025/parks_763.parquet
+764,572,FIN,Finland,Southern Finland,24.91245513,60.24155983,1722,1722,1722,数量一致,park_global_2025/parks_764.parquet
+765,3232,FRA,France,Nord-Pas-de-Calais,2.929077167,50.43475559,291,291,291,数量一致,park_global_2025/parks_765.parquet
+767,3553,FRA,France,Languedoc-Roussillon,2.918338553,42.71300504,290,290,290,数量一致,park_global_2025/parks_767.parquet
+768,3449,BEL,Belgium,"Vlaanderen, Wallonie, Nord-Pas-de-Calais",3.100862343,50.65513598,781,781,781,数量一致,park_global_2025/parks_768.parquet
+770,3605,FRA,France,Auvergne,3.12615996,45.77961835,179,179,179,数量一致,park_global_2025/parks_770.parquet
+774,3801,FRA,France,Languedoc-Roussillon,3.886693249,43.61574025,413,413,413,数量一致,park_global_2025/parks_774.parquet
+778,3891,FRA,France,"Auvergne, Rh?ne-Alpes",4.33503238,45.46923423,170,170,170,数量一致,park_global_2025/parks_778.parquet
+779,3935,FRA,France,Languedoc-Roussillon,4.317756287,43.79871727,116,116,116,数量一致,park_global_2025/parks_779.parquet
+780,3978,FRA,France,Rh?ne-Alpes,4.86885467,45.73918863,1048,1048,1048,数量一致,park_global_2025/parks_780.parquet
+784,4020,FRA,France,"Languedoc-Roussillon, Provence-Alpes-C?te d'Azur",4.886443786,43.96567234,118,118,118,数量一致,park_global_2025/parks_784.parquet
+785,4182,FRA,France,Provence-Alpes-C?te d'Azur,5.34437281,43.40360463,416,416,416,数量一致,park_global_2025/parks_785.parquet
+786,4260,FRA,France,Rh?ne-Alpes,5.739884775,45.18732888,669,669,669,数量一致,park_global_2025/parks_786.parquet
+787,4450,FRA,France,Provence-Alpes-C?te d'Azur,5.971979889,43.12519796,259,259,259,数量一致,park_global_2025/parks_787.parquet
+789,4336,FRA,France,Lorraine,6.161205203,49.16128971,275,275,275,数量一致,park_global_2025/parks_789.parquet
+791,4710,FRA,France,Provence-Alpes-C?te d'Azur,6.695971181,43.38407369,42,42,42,数量一致,park_global_2025/parks_791.parquet
+793,4746,FRA,France,Provence-Alpes-C?te d'Azur,7.09159671,43.65335275,285,285,285,数量一致,park_global_2025/parks_793.parquet
+795,4782,FRA,France,"Alsace, Baden-W眉rttemberg",7.731475829,48.57825284,439,439,439,数量一致,park_global_2025/parks_795.parquet
+796,2110,FRA,France,Haute-Normandie,1.076714806,49.42202573,223,223,223,数量一致,park_global_2025/parks_796.parquet
+798,2268,FRA,France,Midi-Pyr茅n茅es,1.405045053,43.60103237,712,712,712,数量一致,park_global_2025/parks_798.parquet
+801,2625,FRA,France,Centre,1.909350507,47.89799241,266,266,266,数量一致,park_global_2025/parks_801.parquet
+803,2878,FRA,France,?le-de-France,2.35430981,48.83608649,5050,5050,5050,数量一致,park_global_2025/parks_803.parquet
+809,1285,FRA,France,Aquitaine,-0.595426256,44.84319471,784,784,784,数量一致,park_global_2025/parks_809.parquet
+811,818,FRA,France,Pays de la Loire,-1.55066549,47.22026564,388,388,388,数量一致,park_global_2025/parks_811.parquet
+813,414,GAB,Gabon,Estuaire,9.462499828,0.410554666,7,7,7,数量一致,park_global_2025/parks_813.parquet
+815,467,GEO,Georgia,"Kvemo Kartli, Mtskheta-Mtianeti, Tbilisi",44.80692472,41.73726003,613,613,613,数量一致,park_global_2025/parks_815.parquet
+817,1592,FRA,France,"Lorraine, Saarland",6.953876071,49.29369169,226,226,226,数量一致,park_global_2025/parks_817.parquet
+818,826,DEU,Germany,Nordrhein-Westfalen,6.771595867,51.22694576,530,530,530,数量一致,park_global_2025/parks_818.parquet
+819,1186,DEU,Germany,Nordrhein-Westfalen,6.951090966,50.97690208,383,383,383,数量一致,park_global_2025/parks_819.parquet
+820,1396,DEU,Germany,Nordrhein-Westfalen,7.069205603,50.78940648,497,497,497,数量一致,park_global_2025/parks_820.parquet
+821,693,DEU,Germany,Nordrhein-Westfalen,6.933153124,51.47944593,2336,2336,2336,数量一致,park_global_2025/parks_821.parquet
+822,1293,DEU,Germany,Nordrhein-Westfalen,7.114974041,51.22570053,229,229,229,数量一致,park_global_2025/parks_822.parquet
+825,1779,DEU,Germany,Nordrhein-Westfalen,7.453672714,51.52476117,335,335,335,数量一致,park_global_2025/parks_825.parquet
+828,3346,DEU,Germany,"Baden-W眉rttemberg, Hessen, Rheinland-Pfalz",8.465794569,49.47401558,511,511,511,数量一致,park_global_2025/parks_828.parquet
+830,3400,DEU,Germany,"Hessen, Rheinland-Pfalz",8.505968477,50.07477252,1153,1153,1153,数量一致,park_global_2025/parks_830.parquet
+833,3180,DEU,Germany,"Bremen, Niedersachsen",8.821662693,53.08363977,334,334,334,数量一致,park_global_2025/parks_833.parquet
+834,4022,DEU,Germany,Baden-W眉rttemberg,9.207836757,48.79992827,509,509,509,数量一致,park_global_2025/parks_834.parquet
+836,4064,DEU,Germany,Niedersachsen,9.747342075,52.38420633,829,829,829,数量一致,park_global_2025/parks_836.parquet
+837,4184,DEU,Germany,"Hamburg, Niedersachsen, Schleswig-Holstein",9.998304432,53.57292469,1627,1627,1627,数量一致,park_global_2025/parks_837.parquet
+841,4981,DEU,Germany,Bayern,11.04316559,49.45508642,209,209,209,数量一致,park_global_2025/parks_841.parquet
+843,5249,DEU,Germany,Bayern,11.55510818,48.14201569,1025,1025,1025,数量一致,park_global_2025/parks_843.parquet
+848,5304,DEU,Germany,Sachsen,12.37848684,51.34822382,660,660,660,数量一致,park_global_2025/parks_848.parquet
+850,5532,DEU,Germany,Sachsen,13.74106229,51.05449916,591,591,591,数量一致,park_global_2025/parks_850.parquet
+851,5483,DEU,Germany,"Berlin, Brandenburg",13.41517566,52.50111605,2737,2737,2737,数量一致,park_global_2025/parks_851.parquet
+852,3175,GHA,Ghana,"Central, Eastern, Greater Accra",-0.18735525,5.645864294,74,74,74,数量一致,park_global_2025/parks_852.parquet
+853,1284,GHA,Ghana,Ashanti,-1.615025687,6.698882083,7,7,7,数量一致,park_global_2025/parks_853.parquet
+856,585,GRC,Greece,Macedonia and Thrace,22.91993814,40.65144898,569,569,569,数量一致,park_global_2025/parks_856.parquet
+857,854,GRC,Greece,Attica,23.71840038,38.00462179,2700,2700,2700,数量一致,park_global_2025/parks_857.parquet
+859,2089,GTM,Guatemala,"Guatemala, Sacatep茅quez",-90.54011422,14.59904717,747,747,747,数量一致,park_global_2025/parks_859.parquet
+861,673,GIN,Guinea,"Conakry, Kindia",-13.56899548,9.649313567,35,35,35,数量一致,park_global_2025/parks_861.parquet
+862,1269,HTI,Haiti,Ouest,-72.297677,18.55980765,77,77,77,数量一致,park_global_2025/parks_862.parquet
+865,964,HUN,Hungary,"Budapest, Pest",19.09979441,47.48100971,1770,1770,1770,数量一致,park_global_2025/parks_865.parquet
+868,6143,IND,India,Gujarat,72.59157001,23.02931469,144,144,144,数量一致,park_global_2025/parks_868.parquet
+869,-1,IND,India,Gujarat,72.63497766,21.73261438,1,1,1,数量一致,park_global_2025/parks_869.parquet
+871,6913,IND,India,Gujarat,72.83776806,21.17750867,38,38,38,数量一致,park_global_2025/parks_871.parquet
+872,7599,IND,India,Maharashtra,72.92380066,19.11632007,1555,1555,1555,数量一致,park_global_2025/parks_872.parquet
+873,5315,IND,India,Rajasthan,73.02010066,26.28017072,26,26,26,数量一致,park_global_2025/parks_873.parquet
+876,7021,IND,India,Gujarat,73.18990313,22.30058573,26,26,26,数量一致,park_global_2025/parks_876.parquet
+879,8270,IND,India,Maharashtra,73.85567957,18.5775842,478,478,478,数量一致,park_global_2025/parks_879.parquet
+890,7687,IND,India,Rajasthan,75.80620298,26.88020018,286,286,286,数量一致,park_global_2025/parks_890.parquet
+891,8234,IND,India,Rajasthan,75.85602283,25.16997802,155,155,155,数量一致,park_global_2025/parks_891.parquet
+892,6229,IND,India,Punjab,75.86640494,30.89338243,241,241,241,数量一致,park_global_2025/parks_892.parquet
+893,8565,IND,India,Madhya Pradesh,75.87022949,22.72276537,506,506,506,数量一致,park_global_2025/parks_893.parquet
+895,9386,IND,India,Kerala,76.31809127,10.02083485,59,59,59,数量一致,park_global_2025/parks_895.parquet
+898,7711,IND,India,Haryana,76.62249976,28.88278774,69,69,69,数量一致,park_global_2025/parks_898.parquet
+899,9390,IND,India,Karnataka,76.63389791,12.31797702,176,176,176,数量一致,park_global_2025/parks_899.parquet
+900,7151,IND,India,"Chandigarh, Haryana, Punjab",76.77433462,30.69453462,1468,1468,1468,数量一致,park_global_2025/parks_900.parquet
+906,7963,IND,India,"Haryana, NCT of Delhi, Uttar Pradesh",77.23483202,28.59567734,6104,6104,6104,数量一致,park_global_2025/parks_906.parquet
+908,9510,IND,India,Tamil Nadu,77.00346758,11.02131477,72,72,72,数量一致,park_global_2025/parks_908.parquet
+909,9620,IND,India,Tamil Nadu,77.33104326,11.10364004,2,2,2,数量一致,park_global_2025/parks_909.parquet
+910,8886,IND,India,Madhya Pradesh,77.43645782,23.2334178,161,161,161,数量一致,park_global_2025/parks_910.parquet
+911,9558,IND,India,"Karnataka, Tamil Nadu",77.62517159,12.95550528,1839,1839,1839,数量一致,park_global_2025/parks_911.parquet
+912,8556,IND,India,Uttar Pradesh,77.67294957,27.49756071,43,43,43,数量一致,park_global_2025/parks_912.parquet
+914,8305,IND,India,Uttar Pradesh,77.69464727,28.98164271,131,131,131,数量一致,park_global_2025/parks_914.parquet
+915,8660,IND,India,Uttar Pradesh,77.99897394,27.1854573,144,144,144,数量一致,park_global_2025/parks_915.parquet
+916,8626,IND,India,Uttar Pradesh,78.08053624,27.89727037,28,28,28,数量一致,park_global_2025/parks_916.parquet
+917,9800,IND,India,Tamil Nadu,78.14135825,11.66108449,3,3,3,数量一致,park_global_2025/parks_917.parquet
+920,8806,IND,India,Madhya Pradesh,78.21614924,26.23352552,29,29,29,数量一致,park_global_2025/parks_920.parquet
+921,9524,IND,India,Telangana,78.46042689,17.4299197,1117,1117,1117,数量一致,park_global_2025/parks_921.parquet
+924,9410,IND,India,Maharashtra,79.08788792,21.14291159,136,136,136,数量一致,park_global_2025/parks_924.parquet
+926,10244,IND,India,Tamil Nadu,79.48186826,11.55955217,5,5,5,数量一致,park_global_2025/parks_926.parquet
+928,9244,IND,India,Uttar Pradesh,80.29109132,26.4403227,79,79,79,数量一致,park_global_2025/parks_928.parquet
+929,10300,IND,India,Tamil Nadu,80.18451672,13.0422661,476,476,476,数量一致,park_global_2025/parks_929.parquet
+932,9346,IND,India,Uttar Pradesh,80.94617169,26.84541044,1420,1420,1420,数量一致,park_global_2025/parks_932.parquet
+934,10074,IND,India,Chhattisgarh,81.63358899,21.26746987,50,50,50,数量一致,park_global_2025/parks_934.parquet
+935,9714,IND,India,Uttar Pradesh,81.832361,25.4283831,109,109,109,数量一致,park_global_2025/parks_935.parquet
+941,11352,IND,India,West Bengal,88.36307054,22.63241838,1005,1005,1005,数量一致,park_global_2025/parks_941.parquet
+942,1646,IDN,Indonesia,Sumatera Utara,98.67375375,3.59722467,81,81,81,数量一致,park_global_2025/parks_942.parquet
+944,3586,IDN,Indonesia,Riau,101.4314919,0.491907763,80,80,80,数量一致,park_global_2025/parks_944.parquet
+945,4509,IDN,Indonesia,Jambi,103.605047,-1.625294188,16,16,16,数量一致,park_global_2025/parks_945.parquet
+947,4968,IDN,Indonesia,Sumatera Selatan,104.7410894,-2.957617714,40,40,40,数量一致,park_global_2025/parks_947.parquet
+949,5472,IDN,Indonesia,"Banten, Jakarta Raya, Jawa Barat",106.8727828,-6.28774777,1764,1764,1764,数量一致,park_global_2025/parks_949.parquet
+950,5748,IDN,Indonesia,Jawa Barat,107.61184,-6.930784262,497,497,497,数量一致,park_global_2025/parks_950.parquet
+952,6845,IDN,Indonesia,Yogyakarta,110.3806687,-7.787831637,401,401,401,数量一致,park_global_2025/parks_952.parquet
+953,6785,IDN,Indonesia,Jawa Tengah,110.4249028,-7.01520053,226,226,226,数量一致,park_global_2025/parks_953.parquet
+955,7468,IDN,Indonesia,Jawa Timur,112.6365104,-7.955602666,73,73,73,数量一致,park_global_2025/parks_955.parquet
+956,7459,IDN,Indonesia,Jawa Timur,112.6810134,-7.381377167,325,325,325,数量一致,park_global_2025/parks_956.parquet
+958,7783,IDN,Indonesia,Bali,115.2054528,-8.6877989,49,49,49,数量一致,park_global_2025/parks_958.parquet
+962,7958,IDN,Indonesia,Kalimantan Timur,117.1464626,-0.492960018,22,22,22,数量一致,park_global_2025/parks_962.parquet
+964,8035,IDN,Indonesia,Sulawesi Selatan,119.4653983,-5.151065825,220,220,220,数量一致,park_global_2025/parks_964.parquet
+969,4464,IRN,Iran,"Khuzestan, Al-Basrah",48.23622941,30.38643925,105,105,105,数量一致,park_global_2025/parks_969.parquet
+971,4538,IRN,Iran,Khuzestan,48.69419278,31.32958815,210,210,210,数量一致,park_global_2025/parks_971.parquet
+974,5174,IRN,Iran,"Alborz, Tehran",51.28153459,35.7195112,3076,3076,3076,数量一致,park_global_2025/parks_974.parquet
+976,5720,IRN,Iran,Esfahan,51.65093351,32.66911336,661,661,661,数量一致,park_global_2025/parks_976.parquet
+977,6141,IRN,Iran,Fars,52.54005737,29.6015168,374,374,374,数量一致,park_global_2025/parks_977.parquet
+980,6897,IRN,Iran,Razavi Khorasan,59.57724443,36.31519568,610,610,610,数量一致,park_global_2025/parks_980.parquet
+981,876,IRQ,Iraq,Dihok,42.96512644,36.85827872,263,263,263,数量一致,park_global_2025/parks_981.parquet
+982,1530,IRQ,Iraq,Ninawa,43.15201258,36.35293819,60,60,60,数量一致,park_global_2025/parks_982.parquet
+983,2448,IRQ,Iraq,Arbil,44.04442238,36.18517311,521,521,521,数量一致,park_global_2025/parks_983.parquet
+985,2839,IRQ,Iraq,At-Ta'mim,44.37770515,35.4460763,83,83,83,数量一致,park_global_2025/parks_985.parquet
+987,3307,IRQ,Iraq,"Al-Anbar, Babil, Baghdad, Diyala",44.40175235,33.32859944,174,174,174,数量一致,park_global_2025/parks_987.parquet
+988,3905,IRQ,Iraq,As-Sulaymaniyah,45.41325649,35.56126338,287,287,287,数量一致,park_global_2025/parks_988.parquet
+989,4684,IRQ,Iraq,Wasit,45.80120735,32.52288892,25,25,25,数量一致,park_global_2025/parks_989.parquet
+990,4684,IRQ,Iraq,Wasit,45.66812131,32.49782536,,83,,缺空间文件,
+991,5021,IRQ,Iraq,Maysan,47.12484996,31.82410561,25,25,25,数量一致,park_global_2025/parks_991.parquet
+994,5201,IRQ,Iraq,Al-Basrah,47.74091196,30.50238812,72,72,72,数量一致,park_global_2025/parks_994.parquet
+996,349,IRL,Ireland,"Dublin, Meath",-6.288329432,53.34189642,698,698,698,数量一致,park_global_2025/parks_996.parquet
+997,1798,ISR,Israel,HaDarom,34.80613943,31.2732728,814,814,814,数量一致,park_global_2025/parks_997.parquet
+998,457,ISR,Israel,"HaMerkaz, Tel Aviv",34.8317367,32.03954552,3337,3337,3337,数量一致,park_global_2025/parks_998.parquet
+1000,601,ISR,Israel,"Haifa, HaZafon",35.03544565,32.8199582,454,454,454,数量一致,park_global_2025/parks_1000.parquet
+1001,70,ITA,Italy,Piemonte,7.642935341,45.07286591,938,938,938,数量一致,park_global_2025/parks_1001.parquet
+1003,1870,ITA,Italy,Sardegna,9.14623482,39.25870599,445,445,445,数量一致,park_global_2025/parks_1003.parquet
+1004,1498,ITA,Italy,Lombardia,9.124526007,45.57265999,3778,3778,3778,数量一致,park_global_2025/parks_1004.parquet
+1005,1782,ITA,Italy,Lombardia,9.687996935,45.66758755,695,695,695,数量一致,park_global_2025/parks_1005.parquet
+1007,2195,ITA,Italy,Lombardia,10.19551701,45.54001445,522,522,522,数量一致,park_global_2025/parks_1007.parquet
+1008,3005,ITA,Italy,Toscana,11.11816787,43.83877704,865,865,865,数量一致,park_global_2025/parks_1008.parquet
+1010,3065,ITA,Italy,Emilia-Romagna,11.33868451,44.51445228,602,602,602,数量一致,park_global_2025/parks_1010.parquet
+1014,3347,ITA,Italy,Veneto,12.0242865,45.44970871,954,954,954,数量一致,park_global_2025/parks_1014.parquet
+1016,3938,ITA,Italy,Lazio,12.49649631,41.85457911,1513,1513,1513,数量一致,park_global_2025/parks_1016.parquet
+1017,4106,ITA,Italy,Lazio,12.6045945,41.55578935,176,176,176,数量一致,park_global_2025/parks_1017.parquet
+1018,4262,ITA,Italy,Sicily,12.54288563,37.89345,35,35,35,数量一致,park_global_2025/parks_1018.parquet
+1021,4376,ITA,Italy,Sicily,13.32613483,38.12292939,166,166,166,数量一致,park_global_2025/parks_1021.parquet
+1024,-1,ITA,Italy,Sicily,13.60575927,37.31622496,44,44,44,数量一致,park_global_2025/parks_1024.parquet
+1026,4490,ITA,Italy,Campania,14.43049049,40.859538,2440,2440,2440,数量一致,park_global_2025/parks_1026.parquet
+1028,4452,ITA,Italy,Abruzzo,14.15356974,42.43155246,404,404,404,数量一致,park_global_2025/parks_1028.parquet
+1030,-1,ITA,Italy,Sicily,14.51941513,36.95083345,6,6,6,数量一致,park_global_2025/parks_1030.parquet
+1032,4820,ITA,Italy,Sicily,15.05054802,37.55117332,81,81,81,数量一致,park_global_2025/parks_1032.parquet
+1034,5194,ITA,Italy,Apulia,16.84811425,41.102563,128,128,128,数量一致,park_global_2025/parks_1034.parquet
+1035,795,JAM,Jamaica,"Kingston, Saint Andrew, Saint Catherine",-76.81613523,18.00439123,88,88,88,数量一致,park_global_2025/parks_1035.parquet
+1038,907,JPN,Japan,Fukuoka,130.4383522,33.58744727,1035,1035,1035,数量一致,park_global_2025/parks_1038.parquet
+1040,2732,JPN,Japan,Kumamoto,130.7353592,32.80681553,310,310,310,数量一致,park_global_2025/parks_1040.parquet
+1041,1027,JPN,Japan,Fukuoka,130.8220954,33.85256785,786,786,786,数量一致,park_global_2025/parks_1041.parquet
+1043,2921,JPN,Japan,Hiroshima,132.4417345,34.39378739,649,649,649,数量一致,park_global_2025/parks_1043.parquet
+1044,3642,JPN,Japan,Ehime,132.7553464,33.82299366,146,146,146,数量一致,park_global_2025/parks_1044.parquet
+1048,3921,JPN,Japan,Okayama,133.9295126,34.6450876,229,229,229,数量一致,park_global_2025/parks_1048.parquet
+1050,4285,JPN,Japan,Hy艒go,134.8166123,34.75332741,1087,1087,1087,数量一致,park_global_2025/parks_1050.parquet
+1052,4399,JPN,Japan,"Hy艒go, Kyoto, Osaka, Shiga",135.5362873,34.71036337,8228,8228,8228,数量一致,park_global_2025/parks_1052.parquet
+1054,5125,JPN,Japan,"Kyoto, Nara, Osaka",135.767147,34.59364232,544,544,544,数量一致,park_global_2025/parks_1054.parquet
+1058,5213,JPN,Japan,Mie,136.6341571,34.99659458,373,373,373,数量一致,park_global_2025/parks_1058.parquet
+1059,4323,JPN,Japan,Ishikawa,136.620039,36.56265396,577,577,577,数量一致,park_global_2025/parks_1059.parquet
+1060,5213,JPN,Japan,"Aichi, Gifu",136.9194929,35.14541987,5255,5255,5255,数量一致,park_global_2025/parks_1060.parquet
+1063,5707,JPN,Japan,Aichi,137.3819281,34.77678698,308,308,308,数量一致,park_global_2025/parks_1063.parquet
+1064,5831,JPN,Japan,Shizuoka,137.750739,34.72759367,347,347,347,数量一致,park_global_2025/parks_1064.parquet
+1066,5986,JPN,Japan,Shizuoka,138.2663418,34.82765471,144,144,144,数量一致,park_global_2025/parks_1066.parquet
+1068,6040,JPN,Japan,Shizuoka,138.425517,34.98874532,315,315,315,数量一致,park_global_2025/parks_1068.parquet
+1069,5770,JPN,Japan,Yamanashi,138.5374477,35.63243395,148,148,148,数量一致,park_global_2025/parks_1069.parquet
+1074,5685,JPN,Japan,"Gunma, Saitama",139.1070261,36.33285729,780,780,780,数量一致,park_global_2025/parks_1074.parquet
+1075,4907,JPN,Japan,Niigata,139.0463983,37.88043318,524,524,524,数量一致,park_global_2025/parks_1075.parquet
+1077,5929,JPN,Japan,"Chiba, Ibaraki, Kanagawa, Saitama, Tokyo",139.6429742,35.69625643,19395,19395,19395,数量一致,park_global_2025/parks_1077.parquet
+1090,5500,JPN,Japan,Miyagi,140.9157954,38.25095812,1955,1955,1955,数量一致,park_global_2025/parks_1090.parquet
+1094,351,JPN,Japan,Hokkaido,141.3764945,43.07250831,2685,2685,2685,数量一致,park_global_2025/parks_1094.parquet
+1100,131,JOR,Jordan,"Aqaba, Al Jawf",35.04686853,29.4886139,158,158,158,数量一致,park_global_2025/parks_1100.parquet
+1102,606,JOR,Jordan,Irbid,35.86217564,32.54280684,12,12,12,数量一致,park_global_2025/parks_1102.parquet
+1104,992,JOR,Jordan,"Amman, Balqa, Mafraq, Zarqa",35.97775675,31.9643426,127,127,127,数量一致,park_global_2025/parks_1104.parquet
+1108,315,KAZ,Kazakhstan,Atyrau,51.90794923,47.11057472,55,55,55,数量一致,park_global_2025/parks_1108.parquet
+1109,755,KAZ,Kazakhstan,Aqt?be,57.18546616,50.2914669,69,69,69,数量一致,park_global_2025/parks_1109.parquet
+1112,2306,KAZ,Kazakhstan,South Kazakhstan,69.60673854,42.33418853,32,32,32,数量一致,park_global_2025/parks_1112.parquet
+1113,2592,KAZ,Kazakhstan,Zhambyl,71.37509046,42.89441303,12,12,12,数量一致,park_global_2025/parks_1113.parquet
+1114,1634,KAZ,Kazakhstan,Aqmola,71.44499411,51.15820771,190,190,190,数量一致,park_global_2025/parks_1114.parquet
+1116,1986,KAZ,Kazakhstan,Pavlodar,75.39424917,51.69741916,8,8,8,数量一致,park_global_2025/parks_1116.parquet
+1118,2147,KAZ,Kazakhstan,Pavlodar,76.98068908,52.29893845,41,41,41,数量一致,park_global_2025/parks_1118.parquet
+1119,2847,KAZ,Kazakhstan,Almaty,76.89778306,43.27723369,147,147,147,数量一致,park_global_2025/parks_1119.parquet
+1121,2720,KAZ,Kazakhstan,East Kazakhstan,80.24229384,50.40028609,51,51,51,数量一致,park_global_2025/parks_1121.parquet
+1122,2784,KAZ,Kazakhstan,East Kazakhstan,82.6350484,49.9597563,15,15,15,数量一致,park_global_2025/parks_1122.parquet
+1123,1717,KEN,Kenya,"Kiambu, Machakos, Nairobi",36.85989594,-1.278811276,57,57,57,数量一致,park_global_2025/parks_1123.parquet
+1124,3739,PRK,North Korea,P'y?ngyang,125.7433608,39.0200922,73,73,73,数量一致,park_global_2025/parks_1124.parquet
+1125,2667,KOR,South Korea,"Gwangju, Jeollanam-do",126.8574312,35.16418422,759,759,759,数量一致,park_global_2025/parks_1125.parquet
+1126,348,KOR,South Korea,"Gyeonggi-do, Incheon, Seoul",126.9109309,37.47610592,6797,6797,6797,数量一致,park_global_2025/parks_1126.parquet
+1130,2241,KOR,South Korea,"Chungcheongbuk-do, Daejeon, Sejong",127.3907257,36.35704221,643,643,643,数量一致,park_global_2025/parks_1130.parquet
+1132,2920,KOR,South Korea,"Daegu, Gyeongsangbuk-do",128.5815588,35.86530702,540,540,540,数量一致,park_global_2025/parks_1132.parquet
+1135,3920,KOR,South Korea,"Busan, Gyeongsangnam-do, Incheon",129.0579024,35.15709907,342,342,342,数量一致,park_global_2025/parks_1135.parquet
+1136,3831,KOR,South Korea,Ulsan,129.3404875,35.514254,251,251,251,数量一致,park_global_2025/parks_1136.parquet
+1138,475,KWT,Kuwait,"Al Ahmadi, Al Farwaniyah, Al Jahrah, Al Kuwayt, Hawalli, Mubarak Al-Kabeer",47.99164217,29.25124741,131,131,131,数量一致,park_global_2025/parks_1138.parquet
+1140,764,KGZ,Kyrgyzstan,"Bi?kek, Ch眉y",74.58778557,42.87132785,115,115,115,数量一致,park_global_2025/parks_1140.parquet
+1142,102,LVA,Latvia,Riga,24.12308864,56.95490496,116,116,116,数量一致,park_global_2025/parks_1142.parquet
+1143,458,LBN,Lebanon,"Beirut, Mount Lebanon",35.56120183,33.90650246,153,153,153,数量一致,park_global_2025/parks_1143.parquet
+1146,50,LBR,Liberia,"Margibi, Montserrado",-10.70908746,6.301895129,,28,,缺空间文件,
+1147,81,LBY,Libya,"An Nuqat al Khams, Az Zawiyah",12.63314859,32.76782391,24,24,24,数量一致,park_global_2025/parks_1147.parquet
+1148,258,LBY,Libya,"Al Jifarah, Az Zawiyah, Tripoli",13.17586585,32.83044929,87,87,87,数量一致,park_global_2025/parks_1148.parquet
+1150,838,LBY,Libya,Misratah,15.08820693,32.36630258,12,12,12,数量一致,park_global_2025/parks_1150.parquet
+1151,1088,LBY,Libya,Benghazi,20.10501838,32.09170459,53,53,53,数量一致,park_global_2025/parks_1151.parquet
+1154,436,MKD,Macedonia,"?uto Orizari, Aerodrom, ?air, ?u?er Sandevo, Aracinovo, Butel, Centar, Gazi Baba, Gjor?e Petrov, Ilinden, Karpo?, Kisela Voda, Saraj, Studeni?ani",21.44746397,42.00145481,168,168,168,数量一致,park_global_2025/parks_1154.parquet
+1155,1985,MDG,Madagascar,Antananarivo,47.52686775,-18.91204886,28,28,28,数量一致,park_global_2025/parks_1155.parquet
+1156,873,MWI,Malawi,"Blantyre, Chiradzulu",35.03917243,-15.783527,101,101,101,数量一致,park_global_2025/parks_1156.parquet
+1159,495,MYS,Malaysia,"Kedah, Perak, Pulau Pinang",100.4500985,5.314589229,115,115,115,数量一致,park_global_2025/parks_1159.parquet
+1160,637,MYS,Malaysia,Kedah,100.5114988,5.637694457,113,113,113,数量一致,park_global_2025/parks_1160.parquet
+1163,1351,MYS,Malaysia,Perak,101.0933718,4.596746188,331,331,331,数量一致,park_global_2025/parks_1163.parquet
+1164,1648,MYS,Malaysia,"Kuala Lumpur, Negeri Sembilan, Putrajaya, Selangor",101.6275644,3.058847789,1447,1447,1447,数量一致,park_global_2025/parks_1164.parquet
+1166,2080,MYS,Malaysia,Negeri Sembilan,101.9372615,2.70359863,129,129,129,数量一致,park_global_2025/parks_1166.parquet
+1167,2239,MYS,Malaysia,Melaka,102.2524029,2.244867854,49,49,49,数量一致,park_global_2025/parks_1167.parquet
+1168,2160,MYS,Malaysia,Kelantan,102.2590722,6.116322371,18,18,18,数量一致,park_global_2025/parks_1168.parquet
+1172,2665,MYS,Malaysia,Pahang,103.2890126,3.805860602,45,45,45,数量一致,park_global_2025/parks_1172.parquet
+1173,2979,MYS,Malaysia,Johor,103.7270587,1.528449663,385,385,385,数量一致,park_global_2025/parks_1173.parquet
+1174,3380,MYS,Malaysia,Sabah,116.1240657,5.993257483,212,212,212,数量一致,park_global_2025/parks_1174.parquet
+1176,391,MLI,Mali,"Bamako, Koulikoro",-7.976627283,12.61802458,90,90,90,数量一致,park_global_2025/parks_1176.parquet
+1177,87,MLT,Malta,Unknown,14.47951133,35.88027554,401,401,401,数量一致,park_global_2025/parks_1177.parquet
+1179,442,MDA,Moldova,"Chi?in?u, Ialoveni",28.84814241,47.00714143,170,170,170,数量一致,park_global_2025/parks_1179.parquet
+1180,337,MNG,Mongolia,Ulaanbaatar,106.8675315,47.91618317,198,198,198,数量一致,park_global_2025/parks_1180.parquet
+1183,2747,MAR,Morocco,Rabat - Sal茅 - Zemmour - Zaer,-6.848676747,33.98739845,257,257,257,数量一致,park_global_2025/parks_1183.parquet
+1184,2102,MAR,Morocco,"Chaouia - Ouardigha, Grand Casablanca",-7.551108671,33.59212093,238,238,238,数量一致,park_global_2025/parks_1184.parquet
+1185,1853,MAR,Morocco,Marrakech - Tensift - Al Haouz,-8.021497597,31.63627261,189,189,189,数量一致,park_global_2025/parks_1185.parquet
+1188,299,MOZ,Mozambique,"Maputo City, Maputo",32.54548663,-25.90068577,81,81,81,数量一致,park_global_2025/parks_1188.parquet
+1190,1822,NPL,Nepal,Central,85.32738077,27.70031943,205,205,205,数量一致,park_global_2025/parks_1190.parquet
+1191,244,NLD,Netherlands,Zuid-Holland,4.433333939,51.95478706,862,862,862,数量一致,park_global_2025/parks_1191.parquet
+1194,551,NLD,Netherlands,"Noord-Holland, Zuid-Holland",4.491040648,52.20930647,142,142,142,数量一致,park_global_2025/parks_1194.parquet
+1195,1590,NLD,Netherlands,"IJsselmeer, Noord-Holland, Utrecht, Zuid-Holland",4.789498089,52.36121237,518,518,518,数量一致,park_global_2025/parks_1195.parquet
+1199,1951,NLD,Netherlands,Utrecht,5.094318204,52.0714973,235,235,235,数量一致,park_global_2025/parks_1199.parquet
+1200,2627,NLD,Netherlands,Noord-Brabant,5.454849515,51.45109299,164,164,164,数量一致,park_global_2025/parks_1200.parquet
+1205,1289,NGA,Nigeria,"Lagos, Ogun",3.285608788,6.59385989,30,30,30,数量一致,park_global_2025/parks_1205.parquet
+1206,1589,NGA,Nigeria,Ogun,3.34649835,7.158027552,1,1,1,数量一致,park_global_2025/parks_1206.parquet
+1208,2191,NGA,Nigeria,"Lagos, Ogun",3.524991369,6.627910296,1,1,1,数量一致,park_global_2025/parks_1208.parquet
+1209,2690,NGA,Nigeria,Lagos,3.583630063,6.457836781,6,6,6,数量一致,park_global_2025/parks_1209.parquet
+1210,2880,NGA,Nigeria,Oyo,3.91252781,7.389707531,21,21,21,数量一致,park_global_2025/parks_1210.parquet
+1215,5935,NGA,Nigeria,Edo,5.633434858,6.338225821,4,4,4,数量一致,park_global_2025/parks_1215.parquet
+1218,7209,NGA,Nigeria,Rivers,7.02507551,4.838129701,19,19,19,数量一致,park_global_2025/parks_1218.parquet
+1221,7471,NGA,Nigeria,Federal Capital Territory,7.450945666,9.061849177,23,23,23,数量一致,park_global_2025/parks_1221.parquet
+1222,7516,NGA,Nigeria,Kaduna,7.425256166,10.51210601,2,2,2,数量一致,park_global_2025/parks_1222.parquet
+1224,8125,NGA,Nigeria,Kano,8.527156935,11.99003467,30,30,30,数量一致,park_global_2025/parks_1224.parquet
+1227,245,NOR,Norway,Hordaland,5.30879518,60.36362478,122,122,122,数量一致,park_global_2025/parks_1227.parquet
+1230,828,NOR,Norway,"Akershus, Oslo",10.7386048,59.92321372,837,837,837,数量一致,park_global_2025/parks_1230.parquet
+1231,2457,PAK,Pakistan,Sind,67.08371652,24.90318835,743,743,743,数量一致,park_global_2025/parks_1231.parquet
+1233,6912,PAK,Pakistan,Punjab,71.47712707,30.18815577,69,69,69,数量一致,park_global_2025/parks_1233.parquet
+1234,4277,PAK,Pakistan,"F.A.T.A., N.W.F.P.",71.52534784,34.00426984,125,125,125,数量一致,park_global_2025/parks_1234.parquet
+1236,7428,PAK,Pakistan,Punjab,73.08136759,31.42260036,176,176,176,数量一致,park_global_2025/parks_1236.parquet
+1237,6766,PAK,Pakistan,"F.C.T., Punjab",73.08155243,33.59645909,376,376,376,数量一致,park_global_2025/parks_1237.parquet
+1240,7794,PAK,Pakistan,Punjab,74.28061518,31.50446644,976,976,976,数量一致,park_global_2025/parks_1240.parquet
+1241,7738,PAK,Pakistan,Punjab,74.18725753,32.135508,42,42,42,数量一致,park_global_2025/parks_1241.parquet
+1242,658,PAN,Panama,"Panam谩 Oeste, Panam谩",-79.48238569,9.049749553,526,526,526,数量一致,park_global_2025/parks_1242.parquet
+1244,217,ARG,Argentina,"Formosa, Asunci贸n, Central",-57.57415289,-25.30672083,360,360,360,数量一致,park_global_2025/parks_1244.parquet
+1246,3440,PER,Peru,Arequipa,-71.54705717,-16.38716463,1054,1054,1054,数量一致,park_global_2025/parks_1246.parquet
+1247,2171,PER,Peru,"Callao, Lima Province",-77.01229554,-12.00499901,6042,6042,6042,数量一致,park_global_2025/parks_1247.parquet
+1249,2323,PHL,Philippines,"Bulacan, Cavite, Laguna, Metropolitan Manila, Rizal",121.0308463,14.56537123,1077,1077,1077,数量一致,park_global_2025/parks_1249.parquet
+1254,1402,POL,Poland,Greater Poland,16.89309119,52.40327978,148,148,148,数量一致,park_global_2025/parks_1254.parquet
+1255,1599,POL,Poland,Lower Silesian,17.01663575,51.10237969,3786,3786,3786,数量一致,park_global_2025/parks_1255.parquet
+1257,2198,POL,Poland,Pomeranian,18.5460663,54.41083973,374,374,374,数量一致,park_global_2025/parks_1257.parquet
+1258,3008,POL,Poland,Silesian,18.95809675,50.29649648,1609,1609,1609,数量一致,park_global_2025/parks_1258.parquet
+1260,3183,POL,Poland,?贸d?,19.45254118,51.74783118,383,383,383,数量一致,park_global_2025/parks_1260.parquet
+1261,3662,POL,Poland,Lesser Poland,19.98223861,50.0520321,275,275,275,数量一致,park_global_2025/parks_1261.parquet
+1262,3712,POL,Poland,Masovian,20.98703646,52.22319138,509,509,509,数量一致,park_global_2025/parks_1262.parquet
+1263,4339,POL,Poland,Lublin,22.60504642,51.23966693,619,619,619,数量一致,park_global_2025/parks_1263.parquet
+1264,4301,POL,Poland,Podlachian,23.15165103,53.13486215,202,202,202,数量一致,park_global_2025/parks_1264.parquet
+1265,1058,PRT,Portugal,"Aveiro, Porto",-8.558147434,41.13259579,468,468,468,数量一致,park_global_2025/parks_1265.parquet
+1266,1172,PRT,Portugal,"Braga, Porto",-8.407577288,41.39570822,125,125,125,数量一致,park_global_2025/parks_1266.parquet
+1272,392,PRT,Portugal,Set煤bal,-9.068793818,38.62653177,396,396,396,数量一致,park_global_2025/parks_1272.parquet
+1273,231,PRT,Portugal,Lisboa,-9.223582889,38.78191578,1570,1570,1570,数量一致,park_global_2025/parks_1273.parquet
+1274,213,PRI,Puerto Rico,"Bayam贸n, Can贸vanas, Carolina, Cata?o, Dorado, Guaynabo, Lo铆za, R铆o Grande, San Juan, Toa Alta, Toa Baja, Trujillo Alto",-66.0867835,18.39266436,378,378,378,数量一致,park_global_2025/parks_1274.parquet
+1276,153,QAT,Qatar,"Ad Dawhah, Al Daayen, Al Wakrah, Ar Rayyan, Umm Salal",51.46770338,25.28398606,153,153,153,数量一致,park_global_2025/parks_1276.parquet
+1278,427,COG,Republic of Congo,"Brazzaville, Pool",15.25238962,-4.234617384,51,51,51,数量一致,park_global_2025/parks_1278.parquet
+1289,2359,ROU,Romania,"Bucharest, Giurgiu, Ilfov",26.08526932,44.43333447,633,633,633,数量一致,park_global_2025/parks_1289.parquet
+1290,586,RUS,Russia,"City of St. Petersburg, Leningrad",30.35610028,59.88258511,879,879,879,数量一致,park_global_2025/parks_1290.parquet
+1295,3944,RUS,Russia,Belgorod,36.58162625,50.59413674,54,54,54,数量一致,park_global_2025/parks_1295.parquet
+1297,3617,RUS,Russia,Tula,37.61624729,54.17737403,55,55,55,数量一致,park_global_2025/parks_1297.parquet
+1300,2576,RUS,Russia,"Moscow City, Moskva",37.61735319,55.73644905,2318,2318,2318,数量一致,park_global_2025/parks_1300.parquet
+1301,4229,RUS,Russia,Belgorod,37.75160664,51.28335821,66,66,66,数量一致,park_global_2025/parks_1301.parquet
+1303,5080,RUS,Russia,"Adygey, Krasnodar",39.02045185,45.05635799,206,206,206,数量一致,park_global_2025/parks_1303.parquet
+1305,4382,RUS,Russia,Voronezh,39.13328077,51.67942569,222,222,222,数量一致,park_global_2025/parks_1305.parquet
+1306,4382,RUS,Russia,Voronezh,39.32089793,51.64074929,117,117,117,数量一致,park_global_2025/parks_1306.parquet
+1307,4152,RUS,Russia,Ryazan',39.72143626,54.61705217,70,70,70,数量一致,park_global_2025/parks_1307.parquet
+1308,4306,RUS,Russia,Lipetsk,39.60029277,52.59002986,36,36,36,数量一致,park_global_2025/parks_1308.parquet
+1312,4987,RUS,Russia,Rostov,39.72229138,47.25577495,150,150,150,数量一致,park_global_2025/parks_1312.parquet
+1319,4681,RUS,Russia,Tambov,41.42907166,52.7216821,65,65,65,数量一致,park_global_2025/parks_1319.parquet
+1320,5781,RUS,Russia,Stavropol',41.97538714,45.06955908,47,47,47,数量一致,park_global_2025/parks_1320.parquet
+1325,4644,RUS,Russia,Nizhegorod,43.86976877,56.29891208,104,104,104,数量一致,park_global_2025/parks_1325.parquet
+1327,5958,RUS,Russia,Volgograd,44.50278091,48.66915153,356,356,356,数量一致,park_global_2025/parks_1327.parquet
+1329,6049,RUS,Russia,Volgograd,44.81018631,48.79340955,98,98,98,数量一致,park_global_2025/parks_1329.parquet
+1330,6478,RUS,Russia,"Ingush, North Ossetia",44.81762132,43.24332185,25,25,25,数量一致,park_global_2025/parks_1330.parquet
+1333,5881,RUS,Russia,Saratov,45.96978126,51.54568916,105,105,105,数量一致,park_global_2025/parks_1333.parquet
+1335,6881,XCA,Caspian Sea,Dagestan,47.51298786,42.94656813,74,74,74,数量一致,park_global_2025/parks_1335.parquet
+1340,5901,RUS,Russia,Tatarstan,49.13725943,55.80251054,157,157,157,数量一致,park_global_2025/parks_1340.parquet
+1341,6276,RUS,Russia,Samara,49.34355507,53.54395122,68,68,68,数量一致,park_global_2025/parks_1341.parquet
+1343,6418,RUS,Russia,Samara,50.21446305,53.20867182,151,151,151,数量一致,park_global_2025/parks_1343.parquet
+1344,6448,RUS,Russia,Tatarstan,52.38994717,55.7113574,22,22,22,数量一致,park_global_2025/parks_1344.parquet
+1347,6937,RUS,Russia,Bashkortostan,56.03855477,54.77967291,67,67,67,数量一致,park_global_2025/parks_1347.parquet
+1348,6628,RUS,Russia,Perm',56.26646587,58.00963055,103,103,103,数量一致,park_global_2025/parks_1348.parquet
+1349,7224,RUS,Russia,Orenburg,58.42879075,51.23351444,16,16,16,数量一致,park_global_2025/parks_1349.parquet
+1350,7122,RUS,Russia,Chelyabinsk,59.04086522,53.41839945,52,52,52,数量一致,park_global_2025/parks_1350.parquet
+1352,94,RUS,Russia,Kaliningrad,20.51154245,54.71261445,50,50,50,数量一致,park_global_2025/parks_1352.parquet
+1353,7057,RUS,Russia,Sverdlovsk,60.6014542,56.83831562,291,291,291,数量一致,park_global_2025/parks_1353.parquet
+1354,7174,RUS,Russia,Chelyabinsk,61.41003308,55.18180597,230,230,230,数量一致,park_global_2025/parks_1354.parquet
+1356,7336,RUS,Russia,Omsk,73.33446539,54.97806094,92,92,92,数量一致,park_global_2025/parks_1356.parquet
+1357,7358,RUS,Russia,Novosibirsk,82.9032914,55.02144377,108,108,108,数量一致,park_global_2025/parks_1357.parquet
+1359,7418,RUS,Russia,Altay,83.69689438,53.34593436,65,65,65,数量一致,park_global_2025/parks_1359.parquet
+1368,7499,RUS,Russia,Krasnoyarsk,92.92040823,56.0365889,206,206,206,数量一致,park_global_2025/parks_1368.parquet
+1371,7591,RUS,Russia,Irkutsk,104.2648966,52.29618763,243,243,243,数量一致,park_global_2025/parks_1371.parquet
+1372,7600,RUS,Russia,Buryat,107.6143065,51.82709858,53,53,53,数量一致,park_global_2025/parks_1372.parquet
+1374,7303,RUS,Russia,Khanty-Mansiy,73.35395356,61.27713431,32,32,32,数量一致,park_global_2025/parks_1374.parquet
+1376,586,RUS,Russia,"City of St. Petersburg, Leningrad",30.34715563,60.03957495,168,168,168,数量一致,park_global_2025/parks_1376.parquet
+1378,7649,RUS,Russia,Khabarovsk,135.0934566,48.46151861,101,101,101,数量一致,park_global_2025/parks_1378.parquet
+1382,1112,SAU,Saudi Arabia,Makkah,39.20564936,21.51739981,216,216,216,数量一致,park_global_2025/parks_1382.parquet
+1386,3026,SAU,Saudi Arabia,Ar Riyad,46.7304086,24.68039123,359,359,359,数量一致,park_global_2025/parks_1386.parquet
+1387,3472,SAU,Saudi Arabia,Ash Sharqiyah,49.58157497,25.38528888,63,63,63,数量一致,park_global_2025/parks_1387.parquet
+1388,3576,SAU,Saudi Arabia,Ash Sharqiyah,50.09866165,26.39578782,183,183,183,数量一致,park_global_2025/parks_1388.parquet
+1389,39,SEN,Senegal,Dakar,-17.39301114,14.73933827,83,83,83,数量一致,park_global_2025/parks_1389.parquet
+1390,573,SRB,Serbia,"Grad Beograd, Sremski",20.42258285,44.79968781,511,511,511,数量一致,park_global_2025/parks_1390.parquet
+1392,178,SGP,Singapore,"Central, East, North-East, North, West",103.824952,1.352897287,917,917,917,数量一致,park_global_2025/parks_1392.parquet
+1393,89,SVK,Slovakia,Bratislavsky,17.13994673,48.15794253,836,836,836,数量一致,park_global_2025/parks_1393.parquet
+1398,3353,ZAF,South Africa,"Free State, Gauteng",27.86752974,-26.7073867,48,48,48,数量一致,park_global_2025/parks_1398.parquet
+1400,3512,ZAF,South Africa,"Gauteng, North West",28.124436,-26.01233517,1613,1613,1613,数量一致,park_global_2025/parks_1400.parquet
+1405,4380,ZAF,South Africa,Mpumalanga,29.20128485,-25.87737964,22,22,22,数量一致,park_global_2025/parks_1405.parquet
+1406,4604,ZAF,South Africa,Limpopo,29.42474691,-23.86906642,23,23,23,数量一致,park_global_2025/parks_1406.parquet
+1410,4787,ZAF,South Africa,KwaZulu-Natal,30.92837196,-29.85361479,267,267,267,数量一致,park_global_2025/parks_1410.parquet
+1411,431,ZAF,South Africa,Western Cape,18.60331513,-33.96761347,1752,1752,1752,数量一致,park_global_2025/parks_1411.parquet
+1414,2045,ZAF,South Africa,Eastern Cape,25.52736522,-33.89370081,283,283,283,数量一致,park_global_2025/parks_1414.parquet
+1416,2436,ZAF,South Africa,Free State,26.21908325,-29.12752702,170,170,170,数量一致,park_global_2025/parks_1416.parquet
+1419,5071,ESP,Spain,Catalu?a,1.839475285,41.378298,5254,5254,5254,数量一致,park_global_2025/parks_1419.parquet
+1420,4633,ESP,Spain,Comunidad Valenciana,-0.059499429,39.98303147,216,216,216,数量一致,park_global_2025/parks_1420.parquet
+1423,3974,ESP,Spain,Pa铆s Vasco,-2.958545423,43.29081807,776,776,776,数量一致,park_global_2025/parks_1423.parquet
+1424,3338,ESP,Spain,"Castilla-La Mancha, Comunidad de Madrid",-3.681786534,40.38796944,6112,6112,6112,数量一致,park_global_2025/parks_1424.parquet
+1425,3446,ESP,Spain,Andaluc铆a,-3.621067424,37.16729935,617,617,617,数量一致,park_global_2025/parks_1425.parquet
+1427,4485,ESP,Spain,Comunidad Valenciana,-0.497260676,38.37010844,509,509,509,数量一致,park_global_2025/parks_1427.parquet
+1428,3115,ESP,Spain,Andaluc铆a,-4.485444236,36.67200369,647,647,647,数量一致,park_global_2025/parks_1428.parquet
+1429,2997,ESP,Spain,Castilla y Le贸n,-4.726845822,41.62918698,252,252,252,数量一致,park_global_2025/parks_1429.parquet
+1432,4522,ESP,Spain,Comunidad Valenciana,-0.448354135,39.48984843,1585,1585,1585,数量一致,park_global_2025/parks_1432.parquet
+1433,2024,ESP,Spain,Andaluc铆a,-5.964176628,37.35393631,1170,1170,1170,数量一致,park_global_2025/parks_1433.parquet
+1435,4447,ESP,Spain,"Comunidad Valenciana, Regi贸n de Murcia",-0.776292768,37.89394034,788,788,788,数量一致,park_global_2025/parks_1435.parquet
+1436,4409,ESP,Spain,Comunidad Valenciana,-0.735404385,38.30174336,260,260,260,数量一致,park_global_2025/parks_1436.parquet
+1437,4333,ESP,Spain,Arag贸n,-0.929188219,41.64074637,532,532,532,数量一致,park_global_2025/parks_1437.parquet
+1439,4257,ESP,Spain,"Comunidad Valenciana, Regi贸n de Murcia",-1.120314914,38.03934364,1120,1120,1120,数量一致,park_global_2025/parks_1439.parquet
+1441,4295,ESP,Spain,Regi贸n de Murcia,-0.969914529,37.61851062,254,254,254,数量一致,park_global_2025/parks_1441.parquet
+1443,4218,ESP,Spain,Comunidad Foral de Navarra,-1.64285258,42.80204605,522,522,522,数量一致,park_global_2025/parks_1443.parquet
+1447,632,LKA,Sri Lanka,"Colombo, Gampaha, Kalutara",79.89640488,6.907517413,121,121,121,数量一致,park_global_2025/parks_1447.parquet
+1448,4155,SDN,Sudan,Khartoum,32.45841767,15.66006176,3,3,3,数量一致,park_global_2025/parks_1448.parquet
+1449,4155,SDN,Sudan,Khartoum,32.55299435,15.57374266,49,49,49,数量一致,park_global_2025/parks_1449.parquet
+1451,75,SWE,Sweden,V?stra G?taland,11.95403316,57.70436698,272,272,272,数量一致,park_global_2025/parks_1451.parquet
+1456,1693,SWE,Sweden,Stockholm,17.99667196,59.36249526,1723,1723,1723,数量一致,park_global_2025/parks_1456.parquet
+1461,1689,CHE,Switzerland,"Aargau, Z眉rich",8.534895765,47.39022228,325,325,325,数量一致,park_global_2025/parks_1461.parquet
+1462,1619,SYR,Syria,"Damascus, Rif Dimashq",36.29286675,33.49096145,511,511,511,数量一致,park_global_2025/parks_1462.parquet
+1464,1236,TJK,Tajikistan,"Dushanbe, Tadzhikistan Territories",68.77046449,38.55859801,777,777,777,数量一致,park_global_2025/parks_1464.parquet
+1466,3570,TZA,Tanzania,Dar es Salaam,39.22886477,-6.819569372,85,85,85,数量一致,park_global_2025/parks_1466.parquet
+1470,2315,THA,Thailand,"Bangkok Metropolis, Nakhon Pathom, Nonthaburi, Pathum Thani, Phra Nakhon Si Ayutthaya, Samut Prakan, Samut Sakhon",100.5392477,13.76614448,743,743,743,数量一致,park_global_2025/parks_1470.parquet
+1475,2853,THA,Thailand,Chon Buri,100.9577153,13.10839217,15,15,15,数量一致,park_global_2025/parks_1475.parquet
+1477,2790,THA,Thailand,Chon Buri,101.024871,13.37586622,30,30,30,数量一致,park_global_2025/parks_1477.parquet
+1478,3265,THA,Thailand,Rayong,101.2222055,12.6909375,4,4,4,数量一致,park_global_2025/parks_1478.parquet
+1479,3036,THA,Thailand,"Chon Buri, Rayong",101.1363177,13.01584492,1,1,1,数量一致,park_global_2025/parks_1479.parquet
+1482,820,TGO,Togo,Maritime,1.224012413,6.196104719,98,98,98,数量一致,park_global_2025/parks_1482.parquet
+1484,1296,TUN,Tunisia,"Ariana, Ben Arous (Tunis Sud), Manubah, Nabeul, Tunis",10.19086597,36.83145902,616,616,616,数量一致,park_global_2025/parks_1484.parquet
+1487,2117,TUN,Tunisia,Sfax,10.74432548,34.76704353,43,43,43,数量一致,park_global_2025/parks_1487.parquet
+1488,1094,TUR,Turkey,Izmir,27.14029155,38.43543833,1138,1138,1138,数量一致,park_global_2025/parks_1488.parquet
+1489,2637,TUR,Turkey,Istanbul,28.82228057,41.04880296,1691,1691,1691,数量一致,park_global_2025/parks_1489.parquet
+1491,3130,TUR,Turkey,Bursa,29.03255403,40.22024223,421,421,421,数量一致,park_global_2025/parks_1491.parquet
+1492,2637,TUR,Turkey,"Istanbul, Kocaeli",29.25802146,40.9235925,1654,1654,1654,数量一致,park_global_2025/parks_1492.parquet
+1496,4529,TUR,Turkey,Antalya,30.73709723,36.9060688,732,732,732,数量一致,park_global_2025/parks_1496.parquet
+1497,5077,TUR,Turkey,Konya,32.50189319,37.89738647,358,358,358,数量一致,park_global_2025/parks_1497.parquet
+1498,4921,TUR,Turkey,Ankara,32.78739273,39.95119824,1854,1854,1854,数量一致,park_global_2025/parks_1498.parquet
+1499,5436,TUR,Turkey,Mersin,34.63445723,36.82220182,205,205,205,数量一致,park_global_2025/parks_1499.parquet
+1500,5628,TUR,Turkey,"Adana, Mersin",35.31360479,37.0078424,465,465,465,数量一致,park_global_2025/parks_1500.parquet
+1504,6173,TUR,Turkey,Gaziantep,37.36307152,37.08519726,459,459,459,数量一致,park_global_2025/parks_1504.parquet
+1506,6371,TUR,Turkey,Sanliurfa,38.79591873,37.17638749,314,314,314,数量一致,park_global_2025/parks_1506.parquet
+1507,6477,TUR,Turkey,Diyarbakir,40.19103662,37.92365677,207,207,207,数量一致,park_global_2025/parks_1507.parquet
+1510,1121,TKM,Turkmenistan,"A?gabat, Ahal",58.38524445,37.91368023,65,65,65,数量一致,park_global_2025/parks_1510.parquet
+1512,1711,UGA,Uganda,"Kampala, Lake Victoria, Mukono, Wakiso",32.58496261,0.318921513,155,155,155,数量一致,park_global_2025/parks_1512.parquet
+1516,2125,UKR,Ukraine,"Kiev City, Kiev",30.44747729,50.43727208,566,566,566,数量一致,park_global_2025/parks_1516.parquet
+1517,2125,UKR,Ukraine,"Kiev City, Kiev",30.63112918,50.44140432,180,180,180,数量一致,park_global_2025/parks_1517.parquet
+1518,2573,UKR,Ukraine,Odessa,30.69346311,46.45778801,184,184,184,数量一致,park_global_2025/parks_1518.parquet
+1519,3013,UKR,Ukraine,Mykolayiv,32.0204518,46.94036918,93,93,93,数量一致,park_global_2025/parks_1519.parquet
+1521,3299,UKR,Ukraine,Dnipropetrovs'k,33.3992331,47.91505577,128,128,128,数量一致,park_global_2025/parks_1521.parquet
+1522,3669,UKR,Ukraine,Sevastopol',33.52794244,44.58544257,183,183,183,数量一致,park_global_2025/parks_1522.parquet
+1523,3856,UKR,Ukraine,Crimea,34.08735716,44.96411869,52,52,52,数量一致,park_global_2025/parks_1523.parquet
+1525,3618,UKR,Ukraine,Dnipropetrovs'k,35.02408485,48.47210697,82,82,82,数量一致,park_global_2025/parks_1525.parquet
+1526,3766,UKR,Ukraine,Zaporizhzhya,35.19380893,47.83875822,70,70,70,数量一致,park_global_2025/parks_1526.parquet
+1527,3811,UKR,Ukraine,Kharkiv,36.26256113,49.98245461,260,260,260,数量一致,park_global_2025/parks_1527.parquet
+1530,4495,UKR,Ukraine,Donets'k,37.57625949,47.12175605,65,65,65,数量一致,park_global_2025/parks_1530.parquet
+1531,4383,UKR,Ukraine,Donets'k,37.83276906,48.00677492,150,150,150,数量一致,park_global_2025/parks_1531.parquet
+1533,720,UKR,Ukraine,L'viv,24.0127801,49.82325938,123,123,123,数量一致,park_global_2025/parks_1533.parquet
+1540,1007,ARE,United Arab Emirates,"Ajman, Dubay, Sharjah",55.39581482,25.29986025,115,115,115,数量一致,park_global_2025/parks_1540.parquet
+1543,6237,GBR,United Kingdom,England,0.588319197,51.56423871,200,200,200,数量一致,park_global_2025/parks_1543.parquet
+1549,2186,GBR,United Kingdom,Scotland,-3.198380462,55.93581955,262,262,262,数量一致,park_global_2025/parks_1549.parquet
+1555,683,GBR,United Kingdom,Scotland,-4.2188052,55.84389374,910,910,910,数量一致,park_global_2025/parks_1555.parquet
+1556,235,GBR,United Kingdom,Northern Ireland,-5.932932728,54.60741542,145,145,145,数量一致,park_global_2025/parks_1556.parquet
+1563,5327,GBR,United Kingdom,England,-1.135967044,52.62773848,171,171,171,数量一致,park_global_2025/parks_1563.parquet
+1565,5070,GBR,United Kingdom,England,-1.194300507,52.95568217,335,335,335,数量一致,park_global_2025/parks_1565.parquet
+1566,5101,GBR,United Kingdom,England,-1.225379983,54.58527167,156,156,156,数量一致,park_global_2025/parks_1566.parquet
+1567,5816,GBR,United Kingdom,England,-0.141151235,51.50179526,4039,4039,4039,数量一致,park_global_2025/parks_1567.parquet
+1569,4706,GBR,United Kingdom,England,-1.408524148,53.43813756,380,380,380,数量一致,park_global_2025/parks_1569.parquet
+1571,4558,GBR,United Kingdom,England,-1.498648794,52.43872554,296,296,296,数量一致,park_global_2025/parks_1571.parquet
+1572,4446,GBR,United Kingdom,England,-1.531312879,54.95828026,365,365,365,数量一致,park_global_2025/parks_1572.parquet
+1574,4332,GBR,United Kingdom,England,-1.63144464,53.74651185,885,885,885,数量一致,park_global_2025/parks_1574.parquet
+1576,3888,GBR,United Kingdom,England,-1.956181366,52.5091055,993,993,993,数量一致,park_global_2025/parks_1576.parquet
+1578,3843,GBR,United Kingdom,England,-2.183712235,53.01894824,322,322,322,数量一致,park_global_2025/parks_1578.parquet
+1579,3340,GBR,United Kingdom,England,-2.263197831,53.49176093,977,977,977,数量一致,park_global_2025/parks_1579.parquet
+1582,3058,GBR,United Kingdom,England,-2.563103214,51.47212477,273,273,273,数量一致,park_global_2025/parks_1582.parquet
+1583,3230,GBR,United Kingdom,England,-2.833616837,53.45104908,426,426,426,数量一致,park_global_2025/parks_1583.parquet
+1584,804,URY,Uruguay,"Canelones, Montevideo",-56.16305449,-34.86094714,99,99,99,数量一致,park_global_2025/parks_1584.parquet
+1588,2454,UZB,Uzbekistan,Samarkand,66.9485192,39.65699319,71,71,71,数量一致,park_global_2025/parks_1588.parquet
+1590,2907,KAZ,Kazakhstan,"South Kazakhstan, Tashkent City, Tashkent",69.25699773,41.30552378,97,97,97,数量一致,park_global_2025/parks_1590.parquet
+1592,4199,UZB,Uzbekistan,Namangan,71.67935303,41.01267925,7,7,7,数量一致,park_global_2025/parks_1592.parquet
+1593,4389,UZB,Uzbekistan,Ferghana,71.75974201,40.42571827,11,11,11,数量一致,park_global_2025/parks_1593.parquet
+1594,4576,UZB,Uzbekistan,Andijon,72.34158593,40.77185033,4,4,4,数量一致,park_global_2025/parks_1594.parquet
+1600,3837,VEN,Venezuela,"Distrito Capital, Miranda",-66.89050682,10.47520882,278,278,278,数量一致,park_global_2025/parks_1600.parquet
+1601,3387,VEN,Venezuela,"Aragua, Carabobo",-67.55103783,10.22659598,74,74,74,数量一致,park_global_2025/parks_1601.parquet
+1602,3109,VEN,Venezuela,Carabobo,-67.97624539,10.1785252,81,81,81,数量一致,park_global_2025/parks_1602.parquet
+1603,2614,VEN,Venezuela,Lara,-69.35781483,10.05458762,174,174,174,数量一致,park_global_2025/parks_1603.parquet
+1605,1268,VEN,Venezuela,Zulia,-71.65356332,10.63426941,259,259,259,数量一致,park_global_2025/parks_1605.parquet
+1606,1999,VNM,Vietnam,H脿 N?i,105.7989572,21.00749398,249,249,249,数量一致,park_global_2025/parks_1606.parquet
+1607,1999,VNM,Vietnam,"B?c Ninh, H脿 N?i, H?ng Y锚n",105.9346217,21.05682964,134,134,134,数量一致,park_global_2025/parks_1607.parquet
+1609,5239,VNM,Vietnam,"??ng Nai, B矛nh D??ng, H? Ch铆 Minh city, Long An",106.7109547,10.87594656,812,812,812,数量一致,park_global_2025/parks_1609.parquet
+1614,5294,VNM,Vietnam,"?脿 N?ng, Qu?ng Nam",108.2195667,16.00954913,85,85,85,数量一致,park_global_2025/parks_1614.parquet
+1616,1521,ISR,Israel,"Jerusalem, West Bank",35.24038439,31.79226831,1155,1155,1155,数量一致,park_global_2025/parks_1616.parquet
+1619,1796,ZMB,Zambia,Copperbelt,28.2121223,-12.81128658,7,7,7,数量一致,park_global_2025/parks_1619.parquet
+1620,1517,ZMB,Zambia,"Central, Lusaka",28.30342391,-15.40711942,11,11,11,数量一致,park_global_2025/parks_1620.parquet
+1622,1419,ZWE,Zimbabwe,"Harare, Mashonaland West",31.00605854,-17.84130419,21,21,21,数量一致,park_global_2025/parks_1622.parquet
+1628,6832,USA,United States,Alabama,-86.25252196,32.36257581,61,61,61,数量一致,park_global_2025/parks_1628.parquet
+1629,6960,USA,United States,Alabama,-86.66291768,34.71711054,142,142,142,数量一致,park_global_2025/parks_1629.parquet
+1630,6862,USA,United States,Alabama,-86.80272354,33.45798644,171,171,171,数量一致,park_global_2025/parks_1630.parquet
+1632,-1,USA,United States,Alabama,-87.54395141,33.19603738,84,84,84,数量一致,park_global_2025/parks_1632.parquet
+1634,6742,USA,United States,Alabama,-88.13168508,30.68189843,110,110,110,数量一致,park_global_2025/parks_1634.parquet
+1636,6622,USA,United States,Arkansas,-92.32057739,34.76111658,141,141,141,数量一致,park_global_2025/parks_1636.parquet
+1637,-1,USA,United States,Arkansas,-94.16740169,36.23008172,123,123,123,数量一致,park_global_2025/parks_1637.parquet
+1639,4843,USA,United States,Arizona,-110.9341563,32.25386224,321,321,321,数量一致,park_global_2025/parks_1639.parquet
+1641,4699,USA,United States,Arizona,-112.0042805,33.48581342,4937,4937,4937,数量一致,park_global_2025/parks_1641.parquet
+1643,4439,USA,United States,California,-116.362031,33.75262091,128,128,128,数量一致,park_global_2025/parks_1643.parquet
+1645,4172,USA,United States,California,-116.9619731,33.75591366,62,62,62,数量一致,park_global_2025/parks_1645.parquet
+1646,2471,MEX,Mexico,"Baja California, California",-117.1325072,32.90905251,1219,1219,1219,数量一致,park_global_2025/parks_1646.parquet
+1647,-1,USA,United States,California,-117.2935314,34.47441336,41,41,41,数量一致,park_global_2025/parks_1647.parquet
+1648,3489,USA,United States,California,-118.1444357,34.63527762,45,45,45,数量一致,park_global_2025/parks_1648.parquet
+1649,2007,USA,United States,California,-117.9055907,33.95922031,5278,5278,5278,数量一致,park_global_2025/parks_1649.parquet
+1650,3104,USA,United States,California,-119.0438328,35.36829057,135,135,135,数量一致,park_global_2025/parks_1650.parquet
+1651,1148,USA,United States,California,-119.1571158,34.22731704,195,195,195,数量一致,park_global_2025/parks_1651.parquet
+1653,4008,USA,United States,California,-119.7538709,36.77022492,322,322,322,数量一致,park_global_2025/parks_1653.parquet
+1657,3743,USA,United States,California,-120.5245847,37.32811379,66,66,66,数量一致,park_global_2025/parks_1657.parquet
+1658,3437,USA,United States,California,-121.1377656,37.79993842,393,393,393,数量一致,park_global_2025/parks_1658.parquet
+1659,4092,USA,United States,California,-121.3484468,38.62905602,931,931,931,数量一致,park_global_2025/parks_1659.parquet
+1669,1461,USA,United States,California,-122.0650598,37.63679924,2816,2816,2816,数量一致,park_global_2025/parks_1669.parquet
+1671,2325,USA,United States,California,-122.2141696,38.11102819,90,90,90,数量一致,park_global_2025/parks_1671.parquet
+1672,-1,USA,United States,California,-122.3650728,40.58184582,61,61,61,数量一致,park_global_2025/parks_1672.parquet
+1673,1656,USA,United States,California,-122.5334358,37.98787881,119,119,119,数量一致,park_global_2025/parks_1673.parquet
+1674,2087,USA,United States,California,-122.7110245,38.42351264,159,159,159,数量一致,park_global_2025/parks_1674.parquet
+1675,5854,USA,United States,Colorado,-104.6131478,38.26400879,73,73,73,数量一致,park_global_2025/parks_1675.parquet
+1676,6078,USA,United States,Colorado,-104.7262827,40.40859256,66,66,66,数量一致,park_global_2025/parks_1676.parquet
+1677,5913,USA,United States,Colorado,-104.7876218,38.86326763,370,370,370,数量一致,park_global_2025/parks_1677.parquet
+1678,6060,USA,United States,Colorado,-105.0691552,40.5526938,97,97,97,数量一致,park_global_2025/parks_1678.parquet
+1681,5932,USA,United States,Colorado,-104.9729415,39.72655996,2078,2078,2078,数量一致,park_global_2025/parks_1681.parquet
+1685,8219,USA,United States,Connecticut,-72.82035539,41.56097017,711,711,711,数量一致,park_global_2025/parks_1685.parquet
+1687,8147,USA,United States,"Connecticut, New York",-73.50032854,41.08102193,120,120,120,数量一致,park_global_2025/parks_1687.parquet
+1689,7910,USA,United States,"District of Columbia, Maryland, Virginia",-77.01453435,38.91017636,716,716,716,数量一致,park_global_2025/parks_1689.parquet
+1690,8008,USA,United States,"Delaware, Maryland, Pennsylvania",-75.62178839,39.71067198,254,254,254,数量一致,park_global_2025/parks_1690.parquet
+1692,7168,USA,United States,Florida,-80.24758456,26.16663192,1572,1572,1572,数量一致,park_global_2025/parks_1692.parquet
+1693,7331,USA,United States,Florida,-80.35655461,27.38852147,241,241,241,数量一致,park_global_2025/parks_1693.parquet
+1695,7342,USA,United States,Florida,-80.69441642,28.16673791,165,165,165,数量一致,park_global_2025/parks_1695.parquet
+1698,7394,USA,United States,Florida,-81.0570249,29.18979008,105,105,105,数量一致,park_global_2025/parks_1698.parquet
+1699,7384,USA,United States,Florida,-81.21716401,29.53268862,32,32,32,数量一致,park_global_2025/parks_1699.parquet
+1700,7243,USA,United States,Florida,-81.45191749,28.48301565,1327,1327,1327,数量一致,park_global_2025/parks_1700.parquet
+1702,-1,USA,United States,Florida,-81.48121274,27.52543232,18,18,18,数量一致,park_global_2025/parks_1702.parquet
+1705,7353,USA,United States,Florida,-81.6268513,30.2816697,446,446,446,数量一致,park_global_2025/parks_1705.parquet
+1706,6986,USA,United States,Florida,-81.75615213,26.40728097,237,237,237,数量一致,park_global_2025/parks_1706.parquet
+1707,6973,USA,United States,Florida,-81.96052783,26.65480309,57,57,57,数量一致,park_global_2025/parks_1707.parquet
+1709,7103,USA,United States,Florida,-81.98249706,28.00945421,53,53,53,数量一致,park_global_2025/parks_1709.parquet
+1710,-1,USA,United States,Florida,-82.00327517,29.00747348,152,152,152,数量一致,park_global_2025/parks_1710.parquet
+1711,-1,USA,United States,Florida,-82.13683356,27.0275566,40,40,40,数量一致,park_global_2025/parks_1711.parquet
+1712,-1,USA,United States,Florida,-82.36120036,29.66537837,77,77,77,数量一致,park_global_2025/parks_1712.parquet
+1714,6932,USA,United States,Florida,-82.45151355,27.27121496,180,180,180,数量一致,park_global_2025/parks_1714.parquet
+1715,6904,USA,United States,Florida,-82.53686867,28.05664452,1054,1054,1054,数量一致,park_global_2025/parks_1715.parquet
+1716,6932,USA,United States,Florida,-82.51582211,27.55790645,24,24,24,数量一致,park_global_2025/parks_1716.parquet
+1718,6802,USA,United States,Florida,-85.63872969,30.18952125,38,38,38,数量一致,park_global_2025/parks_1718.parquet
+1721,-1,USA,United States,Florida,-87.25732507,30.47952513,121,121,121,数量一致,park_global_2025/parks_1721.parquet
+1722,7550,USA,United States,"Georgia, South Carolina",-81.17627284,32.08204322,155,155,155,数量一致,park_global_2025/parks_1722.parquet
+1723,-1,USA,United States,Georgia,-81.49411614,31.2202683,41,41,41,数量一致,park_global_2025/parks_1723.parquet
+1724,-1,USA,United States,Georgia,-81.61735099,31.83303159,39,39,39,数量一致,park_global_2025/parks_1724.parquet
+1727,-1,USA,United States,"Georgia, South Carolina",-82.08700419,33.4518424,101,101,101,数量一致,park_global_2025/parks_1727.parquet
+1728,-1,USA,United States,Georgia,-82.34881946,31.22935605,14,14,14,数量一致,park_global_2025/parks_1728.parquet
+1732,-1,USA,United States,Georgia,-83.65956029,32.60256737,28,28,28,数量一致,park_global_2025/parks_1732.parquet
+1733,-1,USA,United States,Georgia,-83.67262312,32.83843057,68,68,68,数量一致,park_global_2025/parks_1733.parquet
+1737,7219,USA,United States,Georgia,-84.31592613,33.86296563,1039,1039,1039,数量一致,park_global_2025/parks_1737.parquet
+1740,-1,USA,United States,"Alabama, Georgia",-84.93135129,32.4924462,55,55,55,数量一致,park_global_2025/parks_1740.parquet
+1741,7116,USA,United States,"Illinois, Iowa",-90.54917741,41.55760824,120,120,120,数量一致,park_global_2025/parks_1741.parquet
+1744,7038,USA,United States,Iowa,-91.57041097,41.68207477,101,101,101,数量一致,park_global_2025/parks_1744.parquet
+1745,7051,USA,United States,Iowa,-91.66329067,41.99056757,129,129,129,数量一致,park_global_2025/parks_1745.parquet
+1746,-1,USA,United States,Iowa,-92.38089121,42.50052523,139,139,139,数量一致,park_global_2025/parks_1746.parquet
+1747,6817,USA,United States,Iowa,-93.67026583,41.61673798,369,369,369,数量一致,park_global_2025/parks_1747.parquet
+1749,6727,USA,United States,"Iowa, Nebraska",-95.85479604,41.24718277,47,47,47,数量一致,park_global_2025/parks_1749.parquet
+1750,-1,USA,United States,"Iowa, Nebraska, South Dakota",-96.37586176,42.48271757,61,61,61,数量一致,park_global_2025/parks_1750.parquet
+1753,5216,USA,United States,Idaho,-116.2943959,43.60679192,410,410,410,数量一致,park_global_2025/parks_1753.parquet
+1757,7532,USA,United States,"Illinois, Indiana",-87.97322268,41.87209751,5007,5007,5007,数量一致,park_global_2025/parks_1757.parquet
+1759,7265,USA,United States,Illinois,-88.9766429,40.49600237,105,105,105,数量一致,park_global_2025/parks_1759.parquet
+1761,7442,USA,United States,"Illinois, Wisconsin",-89.0412206,42.30734381,118,118,118,数量一致,park_global_2025/parks_1761.parquet
+1762,-1,USA,United States,Illinois,-89.65938271,39.78822236,60,60,60,数量一致,park_global_2025/parks_1762.parquet
+1763,-1,USA,United States,Illinois,-89.61167222,40.71981507,107,107,107,数量一致,park_global_2025/parks_1763.parquet
+1764,6876,USA,United States,"Illinois, Missouri",-90.07636626,38.6809827,193,193,193,数量一致,park_global_2025/parks_1764.parquet
+1765,7116,USA,United States,"Illinois, Iowa",-90.506727,41.48250281,94,94,94,数量一致,park_global_2025/parks_1765.parquet
+1767,7683,USA,United States,Indiana,-85.14212735,41.09322097,122,122,122,数量一致,park_global_2025/parks_1767.parquet
+1769,-1,USA,United States,"Indiana, Kentucky",-85.75245265,38.33758051,54,54,54,数量一致,park_global_2025/parks_1769.parquet
+1771,-1,USA,United States,Indiana,-85.92920734,41.66188847,51,51,51,数量一致,park_global_2025/parks_1771.parquet
+1772,7559,USA,United States,Indiana,-86.14413393,39.821598,694,694,694,数量一致,park_global_2025/parks_1772.parquet
+1774,7659,USA,United States,"Indiana, Michigan",-86.2263803,41.68563728,112,112,112,数量一致,park_global_2025/parks_1774.parquet
+1776,7514,USA,United States,Indiana,-86.87787319,40.41253193,79,79,79,数量一致,park_global_2025/parks_1776.parquet
+1778,7532,USA,United States,"Illinois, Indiana",-87.36701825,41.55183658,290,290,290,数量一致,park_global_2025/parks_1778.parquet
+1779,7129,USA,United States,Indiana,-87.51261278,37.99031691,70,70,70,数量一致,park_global_2025/parks_1779.parquet
+1780,6667,USA,United States,"Kansas, Missouri",-94.74490156,38.98411657,395,395,395,数量一致,park_global_2025/parks_1780.parquet
+1783,6637,USA,United States,Kansas,-95.26432391,38.95754144,73,73,73,数量一致,park_global_2025/parks_1783.parquet
+1784,-1,USA,United States,Kansas,-95.6864865,39.03461238,129,129,129,数量一致,park_global_2025/parks_1784.parquet
+1785,-1,USA,United States,Kansas,-96.71920602,39.11346301,70,70,70,数量一致,park_global_2025/parks_1785.parquet
+1787,6547,USA,United States,Kansas,-97.29563961,37.67774351,188,188,188,数量一致,park_global_2025/parks_1787.parquet
+1790,7619,USA,United States,"Kentucky, Ohio",-84.59271443,39.02547436,145,145,145,数量一致,park_global_2025/parks_1790.parquet
+1791,7577,USA,United States,Kentucky,-84.49742652,38.02464302,121,121,121,数量一致,park_global_2025/parks_1791.parquet
+1792,7424,USA,United States,"Indiana, Kentucky",-85.68249643,38.19911989,177,177,177,数量一致,park_global_2025/parks_1792.parquet
+1798,6607,USA,United States,Louisiana,-90.1017371,29.95795489,196,196,196,数量一致,park_global_2025/parks_1798.parquet
+1801,6592,USA,United States,Louisiana,-91.07364858,30.41088259,144,144,144,数量一致,park_global_2025/parks_1801.parquet
+1803,6562,USA,United States,Louisiana,-91.99266987,30.15729109,69,69,69,数量一致,park_global_2025/parks_1803.parquet
+1808,-1,USA,United States,Louisiana,-93.74882734,32.47334561,58,58,58,数量一致,park_global_2025/parks_1808.parquet
+1813,8255,USA,United States,Massachusetts,-71.10050557,42.36155062,1867,1867,1867,数量一致,park_global_2025/parks_1813.parquet
+1815,8231,USA,United States,Massachusetts,-71.76772609,42.2670985,99,99,99,数量一致,park_global_2025/parks_1815.parquet
+1817,8225,USA,United States,Massachusetts,-72.57187294,42.13310714,196,196,196,数量一致,park_global_2025/parks_1817.parquet
+1818,7959,USA,United States,"District of Columbia, Maryland, Virginia",-76.80528527,39.13527922,1664,1664,1664,数量一致,park_global_2025/parks_1818.parquet
+1824,2176,CAN,Canada,"Ontario, Michigan",-82.47439397,42.91992733,67,67,67,数量一致,park_global_2025/parks_1824.parquet
+1825,7784,USA,United States,"Michigan, Ohio",-83.24405535,42.4452878,2283,2283,2283,数量一致,park_global_2025/parks_1825.parquet
+1826,-1,USA,United States,Michigan,-83.67851433,43.00188905,159,159,159,数量一致,park_global_2025/parks_1826.parquet
+1827,7805,USA,United States,Michigan,-83.93165629,43.50479671,104,104,104,数量一致,park_global_2025/parks_1827.parquet
+1830,7749,USA,United States,Michigan,-84.56349736,42.7249444,271,271,271,数量一致,park_global_2025/parks_1830.parquet
+1832,7714,USA,United States,Michigan,-85.59115346,42.26260027,91,91,91,数量一致,park_global_2025/parks_1832.parquet
+1833,7721,USA,United States,Michigan,-85.680005,42.92392432,244,244,244,数量一致,park_global_2025/parks_1833.parquet
+1835,-1,USA,United States,Michigan,-86.07996177,42.79945236,48,48,48,数量一致,park_global_2025/parks_1835.parquet
+1836,-1,USA,United States,Michigan,-86.22321875,43.1720392,98,98,98,数量一致,park_global_2025/parks_1836.parquet
+1839,7194,USA,United States,Minnesota,-92.47463835,44.02507223,174,174,174,数量一致,park_global_2025/parks_1839.parquet
+1841,7181,USA,United States,Minnesota,-93.28264209,44.96853273,2622,2622,2622,数量一致,park_global_2025/parks_1841.parquet
+1844,7155,USA,United States,Minnesota,-94.19327658,45.56127248,104,104,104,数量一致,park_global_2025/parks_1844.parquet
+1846,6876,USA,United States,"Illinois, Missouri",-90.46789729,38.65785355,681,681,681,数量一致,park_global_2025/parks_1846.parquet
+1848,-1,USA,United States,Missouri,-92.32442138,38.95057861,93,93,93,数量一致,park_global_2025/parks_1848.parquet
+1849,6682,USA,United States,Missouri,-93.28201374,37.15160362,89,89,89,数量一致,park_global_2025/parks_1849.parquet
+1850,-1,USA,United States,Missouri,-94.49545452,37.09983712,30,30,30,数量一致,park_global_2025/parks_1850.parquet
+1851,6697,USA,United States,"Kansas, Missouri",-94.48733167,39.06204523,723,723,723,数量一致,park_global_2025/parks_1851.parquet
+1852,-1,USA,United States,"Kansas, Missouri",-94.82123973,39.76669083,44,44,44,数量一致,park_global_2025/parks_1852.parquet
+1856,-1,USA,United States,Mississippi,-89.05273511,30.40513088,34,34,34,数量一致,park_global_2025/parks_1856.parquet
+1860,-1,USA,United States,Mississippi,-90.1392118,32.35780579,35,35,35,数量一致,park_global_2025/parks_1860.parquet
+1861,6457,USA,United States,Montana,-108.5253876,45.78088998,123,123,123,数量一致,park_global_2025/parks_1861.parquet
+1866,-1,USA,United States,North Carolina,-77.36823484,35.59093987,22,22,22,数量一致,park_global_2025/parks_1866.parquet
+1867,-1,USA,United States,North Carolina,-77.38076322,34.76698282,31,31,31,数量一致,park_global_2025/parks_1867.parquet
+1870,-1,USA,United States,North Carolina,-77.83097775,35.96143997,24,24,24,数量一致,park_global_2025/parks_1870.parquet
+1871,7770,USA,United States,North Carolina,-77.91713249,34.2325056,73,73,73,数量一致,park_global_2025/parks_1871.parquet
+1872,-1,USA,United States,North Carolina,-77.93165233,35.73865956,25,25,25,数量一致,park_global_2025/parks_1872.parquet
+1874,-1,USA,United States,North Carolina,-77.99264309,35.39621755,20,20,20,数量一致,park_global_2025/parks_1874.parquet
+1877,7798,USA,United States,North Carolina,-78.69770685,35.79396724,844,844,844,数量一致,park_global_2025/parks_1877.parquet
+1878,-1,USA,United States,North Carolina,-78.97142012,35.05105707,94,94,94,数量一致,park_global_2025/parks_1878.parquet
+1880,-1,USA,United States,North Carolina,-79.08707733,34.65624845,13,13,13,数量一致,park_global_2025/parks_1880.parquet
+1881,-1,USA,United States,North Carolina,-79.42880361,35.18108672,13,13,13,数量一致,park_global_2025/parks_1881.parquet
+1884,7742,USA,United States,North Carolina,-79.97246163,36.04496607,318,318,318,数量一致,park_global_2025/parks_1884.parquet
+1885,7707,USA,United States,"North Carolina, South Carolina",-80.83168557,35.27568464,636,636,636,数量一致,park_global_2025/parks_1885.parquet
+1887,-1,USA,United States,North Carolina,-80.84798434,35.57272641,24,24,24,数量一致,park_global_2025/parks_1887.parquet
+1888,-1,USA,United States,North Carolina,-80.8693578,35.79702308,22,22,22,数量一致,park_global_2025/parks_1888.parquet
+1890,-1,USA,United States,North Carolina,-81.31873996,35.70997157,75,75,75,数量一致,park_global_2025/parks_1890.parquet
+1891,-1,USA,United States,North Carolina,-81.66722489,35.7340993,31,31,31,数量一致,park_global_2025/parks_1891.parquet
+1893,-1,USA,United States,North Carolina,-82.4663819,35.36580097,24,24,24,数量一致,park_global_2025/parks_1893.parquet
+1895,7025,USA,United States,"Minnesota, North Dakota",-96.85505111,46.85749543,151,151,151,数量一致,park_global_2025/parks_1895.parquet
+1896,-1,USA,United States,"Minnesota, North Dakota",-97.10427676,47.92173645,48,48,48,数量一致,park_global_2025/parks_1896.parquet
+1899,6727,USA,United States,"Iowa, Nebraska",-96.08531212,41.23154093,513,513,513,数量一致,park_global_2025/parks_1899.parquet
+1901,6652,USA,United States,Nebraska,-96.67572618,40.80880703,475,475,475,数量一致,park_global_2025/parks_1901.parquet
+1908,8099,USA,United States,"New Jersey, New York, Pennsylvania",-74.30071726,40.53935412,2102,2102,2102,数量一致,park_global_2025/parks_1908.parquet
+1911,-1,USA,United States,New Jersey,-74.55223892,39.39283035,82,82,82,数量一致,park_global_2025/parks_1911.parquet
+1913,8029,USA,United States,"New Jersey, Pennsylvania",-74.99708249,39.88346335,377,377,377,数量一致,park_global_2025/parks_1913.parquet
+1914,-1,USA,United States,New Jersey,-75.00943065,39.45699968,9,9,9,数量一致,park_global_2025/parks_1914.parquet
+1915,5453,USA,United States,New Mexico,-106.6159904,35.12302305,405,405,405,数量一致,park_global_2025/parks_1915.parquet
+1917,4625,USA,United States,Nevada,-115.1634706,36.13914366,737,737,737,数量一致,park_global_2025/parks_1917.parquet
+1918,4551,USA,United States,Nevada,-119.7910105,39.50993148,197,197,197,数量一致,park_global_2025/parks_1918.parquet
+1919,8099,USA,United States,New York,-73.47191814,40.75896143,2236,2236,2236,数量一致,park_global_2025/parks_1919.parquet
+1920,8141,USA,United States,"Connecticut, New York",-73.83142236,40.93327117,1010,1010,1010,数量一致,park_global_2025/parks_1920.parquet
+1922,8201,USA,United States,New York,-73.80725287,42.73021294,311,311,311,数量一致,park_global_2025/parks_1922.parquet
+1923,8135,USA,United States,"New Jersey, New York",-74.01465923,41.10361241,30,30,30,数量一致,park_global_2025/parks_1923.parquet
+1924,8099,USA,United States,New York,-74.15017695,40.5836408,137,137,137,数量一致,park_global_2025/parks_1924.parquet
+1928,8123,USA,United States,New York,-76.14912315,43.08836871,165,165,165,数量一致,park_global_2025/parks_1928.parquet
+1929,8036,USA,United States,New York,-77.64378859,43.16121174,161,161,161,数量一致,park_global_2025/parks_1929.parquet
+1930,7980,CAN,Canada,"Ontario, New York, Ohio",-78.80746829,42.94243338,433,433,433,数量一致,park_global_2025/parks_1930.parquet
+1931,-1,USA,United States,Ohio,-80.70921517,41.12982831,130,130,130,数量一致,park_global_2025/parks_1931.parquet
+1932,7833,USA,United States,Ohio,-81.71255777,41.44742456,724,724,724,数量一致,park_global_2025/parks_1932.parquet
+1933,7819,USA,United States,Ohio,-81.42298634,40.82399142,115,115,115,数量一致,park_global_2025/parks_1933.parquet
+1934,7826,USA,United States,Ohio,-81.50358539,41.09496681,248,248,248,数量一致,park_global_2025/parks_1934.parquet
+1937,7735,USA,United States,Ohio,-82.98533439,40.01136913,827,827,827,数量一致,park_global_2025/parks_1937.parquet
+1938,7756,USA,United States,"Michigan, Ohio",-83.59848681,41.6318559,295,295,295,数量一致,park_global_2025/parks_1938.parquet
+1941,7675,USA,United States,Ohio,-84.1775817,39.73939604,336,336,336,数量一致,park_global_2025/parks_1941.parquet
+1945,7627,USA,United States,"Kentucky, Ohio",-84.4702785,39.2591097,507,507,507,数量一致,park_global_2025/parks_1945.parquet
+1946,6577,USA,United States,Oklahoma,-95.91164202,36.09667419,271,271,271,数量一致,park_global_2025/parks_1946.parquet
+1947,6517,USA,United States,Oklahoma,-97.52663023,35.46782403,589,589,589,数量一致,park_global_2025/parks_1947.parquet
+1952,4941,USA,United States,"Oregon, Washington",-122.6894453,45.48060711,1236,1236,1236,数量一致,park_global_2025/parks_1952.parquet
+1954,4909,USA,United States,Oregon,-123.0145222,44.93885968,130,130,130,数量一致,park_global_2025/parks_1954.parquet
+1955,4772,USA,United States,Oregon,-123.081917,44.06502382,198,198,198,数量一致,park_global_2025/parks_1955.parquet
+1958,8063,USA,United States,"New Jersey, Pennsylvania",-75.42771397,40.62867257,413,413,413,数量一致,park_global_2025/parks_1958.parquet
+1959,8029,USA,United States,"Delaware, New Jersey, Pennsylvania",-75.22303483,40.08760192,1454,1454,1454,数量一致,park_global_2025/parks_1959.parquet
+1961,8087,USA,United States,Pennsylvania,-75.75270722,41.34629131,204,204,204,数量一致,park_global_2025/parks_1961.parquet
+1962,8015,USA,United States,Pennsylvania,-75.94575872,40.35110543,94,94,94,数量一致,park_global_2025/parks_1962.parquet
+1964,7994,USA,United States,Pennsylvania,-76.33894322,40.07045471,93,93,93,数量一致,park_global_2025/parks_1964.parquet
+1965,7973,USA,United States,Pennsylvania,-76.72693075,39.97012717,86,86,86,数量一致,park_global_2025/parks_1965.parquet
+1966,7987,USA,United States,Pennsylvania,-76.79541345,40.27475742,107,107,107,数量一致,park_global_2025/parks_1966.parquet
+1967,7987,USA,United States,Pennsylvania,-77.01518661,40.22884777,103,103,103,数量一致,park_global_2025/parks_1967.parquet
+1968,7868,USA,United States,"Ohio, Pennsylvania",-80.08940072,42.1019715,113,113,113,数量一致,park_global_2025/parks_1968.parquet
+1969,7847,USA,United States,Pennsylvania,-79.9770113,40.45220929,615,615,615,数量一致,park_global_2025/parks_1969.parquet
+1970,8237,USA,United States,"Massachusetts, Rhode Island",-71.45401988,41.80049699,265,265,265,数量一致,park_global_2025/parks_1970.parquet
+1971,-1,USA,United States,"North Carolina, South Carolina",-78.89864484,33.73155482,153,153,153,数量一致,park_global_2025/parks_1971.parquet
+1973,-1,USA,United States,South Carolina,-79.82229726,32.85349656,34,34,34,数量一致,park_global_2025/parks_1973.parquet
+1974,-1,USA,United States,South Carolina,-79.81621924,34.20996782,27,27,27,数量一致,park_global_2025/parks_1974.parquet
+1977,-1,USA,United States,South Carolina,-80.06977277,32.92127324,255,255,255,数量一致,park_global_2025/parks_1977.parquet
+1978,-1,USA,United States,South Carolina,-80.39557294,33.92671618,22,22,22,数量一致,park_global_2025/parks_1978.parquet
+1979,7643,USA,United States,South Carolina,-81.06696528,34.01694148,190,190,190,数量一致,park_global_2025/parks_1979.parquet
+1983,-1,USA,United States,South Carolina,-80.86373546,33.49601283,11,11,11,数量一致,park_global_2025/parks_1983.parquet
+1985,-1,USA,United States,"North Carolina, South Carolina",-80.98239971,34.97884361,57,57,57,数量一致,park_global_2025/parks_1985.parquet
+1987,-1,USA,United States,"Georgia, South Carolina",-81.81667627,33.52714359,47,47,47,数量一致,park_global_2025/parks_1987.parquet
+1988,-1,USA,United States,South Carolina,-82.21015772,34.87801936,311,311,311,数量一致,park_global_2025/parks_1988.parquet
+1991,6772,USA,United States,South Dakota,-96.74092989,43.53737237,90,90,90,数量一致,park_global_2025/parks_1991.parquet
+1994,-1,USA,United States,"Tennessee, Virginia",-82.36087049,36.43056588,80,80,80,数量一致,park_global_2025/parks_1994.parquet
+1995,-1,USA,United States,Tennessee,-84.01278104,35.96438846,148,148,148,数量一致,park_global_2025/parks_1995.parquet
+1997,-1,USA,United States,"Georgia, Tennessee",-85.23488016,35.05268917,115,115,115,数量一致,park_global_2025/parks_1997.parquet
+1998,-1,USA,United States,Tennessee,-86.40657423,35.85055722,20,20,20,数量一致,park_global_2025/parks_1998.parquet
+1999,7090,USA,United States,Tennessee,-86.705102,36.12690157,303,303,303,数量一致,park_global_2025/parks_1999.parquet
+2000,-1,USA,United States,"Kentucky, Tennessee",-87.34098348,36.56797149,23,23,23,数量一致,park_global_2025/parks_2000.parquet
+2002,6757,USA,United States,Tennessee,-89.89127097,35.10895013,189,189,189,数量一致,park_global_2025/parks_2002.parquet
+2004,-1,USA,United States,Texas,-94.04171179,30.00145849,57,57,57,数量一致,park_global_2025/parks_2004.parquet
+2007,-1,USA,United States,Texas,-94.96244191,29.78875304,42,42,42,数量一致,park_global_2025/parks_2007.parquet
+2008,-1,USA,United States,Texas,-95.30044089,32.32302413,23,23,23,数量一致,park_global_2025/parks_2008.parquet
+2009,-1,USA,United States,Texas,-95.37328535,28.98769146,47,47,47,数量一致,park_global_2025/parks_2009.parquet
+2010,6167,USA,United States,Texas,-95.41206622,29.78761547,2455,2455,2455,数量一致,park_global_2025/parks_2010.parquet
+2011,6132,USA,United States,Texas,-96.33321629,30.62606329,126,126,126,数量一致,park_global_2025/parks_2011.parquet
+2014,6397,USA,United States,Texas,-96.96485677,32.84967145,2656,2656,2656,数量一致,park_global_2025/parks_2014.parquet
+2016,6096,USA,United States,Texas,-97.15565834,31.54150866,84,84,84,数量一致,park_global_2025/parks_2016.parquet
+2018,6427,USA,United States,Texas,-97.10478971,33.18761355,98,98,98,数量一致,park_global_2025/parks_2018.parquet
+2019,-1,USA,United States,Texas,-97.38648147,31.10118187,54,54,54,数量一致,park_global_2025/parks_2019.parquet
+2020,5731,MEX,Mexico,"Tamaulipas, Texas",-97.45253008,25.9438202,41,41,41,数量一致,park_global_2025/parks_2020.parquet
+2021,5814,USA,United States,Texas,-97.4361713,27.74622853,161,161,161,数量一致,park_global_2025/parks_2021.parquet
+2022,5951,USA,United States,Texas,-97.73510644,30.38428845,983,983,983,数量一致,park_global_2025/parks_2022.parquet
+2023,6024,USA,United States,Texas,-97.72794304,31.1004934,139,139,139,数量一致,park_global_2025/parks_2023.parquet
+2025,5794,USA,United States,Texas,-98.48666881,29.50850968,676,676,676,数量一致,park_global_2025/parks_2025.parquet
+2026,5666,USA,United States,Texas,-98.1423012,26.2237683,182,182,182,数量一致,park_global_2025/parks_2026.parquet
+2027,-1,USA,United States,Texas,-98.51790374,33.90175811,46,46,46,数量一致,park_global_2025/parks_2027.parquet
+2028,5621,MEX,Mexico,"Tamaulipas, Texas",-99.48185998,27.54391362,95,95,95,数量一致,park_global_2025/parks_2028.parquet
+2029,5894,USA,United States,Texas,-99.75224215,32.43936127,51,51,51,数量一致,park_global_2025/parks_2029.parquet
+2032,5874,USA,United States,Texas,-101.8593273,35.19008098,101,101,101,数量一致,park_global_2025/parks_2032.parquet
+2033,5752,USA,United States,Texas,-101.8912419,33.55607452,123,123,123,数量一致,park_global_2025/parks_2033.parquet
+2034,5644,USA,United States,Texas,-102.0994417,31.99483036,101,101,101,数量一致,park_global_2025/parks_2034.parquet
+2035,5598,USA,United States,Texas,-102.351325,31.87616445,49,49,49,数量一致,park_global_2025/parks_2035.parquet
+2036,5036,MEX,Mexico,"Chihuahua, New Mexico, Texas",-106.4135761,31.79736549,283,283,283,数量一致,park_global_2025/parks_2036.parquet
+2037,5377,USA,United States,Utah,-111.8907179,40.70622182,1823,1823,1823,数量一致,park_global_2025/parks_2037.parquet
+2039,7882,USA,United States,Virginia,-76.20984322,36.81294789,437,437,437,数量一致,park_global_2025/parks_2039.parquet
+2040,7889,USA,United States,Virginia,-76.43434439,37.08203861,105,105,105,数量一致,park_global_2025/parks_2040.parquet
+2042,-1,USA,United States,Virginia,-77.3676252,37.24975446,42,42,42,数量一致,park_global_2025/parks_2042.parquet
+2043,7861,USA,United States,Virginia,-77.47970049,37.56572979,214,214,214,数量一致,park_global_2025/parks_2043.parquet
+2045,7910,USA,United States,"District of Columbia, Maryland, Virginia",-77.32327596,38.84866271,1268,1268,1268,数量一致,park_global_2025/parks_2045.parquet
+2048,-1,USA,United States,Virginia,-79.39779485,36.59063323,28,28,28,数量一致,park_global_2025/parks_2048.parquet
+2049,-1,USA,United States,Virginia,-79.98219205,37.28363617,72,72,72,数量一致,park_global_2025/parks_2049.parquet
+2050,-1,USA,United States,Virginia,-82.05317135,36.6682369,15,15,15,数量一致,park_global_2025/parks_2050.parquet
+2052,5688,USA,United States,Washington,-117.3333208,47.68063162,172,172,172,数量一致,park_global_2025/parks_2052.parquet
+2053,5272,USA,United States,Washington,-119.2069435,46.24683253,199,199,199,数量一致,park_global_2025/parks_2053.parquet
+2055,5158,USA,United States,Washington,-120.5241936,46.59567673,56,56,56,数量一致,park_global_2025/parks_2055.parquet
+2056,-1,USA,United States,Washington,-122.1338216,48.05314562,152,152,152,数量一致,park_global_2025/parks_2056.parquet
+2057,5098,USA,United States,Washington,-122.2767079,47.46051968,3353,3353,3353,数量一致,park_global_2025/parks_2057.parquet
+2059,4941,USA,United States,"Oregon, Washington",-122.5685984,45.65725855,342,342,342,数量一致,park_global_2025/parks_2059.parquet
+2060,4974,USA,United States,Washington,-122.842033,47.02864706,193,193,193,数量一致,park_global_2025/parks_2060.parquet
+2066,7699,USA,United States,Wisconsin,-88.27530217,44.32412892,484,484,484,数量一致,park_global_2025/parks_2066.parquet
+2067,7611,USA,United States,Wisconsin,-88.01067404,42.97038111,965,965,965,数量一致,park_global_2025/parks_2067.parquet
+2070,7478,USA,United States,Wisconsin,-89.38862922,43.08650655,677,677,677,数量一致,park_global_2025/parks_2070.parquet
+2073,-1,USA,United States,Wisconsin,-91.45971674,44.84884091,139,139,139,数量一致,park_global_2025/parks_2073.parquet
+2078,6875,MEX,Mexico,Yucat谩n,-89.62969612,20.97452152,676,676,676,数量一致,park_global_2025/parks_2078.parquet
+2081,6501,MEX,Mexico,Veracruz,-96.16910906,19.17390679,304,304,304,数量一致,park_global_2025/parks_2081.parquet
+2084,6696,MEX,Mexico,"Tamaulipas, Texas",-97.50275742,25.84572218,129,129,129,数量一致,park_global_2025/parks_2084.parquet
+2087,5853,MEX,Mexico,"Puebla, Tlaxcala",-98.22229962,19.05644594,785,785,785,数量一致,park_global_2025/parks_2087.parquet
+2088,6621,MEX,Mexico,"Tamaulipas, Texas",-98.30332327,26.04441101,271,271,271,数量一致,park_global_2025/parks_2088.parquet
+2089,5793,MEX,Mexico,Hidalgo,-98.75655724,20.08416138,316,316,316,数量一致,park_global_2025/parks_2089.parquet
+2091,5402,MEX,Mexico,"Distrito Federal, M茅xico",-99.10606276,19.4685533,4751,4751,4751,数量一致,park_global_2025/parks_2091.parquet
+2092,5376,MEX,Mexico,Morelos,-99.21102849,18.88941125,199,199,199,数量一致,park_global_2025/parks_2092.parquet
+2094,5243,MEX,Mexico,M茅xico,-99.6075451,19.29339649,441,441,441,数量一致,park_global_2025/parks_2094.parquet
+2097,6131,MEX,Mexico,Nuevo Le贸n,-100.3016302,25.72375642,3979,3979,3979,含一个点,park_global_2025/parks_2097.parquet
+2098,5097,MEX,Mexico,Quer茅taro,-100.4061104,20.6128575,597,597,597,数量一致,park_global_2025/parks_2098.parquet
+2100,5873,MEX,Mexico,Coahuila,-100.9718955,25.45092715,400,400,400,数量一致,park_global_2025/parks_2100.parquet
+2101,5215,MEX,Mexico,San Luis Potos铆,-100.9573065,22.13599528,498,498,498,数量一致,park_global_2025/parks_2101.parquet
+2105,4478,MEX,Mexico,Guanajuato,-101.6672806,21.12593516,256,256,256,数量一致,park_global_2025/parks_2105.parquet
+2106,4212,MEX,Mexico,Aguascalientes,-102.288813,21.89210983,342,342,342,数量一致,park_global_2025/parks_2106.parquet
+2108,3105,MEX,Mexico,Jalisco,-103.3568846,20.64089817,1614,1614,1614,数量一致,park_global_2025/parks_2108.parquet
+2109,4773,MEX,Mexico,"Coahuila, Durango",-103.42002,25.54136499,1642,1642,1642,数量一致,park_global_2025/parks_2109.parquet
+2113,4134,MEX,Mexico,Chihuahua,-106.0900008,28.66185037,1204,1204,1204,数量一致,park_global_2025/parks_2113.parquet
+2114,5157,MEX,Mexico,"Chihuahua, Texas",-106.4286292,31.67626498,1016,1016,1016,数量一致,park_global_2025/parks_2114.parquet
+2117,1924,MEX,Mexico,Sonora,-110.9736694,29.08959439,536,536,536,数量一致,park_global_2025/parks_2117.parquet
+2118,1362,MEX,Mexico,"Baja California, California",-115.4408919,32.61802185,345,345,345,数量一致,park_global_2025/parks_2118.parquet
+2120,507,MEX,Mexico,"Baja California, California",-116.9684321,32.47013083,814,814,814,数量一致,park_global_2025/parks_2120.parquet

@@ -1,0 +1,28 @@
+﻿编号,来源及本轮用法,原始链接
+S1,十城人行网络｜已核 ZIP 与十城字段,https://doi.org/10.17605/OSF.IO/94TDC
+S2,十城文件｜原作者下载，约 311 MB,https://osf.io/download/p3cr8/
+S3,波士顿入口定义｜免楼梯与其他条件,https://content.boston.gov/departments/disabilities-commission/accessible-and-sensory-friendly-features-boston-parks
+S4,波士顿 BPRD 入口层｜已读,https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/BPRD_Stair_Free_Park_Entrances/FeatureServer/0
+S5,波士顿旧坡道台账｜已读,https://gisportal.boston.gov/arcgis/rest/services/Infrastructure/OpenData/MapServer/3
+S6,波士顿坡道状况地图｜基准图层已读,https://storymaps.arcgis.com/stories/72f2cde055b4462d962306840538188f
+S7,波士顿年度建设维修图｜2021—2024 四层已读,https://storymaps.arcgis.com/stories/41e330abab8b4e4bae86a0b6c8d70b14
+S8,纽约坡道调查机制｜影像、激光雷达和历史时点,https://www.nycpedramps.info/survey
+S9,纽约坡道数据｜已读,https://data.cityofnewyork.us/Transportation/Pedestrian-Ramp-Locations/ufzp-rrqu
+S10,西雅图坡道字段｜归属人行道与最近评估日,https://www.seattle.gov/documents/departments/sdot/gis/curb_ramps_od.pdf
+S11,西雅图坡道｜已读,https://data.seattle.gov/dataset/Curb-Ramps/wraq-yxwb
+S12,西雅图人行道｜已读,https://services.arcgis.com/ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/Sidewalks_CDL/FeatureServer
+S13,西雅图标线过街｜已读,https://catalog.data.gov/dataset/marked-crosswalks
+S14,西雅图公园地块｜已读,https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Park_Boundaries/FeatureServer
+S15,台北市公园无障碍出入口｜已读,https://data.gov.tw/dataset/152266
+S16,Project Sidewalk 人工标签｜字段与接口,https://sidewalk-pittsburgh.cs.washington.edu/v3/api-docs/rawLabels
+S17,Ma 等公园面空间文件｜本次使用 v1,https://doi.org/10.6084/m9.figshare.32095789.v1
+S18,Ma 等发表相关城市表及代码｜v3,https://doi.org/10.6084/m9.figshare.32095789.v3
+S19,大不列颠 OS Open Greenspace｜普通步行入口,https://www.ordnancesurvey.co.uk/products/os-open-greenspace
+S20,欧洲 59 个中心区的工作簿｜仅核书目与说明,https://data.mendeley.com/datasets/pvtwcjs365/1
+S21,新加坡 OneMap 轮椅友好路径｜部分区域的独立比对线索,https://www.onemap.gov.sg/apidocs/bfa
+S22,六国公园指标汇总｜非逐门数据库,https://doi.org/10.7910/DVN/QF1XRK
+S23,Project Sidewalk 四国十二城存档｜未作为新增样本,https://doi.org/10.7910/DVN/N5RU4C
+S24,美国 ParkServe 方法｜缓冲线和街网相交,https://parkserve.tpl.org/downloads/ParkServe_Documentation_2025.pdf
+S25,釜山大学 2024 JCR 记录｜Journal of Transport Geography,https://scholar2.pusan.ac.kr/journals/019f8e7a-41fb-70b5-b297-bef1ea687324
+S26,釜山大学 2024 JCR 记录｜Sustainable Cities and Society,https://scholar2.pusan.ac.kr/journals/019f8e7b-7342-794c-a036-2bd1aa827e7b
+S27,苏黎世第一区 ZüriACT｜城市数据目录,https://data.stadt-zuerich.ch/dataset/geo_zueriact_barrierefreie_mobilitaet

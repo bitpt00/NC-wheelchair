@@ -1,0 +1,34 @@
+﻿地区,编号,材料和边界,文件,地址
+美国夏洛特 Charlotte,R1_a0a25f14797c87f,"横坡位置记录 1,369,317 条。2017—2020 年，位置和数值字段有别，不能直接设坡度阈值。",核验包内网页或接口元数据,https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/ADA_Sidewalk_Cross_Slopes/FeatureServer/0
+美国夏洛特 Charlotte,R1_a1e4e0b060f9ef4,"坡口 40,758 条，RP_Slope 有数值 27,809 条。状态不等于路线通行。",核验包内网页或接口元数据,https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/ADA_Curb_Ramps_/FeatureServer/0
+美国夏洛特 Charlotte,R1_afe3948ecdb04be,"信号设施 2,773 条。",核验包内网页或接口元数据,https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/ADA_Signals/FeatureServer/0
+美国梅克伦堡县 Charlotte,R6_charparks,395 条公园位置，其中 275 条城市字段为 Charlotte。包含未开发地块，未确认园门。,市政与公园数据_英法乌拉圭等.zip,https://meckgis.mecklenburgcountync.gov/server/rest/services/ParkLocations/MapServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson
+美国弗吉尼亚北部 NoVA,R3_file31_0,"9 辖区，70,159 条记录。原表含缺坡口 4,003 条，等级依据需另核。",政府与论文数据_日韩巴西等.zip,https://zenodo.org/api/records/22172395/files/NoVA_ADA_Curb_Ramp_Compliance.zip/content
+乌拉圭蒙得维的亚 Montevideo,R2_mv0,"2021 年人行道线 16,485 条。路宽等级有值 12,299 条。",政府与论文数据_日韩巴西等.zip,https://montevideo.gub.uy/app/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=mapstore-tematicas%3Aacc_veredas_accesibles&outputFormat=SHAPE-ZIP&format_options=charset%3AUTF-8
+乌拉圭蒙得维的亚 Montevideo,R6_mvd,包含宽度和通行性等字段的 CSV，和几何版可能重复。,市政与公园数据_英法乌拉圭等.zip,https://ckan-data.montevideo.gub.uy/dataset/6c79540e-b54a-4cce-96ad-76c12cf02161/resource/97012d71-f91e-42dd-b1ee-0a73384cea04/download/accesible.csv
+乌拉圭蒙得维的亚 Montevideo,R6_mvmonpar1_0,"公共空间面 3,422 个，含交通用地及广场，不能全算公园。",市政与公园数据_英法乌拉圭等.zip,https://intgis.montevideo.gub.uy/sit/tmp/v_sig_espacios_publicos.zip
+乌拉圭蒙得维的亚 Montevideo,R6_monpar3_0,80 个场所，其中公园、广场类 29 个，修改年为 2015，27 个记录有坡道。,市政与公园数据_英法乌拉圭等.zip,https://datos-abiertos.montevideo.gub.uy/accesibilidad_lugares.zip
+英国大不列颠 OS,R6_gb,"公共公园或花园 22,176 个，行人或人车共用出入口 109,646 个。保留场地关联，未证实无障碍。",市政与公园数据_英法乌拉圭等.zip,https://api.os.uk/downloads/v1/products/OpenGreenspace/downloads?area=GB&format=GeoPackage&redirect
+英国曼彻斯特 Manchester,R4_a860758a7b7e5a1,"项目图层 12,285 条线，轮椅字段 76 条非空。裁切样区，非市政完整清查。",核验包内网页或接口元数据,https://services1.arcgis.com/SfF67lOzKAmtSACX/arcgis/rest/services/footway/FeatureServer/1
+澳大利亚黄金海岸 Gold Coast,R1_a8af1affc360cbf,"婴儿车坡口 18,765 个。DDA 合规 Y 4,473，N 7,322，其余 6,970 个未知或待定。另有重复视图。",核验包内网页或接口元数据,https://services.arcgis.com/3vStCH7NDoBOZ5zn/arcgis/rest/services/Pram_Ramp/FeatureServer/0
+巴西全国 IBGE,R2_ibge31,"2022 年 344,841 个普查区，5,570 个市代码，沿街面统计。V05427 至 V05429 为轮椅坡道有、无、未说明。",政府与论文数据_日韩巴西等.zip,https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Caracteristicas_urbanisticas_do_entorno_dos_domicilios/Agregados_por_Setor_csv/Agregados_por_setores_entorno_faces_BR.zip
+巴西全国 IBGE,R2_ibgeDict,统计口径字典，注意街面数与住户数分表。,政府与论文数据_日韩巴西等.zip,https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Caracteristicas_urbanisticas_do_entorno_dos_domicilios/dicionarios_de_dados_entorno.zip
+巴西圣保罗 São Paulo,R6_ps3,"Project Sidewalk 的 Brás 片区聚类 1,280 条。非全市。",街景无障碍聚合标注_多地.zip（表格化或元数据）,https://sidewalk-sao-paulo.cs.washington.edu/v3/api/labelClusters?filetype=geojson
+日本东京 Tokyo,R6_it0x5,公园设施 133 条，128 条有可解析坐标。入口高差 115 无、1 有、17 未填。需另取门点。,市政与公园数据_英法乌拉圭等.zip,https://www.opendata.metro.tokyo.lg.jp/digitalservice/130001_Daredemo_Tokyo_parks.csv
+日本东京 有明,R2_JP24_1,802 条路段，731 个节点。配套节点为 R2_JP24_3。,政府与论文数据_日韩巴西等.zip,https://ckan.hokonavi.go.jp/dataset/9d7337a4-50d0-4aa8-b221-cc260ad0bf36/resource/af52aad1-5e5d-4fcc-b57d-5bbd67df45f5/download/link.geojson
+日本东京 台场,R2_JP27_1,"1,220 条路段，1,090 个节点。配套节点为 R2_JP27_3。",政府与论文数据_日韩巴西等.zip,https://ckan.hokonavi.go.jp/dataset/e6eb2c0d-f1e7-4901-b154-c0a9c0f53c3d/resource/5b78e3f4-35e0-4ad8-a272-2b9e9d613b79/download/link.geojson
+日本大阪府池田市 Ikeda,R2_JP13_0,场所与入口按 facilId 匹配，6 个公园对应 21 个入口，有宽度 6 条，台阶字段非空 19 条。,政府与论文数据_日韩巴西等.zip,https://ckan.hokonavi.go.jp/dataset/78602a98-7335-47a3-8ada-4f6dcaa81915/resource/7863a741-9f39-4cbe-a8b0-e9fa544b08f3/download/facility_ikeda_core.zip
+韩国首尔 Seoul,R3_Seoul1,514 张图，513 组经纬度。以不含扩展名的文件名对应照片，513 组坐标不代表调查覆盖全城。,政府与论文数据_日韩巴西等.zip,https://zenodo.org/api/records/22699523/files/summary_attributes.csv/content
+葡萄牙波尔图 Porto,R3_file21_0,标注影像压缩包，作为验证材料。,政府与论文数据_日韩巴西等.zip,https://zenodo.org/api/records/25534791/files/PortoDatasetAccessibilities.zip/content
+加拿大奥沙瓦 Oshawa,R3_file222_2,原始拍摄项目的模型标签，不能作为实测，见同组 README。,政府与论文数据_日韩巴西等.zip,https://zenodo.org/api/records/24642600/files/labels.geojson/content
+加拿大温哥华 Vancouver,R2_vancouver,"15,580 条人行道状况记录。与美国同名站点分开。",政府与论文数据_日韩巴西等.zip,https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/sidewalk-condition-rating/exports/geojson
+加拿大蒙特利尔 Montréal,R4_Mtl2,"人行道资产面 89,362 个。需核查路口连接和坡口。",市政与公园数据_英法乌拉圭等.zip,https://donnees.montreal.ca/dataset/cbea9e7b-9808-42b3-ac05-7d4313a65f98/resource/9847d07e-cc3d-42c0-a42f-c94ddca24a8a/download/voi_trottoir_s_t12_shp.zip
+中国大陆 369 城,R3_chpark,2014—2025 年公园可达性模型栅格，24 波段。无轮椅通行字段。,中国城市公园可达性栅格_2014-2025.zip,https://ndownloader.figshare.com/files/67418034
+中国台湾桃园,R2_tycg,人行道管理表。道路及宽度汇总，不按可导航线使用。,核验包内网页或接口元数据,https://opendata.tycg.gov.tw/api/dataset/1de35418-b949-4ace-89a2-cb92714be3eb/resource/6a4126e6-e1ee-43e2-b771-e49f6a532c45/download
+泰国清迈 Chiang Mai,R3_mobility,"步行 10,199 和轮椅 10,455 个时序采样点，不代表独立受试者。",政府与论文数据_日韩巴西等.zip,https://data.mendeley.com/public-files/datasets/yfkgwtrmh4/files/fc408f83-e200-4c6f-9127-dc8710617e4b/file_downloaded
+法国全国 AccèsLibre,R5_Access,"685,939 条场所记录，Parc 或 Espace vert et naturel 合计 217 条。158 条记录入口是否平进。",市政与公园数据_英法乌拉圭等.zip,https://static.data.gouv.fr/resources/accessibilite-des-etablissements-recevant-du-public-erp-pour-les-personnes-en-situation-de-handicap/5b0f44f2-e6ea-4a58-874d-6fe364b40342/20261225-000552/acceslibre.csv
+法国巴黎 Paris,R5_Pparcoursqaa,优先无障碍走廊。需区别规划与交付。,市政与公园数据_英法乌拉圭等.zip,https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/parcoursqaa/exports/geojson
+法国巴黎 Paris,R5_Pespaces_verts,绿地面。与走廊同城，需另核入口。,市政与公园数据_英法乌拉圭等.zip,https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/espaces_verts/exports/geojson
+法国巴约讷 Bayonne,R6_fr_8,"1,947 条市政路段与 84 个聚合点空间分离。",街景无障碍聚合标注_多地.zip,https://www.bayonne.fr/fileadmin/open-data/geojson/troncon_cheminement.geojson
+法国巴约讷 Bayonne,R6_W44c,独立标注的用途取决于两套调查的空间重合。,街景无障碍聚合标注_多地.zip（表格化或元数据）,https://sidewalk-bayonne.cs.washington.edu/v3/api/labelClusters?filetype=geojson
+哥斯达黎加圣何塞附近 ACERAS,R6_CR0x0,"17 组指标，每组 5,005 条，编码仅 4,879 个不同值。需核发布者、空间范围与编码。",市政与公园数据_英法乌拉圭等.zip,"https://services8.arcgis.com/gEjMfQjIBmRHMGao/arcgis/rest/services/ACERAS_INDICADORES/FeatureServer/0/query?where=1%3D1&outFields=FID,CODIGO,ACERA,ACCESIB,Shape__Length&returnGeometry=false&f=json&resultOffset=0&resultRecordCount=2000"

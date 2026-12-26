@@ -1,0 +1,16 @@
+﻿类别,数据源,使用界限,目录,数据或方法
+台北市政府,臺北市公園無障礙出入口點位,已读 CSV，2026-03-16 为文件更新日。政府資料開放授權條款第 1 版。,https://data.taipei/dataset/detail?id=5a7258c2-5ded-4149-8664-ae10903fe372,https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=70defec1-fd51-471b-89fa-5c7636150e6a
+台北市政府,同一张表的政府开放平台目录,无障碍出入口名称、坐标、宽度、坡度。与上一行同源。,https://data.gov.tw/dataset/152266,
+波士顿市政府,Accessible and Sensory-Friendly Features at Boston Parks,区分无台阶入口、园内无台阶到达的设施和其他便利条件。ArcGIS 第 29 号。,https://content.boston.gov/departments/disabilities-commission/accessible-and-sensory-friendly-features-boston-parks,https://www.arcgis.com/home/item.html?id=b7f5c4557c814671a2d47f58799e033a
+地区规划,SEMCOG，DetroitData 发布,已读 542 行，区域大公园点。bike_ent 标记不代表符合轮椅标准。,https://detroitdata.org/dataset/park-entrances,https://detroitdata.org/dataset/5aae30e0-1aa2-44d6-acc1-4981236ebde1/resource/243e8d7f-9dc0-4541-8df8-bcb2f38c45d1/download/park_entrances.geojson
+英国北爱尔兰,GreenspaceNI,部分点来自自动生成。项目索引见 ArcGIS 第 330 号。,https://storymaps.arcgis.com/stories/375df094221746b0bec587faaf95d618,https://www.arcgis.com/home/item.html?id=1b6dade452aa41a09cac3b11736ea0e6
+论文数据,Ma 等，论文早期版本空间包,已按 MD5 核对，公园面层。,https://doi.org/10.6084/m9.figshare.32095789.v1,https://ndownloader.figshare.com/files/64000606
+论文数据,Ma 等，v3 代码和城市表,已核公开图表代码，未定位到入口种子像元算法。,https://doi.org/10.6084/m9.figshare.32095789.v3,https://api.figshare.com/v2/articles/32095789/versions/3
+论文数据,Ma 等，正式 Source Data,已核 UID 与逐城数量。,https://doi.org/10.1038/s41467-026-80207-2,https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-80207-2/MediaObjects/41467_2026_80207_MOESM4_ESM.xlsx
+项目数据,Project Sidewalk 站点和原始标签,49 公开站点，44 站导出可用，数据切片仅保留人工标签。,https://sidewalk-pittsburgh.cs.washington.edu/v3/api-docs/rawLabels,https://sidewalk-pittsburgh.cs.washington.edu/v3/api/cities?filetype=json
+项目存档,Project Sidewalk 六城存档，2021,元数据确认含西雅图。尚未比对年份、聚类和 ID，没和现有 API 数据合并。,https://doi.org/10.7910/DVN/YOTY6A,https://api.datacite.org/dois/10.7910/DVN/YOTY6A
+项目存档,Project Sidewalk 四国十二城存档，2023,论文配套目录已确认。未将其当十二个独立新增城市。,https://doi.org/10.7910/DVN/N5RU4C,https://rosap.ntl.bts.gov/view/dot/70487
+项目报告,Enabling a New Data Science for Urban Accessibility for All,技术报告，区域扩展、社会经济相关性与跨年观察。与项目论文可能共享样本。,https://rosap.ntl.bts.gov/view/dot/66307,
+论文与市政联合发布,ZüriACT，第一区,确认市政目录有 CSV、GeoJSON、WFS 等。此次数据请求未成功，未纳入 44 站。,https://data.stadt-zuerich.ch/dataset/geo_zueriact_barrierefreie_mobilitaet,https://data.stadt-zuerich.ch/api/3/action/package_show?id=geo_zueriact_barrierefreie_mobilitaet
+开放地图时间,OSM 最近编辑与实地调查,时间戳只指编辑，用 survey:date、check_date 等查调查或复核时间，缺失留空。,https://wiki.openstreetmap.org/wiki/Elements,https://wiki.openstreetmap.org/wiki/Key:survey:date
+地名辅助,GeoNames cities15000,CC BY 4.0。最近地名仅用于检索，不覆盖原行政区或识别跨市聚合区。,https://www.geonames.org/export/,https://download.geonames.org/export/dump/cities15000.zip

@@ -1,0 +1,6 @@
+﻿layer,url,filter,count,xy,distinct_RampID,uid
+base,https://services.arcgis.com/DN2fPfpggEPlLhP6/arcgis/rest/services/City_of_Boston_CREEC_Delivered_Data/FeatureServer/0,1=1,26212,26212,26161,OBJECTID_12
+2021,https://services.arcgis.com/DN2fPfpggEPlLhP6/arcgis/rest/services/Constructed_Ramps_2021_attachments_test/FeatureServer/0,1=1,1092,1092,1092,OBJECTID
+2022,https://services.arcgis.com/DN2fPfpggEPlLhP6/arcgis/rest/services/2022_Ramp_Inspection_Map_WFL1/FeatureServer/0,F2022Submitted = 'Yes',1586,1586,1158,OBJECTID_12
+2023,https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/2023Submission/FeatureServer/0,1=1,1025,1025,1025,FID
+2024,https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/2024_Constructed_Ramps/FeatureServer/0,1=1,1321,1321,1321,OBJECTID
